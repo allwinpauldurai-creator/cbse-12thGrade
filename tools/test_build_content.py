@@ -57,6 +57,18 @@ class LoadPyqTest(unittest.TestCase):
         papers = [next(x for x in qs if x["id"] == i)["paper"] for i in r["questions"]]
         self.assertEqual(papers, ["2024a", "2023a", "2020a"])
 
+    def test_count_is_papers_not_questions(self):
+        _, _, reps = self.load(pyq(P, [
+            q("2024a", "1", repeat="k"), q("2024a", "2", repeat="k"), q("2023a", "1", repeat="k")]))
+        self.assertEqual(reps[0]["count"], 2)
+        self.assertEqual(len(reps[0]["questions"]), 3)
+
+    def test_sample_folder_gets_its_own_ids(self):
+        (bc.CONTENT / "sqp").mkdir()
+        (bc.CONTENT / "sqp" / "physics.json").write_text(json.dumps(pyq(P, [q("2024a", "1")])), encoding="utf-8")
+        _, qs, _ = bc.load_pyq("physics", CHAPTERS, "sqp")
+        self.assertEqual(qs[0]["id"], "physics-s1")
+
     def test_same_paper_twice_is_not_a_repeat(self):
         _, qs, reps = self.load(pyq(P, [q("2024a", "3", repeat="k"), q("2024a", "4", repeat="k")]))
         self.assertEqual(reps, [])
@@ -88,6 +100,7 @@ class RealDataTest(unittest.TestCase):
         for sid, s in data["subjects"].items():
             subj = bc.build_subject(sid, s, data)
             self.assertTrue(subj["units"], sid)
+            self.assertEqual(set(subj["sample"]), {"papers", "questions", "repeats"})
         self.assertEqual(bc.LANG_CODES["hindi-core"], "hi")
 
 

@@ -36,8 +36,9 @@ class AppFlowTest {
         waitFor("Original practice questions", substring = true)
         rule.onAllNodesWithText("Show answer").onFirst().assertExists()
 
-        rule.onNodeWithText("Past papers (", substring = true).performClick()
-        waitFor("No past-paper questions added", substring = true)
+        rule.onNodeWithText("Papers (", substring = true).performClick()
+        waitFor("Topics CBSE sets again and again")   // chapter 1 has recurring sample-paper topics
+        rule.onAllNodesWithText("In 3 sample papers").onFirst().assertExists()
     }
 
     @Test fun hindiSubjectUsesHindiLabels() {
@@ -55,7 +56,8 @@ class AppFlowTest {
         rule.onNodeWithText("Physics").performClick()
         waitFor("Question bank", substring = true)
         rule.onNodeWithText("Question bank", substring = true).performClick()
-        waitFor("Practice (32)")
+        waitFor("CBSE sample papers (132)")             // opens on sample papers: no board papers yet
+        rule.onAllNodesWithText("CBSE Sample Paper 2026-27 · Q1").onFirst().assertExists()
         rule.onNodeWithText("Practice (32)").performClick()
         waitFor("Original practice questions", substring = true)
     }

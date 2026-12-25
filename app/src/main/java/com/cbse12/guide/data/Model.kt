@@ -16,6 +16,7 @@ data class SubjectSummary(
     val guides: Int,
     val bank: Int,
     val pyq: Int,
+    val sample: Int = 0,
 )
 
 /** assets/content/subjects/<id>.json. */
@@ -34,14 +35,23 @@ data class Subject(
     val units: List<SyllabusUnit>,
     val guides: Map<String, String> = emptyMap(),
     val bank: List<BankQuestion> = emptyList(),
-    val papers: List<Paper> = emptyList(),
-    val pyq: List<PastQuestion> = emptyList(),
-    val repeats: List<RepeatGroup> = emptyList(),
+    /** Real board-exam questions (content/pyq). */
+    val board: PaperSet = PaperSet(),
+    /** Topics of CBSE sample-paper questions (content/sqp). */
+    val sample: PaperSet = PaperSet(),
 ) {
     val chapters: List<Chapter> get() = units.flatMap { it.chapters }
 
     fun chapter(id: String): Chapter? = chapters.firstOrNull { it.id == id }
+}
 
+/** Papers of one kind, their questions, and the questions that came in more than one paper. */
+@Serializable
+data class PaperSet(
+    val papers: List<Paper> = emptyList(),
+    val questions: List<PastQuestion> = emptyList(),
+    val repeats: List<RepeatGroup> = emptyList(),
+) {
     fun paper(id: String): Paper? = papers.firstOrNull { it.id == id }
 }
 
@@ -63,9 +73,9 @@ data class BankQuestion(
 )
 
 @Serializable
-data class Paper(val id: String, val year: Int, val label: String, val url: String? = null)
+data class Paper(val id: String, val year: Int, val label: String, val url: String? = null, val file: String? = null)
 
-/** A real board question, referred to by paper and question number. */
+/** A paper question, referred to by paper and question number; text and solution are optional. */
 @Serializable
 data class PastQuestion(
     val id: String,
@@ -80,7 +90,7 @@ data class PastQuestion(
     val repeat: String? = null,
 )
 
-/** Questions from different papers that ask the same thing, newest first. */
+/** Questions from different papers that ask the same thing, newest first. [count] is the number of papers. */
 @Serializable
 data class RepeatGroup(
     val key: String,

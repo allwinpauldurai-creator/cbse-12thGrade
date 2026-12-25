@@ -5,7 +5,8 @@ Reads
   .claude/skills/cbse-class-12/data/syllabus.json      subjects, units, chapters, exclusions
   .claude/skills/cbse-class-12/references/bank-*.md    original practice questions with answers
   content/guides/<subject>/<chapter>.md                chapter guides (English, or the subject's own language)
-  content/pyq/<subject>.json                           real past-paper questions, by reference (see content/pyq/README.md)
+  content/pyq/<subject>.json                           real board-exam questions, by reference (see content/pyq/README.md)
+  content/sqp/<subject>.json                           topics of CBSE sample-paper questions, own words (see content/sqp/README.md)
 
 Writes
   app/src/main/assets/content/index.json
@@ -74,9 +75,10 @@ def load_guides(subject_id, chapter_ids):
     return guides
 
 
-def load_pyq(subject_id, chapter_ids):
-    """Past-paper questions plus the repeat groups they form."""
-    f = CONTENT / "pyq" / ("%s.json" % subject_id)
+def load_pyq(subject_id, chapter_ids, folder="pyq"):
+    """Paper questions (board in pyq/, sample papers in sqp/) plus the repeat groups they form."""
+    f = CONTENT / folder / ("%s.json" % subject_id)
+    prefix = "p" if folder == "pyq" else "s"
     if not f.exists():
         return [], [], []
     data = json.loads(f.read_text(encoding="utf-8"))
@@ -102,7 +104,7 @@ def load_pyq(subject_id, chapter_ids):
         if str(q["chapter"]) not in chapter_ids:
             raise ContentError("%s: question %d names unknown chapter '%s'" % (where, n, q["chapter"]))
         questions.append({
-            "id": "%s-p%d" % (subject_id, n),
+            "id": "%s-%s%d" % (subject_id, prefix, n),
             "paper": q["paper"],
             "qno": str(q["qno"]),
             "chapter": str(q["chapter"]),
@@ -123,14 +125,15 @@ def load_pyq(subject_id, chapter_ids):
         chapters = {q["chapter"] for q in qs}
         if len(chapters) > 1:
             raise ContentError("%s: repeat '%s' spans chapters %s" % (where, key, sorted(chapters)))
-        if len({q["paper"] for q in qs}) < 2:
+        n_papers = len({q["paper"] for q in qs})
+        if n_papers < 2:
             continue  # same paper only: not a repeat across years
         qs.sort(key=lambda q: (-by_paper[q["paper"]]["year"], q["paper"], q["qno"]))
         repeats.append({
             "key": key,
             "chapter": qs[0]["chapter"],
             "topic": qs[0]["topic"],
-            "count": len(qs),
+            "count": n_papers,  # number of different papers it came in
             "questions": [q["id"] for q in qs],
         })
     repeats.sort(key=lambda r: (-r["count"], r["topic"]))
@@ -156,6 +159,7 @@ def build_subject(sid, s, data):
         if b["chapter"] not in chapter_ids:
             raise ContentError("bank-%s.md: unknown chapter '%s'" % (sid, b["chapter"]))
     papers, pyq, repeats = load_pyq(sid, set(chapter_ids))
+    s_papers, s_questions, s_repeats = load_pyq(sid, set(chapter_ids), "sqp")
 
     return {
         "id": sid,
@@ -171,9 +175,8 @@ def build_subject(sid, s, data):
         "units": units,
         "guides": guides,
         "bank": [{k: b[k] for k in ("id", "chapter", "marks", "type", "q", "a")} for b in bank],
-        "papers": papers,
-        "pyq": pyq,
-        "repeats": repeats,
+        "board": {"papers": papers, "questions": pyq, "repeats": repeats},
+        "sample": {"papers": s_papers, "questions": s_questions, "repeats": s_repeats},
     }
 
 
@@ -195,21 +198,22 @@ def build():
             "chapters": sum(len(u["chapters"]) for u in subj["units"]),
             "guides": len(subj["guides"]),
             "bank": len(subj["bank"]),
-            "pyq": len(subj["pyq"]),
+            "pyq": len(subj["board"]["questions"]),
+            "sample": len(subj["sample"]["questions"]),
         })
     (OUT / "index.json").write_text(json.dumps(
         {"session": data["session"], "subjects": index}, ensure_ascii=False, indent=1), encoding="utf-8")
     for i in index:
-        print("%-22s chapters %2d  guides %2d  bank %2d  past %3d" % (
-            i["id"], i["chapters"], i["guides"], i["bank"], i["pyq"]))
+        print("%-22s chapters %2d  guides %2d  bank %2d  board %3d  sample %3d" % (
+            i["id"], i["chapters"], i["guides"], i["bank"], i["pyq"], i["sample"]))
 
 
-def suggest_repeats(sid):
+def suggest_repeats(sid, folder="pyq"):
     """Print pairs of past-paper questions from different papers whose wording is alike."""
     data = json.loads((SKILL / "data" / "syllabus.json").read_text(encoding="utf-8"))
     s = data["subjects"][sid]
     ids = {c["id"] for u in s["units"] for c in u["chapters"]}
-    _, qs, _ = load_pyq(sid, ids)
+    _, qs, _ = load_pyq(sid, ids, folder)
     norm = lambda t: re.sub(r"\W+", " ", t.lower()).strip()
     for i, a in enumerate(qs):
         for b in qs[i + 1:]:
@@ -225,10 +229,11 @@ def suggest_repeats(sid):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--suggest-repeats", metavar="SUBJECT")
+    ap.add_argument("--folder", default="pyq", choices=["pyq", "sqp"], help="with --suggest-repeats")
     a = ap.parse_args()
     try:
         if a.suggest_repeats:
-            suggest_repeats(a.suggest_repeats)
+            suggest_repeats(a.suggest_repeats, a.folder)
         else:
             build()
     except ContentError as e:

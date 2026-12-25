@@ -1,5 +1,8 @@
 package com.cbse12.guide.ui
 
+/** Which kind of paper a question came from. */
+enum class PaperKind { BOARD, SAMPLE }
+
 /**
  * Screen labels. Subjects are taught in English, except language subjects, which use their own
  * language (Hindi Core in Hindi). Pick the set with [forLanguage].
@@ -30,7 +33,27 @@ data class Strings(
     val chapters: String,
     val repeatsBadge: (Int) -> String,
     val askedIn: String,
+    val papers: String,
+    val boardPapers: String,
+    val samplePapers: String,
+    val inSamplePapers: (Int) -> String,
+    val sampleRepeatedHeading: String,
+    val sampleRepeatedHint: String,
+    val otherSample: String,
+    val noSample: String,
+    val sampleDisclaimer: String,
+    val recurringBadge: (Int) -> String,
+    val seenIn: String,
 ) {
+    fun timesLabel(kind: PaperKind, n: Int) = if (kind == PaperKind.BOARD) askedTimes(n) else inSamplePapers(n)
+    fun repeatedTitle(kind: PaperKind) = if (kind == PaperKind.BOARD) repeatedHeading else sampleRepeatedHeading
+    fun repeatedHintFor(kind: PaperKind) = if (kind == PaperKind.BOARD) repeatedHint else sampleRepeatedHint
+    fun othersTitle(kind: PaperKind) = if (kind == PaperKind.BOARD) otherPast else otherSample
+    fun disclaimer(kind: PaperKind) = if (kind == PaperKind.BOARD) pastDisclaimer else sampleDisclaimer
+    fun emptyFor(kind: PaperKind) = if (kind == PaperKind.BOARD) noPast else noSample
+    fun kindTitle(kind: PaperKind) = if (kind == PaperKind.BOARD) boardPapers else samplePapers
+    fun occurrencesTitle(kind: PaperKind) = if (kind == PaperKind.BOARD) askedIn else seenIn
+
     companion object {
         val English = Strings(
             guide = "Guide",
@@ -58,6 +81,17 @@ data class Strings(
             chapters = "Chapters",
             repeatsBadge = { if (it == 1) "1 repeated question" else "$it repeated questions" },
             askedIn = "Asked in",
+            papers = "Papers",
+            boardPapers = "Board papers",
+            samplePapers = "CBSE sample papers",
+            inSamplePapers = { "In $it sample papers" },
+            sampleRepeatedHeading = "Topics CBSE sets again and again",
+            sampleRepeatedHint = "Each of these topics came in more than one official CBSE sample paper. Revise them first.",
+            otherSample = "Other sample-paper topics",
+            noSample = "No sample-paper topics mapped to this chapter yet.",
+            sampleDisclaimer = "Topics of questions in CBSE's official sample papers, in our own words. Open that sample paper to read the full question and its marking scheme. These are not board-exam questions.",
+            recurringBadge = { if (it == 1) "1 recurring topic" else "$it recurring topics" },
+            seenIn = "Came in",
         )
 
         val Hindi = Strings(
@@ -86,6 +120,17 @@ data class Strings(
             chapters = "भाग",
             repeatsBadge = { "$it दोहराए गए प्रश्न" },
             askedIn = "किसमें पूछा गया",
+            papers = "प्रश्न-पत्र",
+            boardPapers = "बोर्ड प्रश्न-पत्र",
+            samplePapers = "सीबीएसई प्रतिदर्श प्रश्न-पत्र",
+            inSamplePapers = { "$it प्रतिदर्श प्रश्न-पत्रों में" },
+            sampleRepeatedHeading = "बार-बार आने वाले विषय",
+            sampleRepeatedHint = "ये विषय सीबीएसई के एक से अधिक प्रतिदर्श प्रश्न-पत्रों में आए हैं। इन्हें पहले दोहराएँ।",
+            otherSample = "प्रतिदर्श प्रश्न-पत्रों के अन्य विषय",
+            noSample = "इस भाग के लिए प्रतिदर्श प्रश्न-पत्रों के विषय अभी नहीं जोड़े गए हैं।",
+            sampleDisclaimer = "सीबीएसई के आधिकारिक प्रतिदर्श प्रश्न-पत्रों के प्रश्नों के विषय, हमारे अपने शब्दों में। पूरा प्रश्न और अंक-योजना उसी प्रश्न-पत्र में देखें। ये बोर्ड परीक्षा के प्रश्न नहीं हैं।",
+            recurringBadge = { "$it बार-बार आने वाले विषय" },
+            seenIn = "किसमें आया",
         )
 
         fun forLanguage(language: String): Strings = if (language == "hi") Hindi else English

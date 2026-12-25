@@ -83,7 +83,7 @@ fun BankCard(q: BankQuestion, s: Strings, chapterName: String? = null) {
 
 /** A real past-paper question; a repeated one is highlighted with every paper it came in. */
 @Composable
-fun PastCard(item: PastItem, s: Strings, chapterName: String? = null) {
+fun PastCard(item: PastItem, s: Strings, kind: PaperKind, chapterName: String? = null) {
     val q = item.question
     Card(
         Modifier.fillMaxWidth(),
@@ -92,30 +92,30 @@ fun PastCard(item: PastItem, s: Strings, chapterName: String? = null) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                 Tag(s.marks(q.marks))
-                if (item.isRepeated) Tag(s.askedTimes(item.timesAsked), highlight = true)
+                if (item.isRepeated) Tag(s.timesLabel(kind, item.timesAsked), highlight = true)
             }
             Text(PastPapers.reference(q, item.paper), style = MaterialTheme.typography.labelLarge,
                 color = MaterialTheme.colorScheme.primary)
             if (chapterName != null) Note(chapterName)
             Text(q.topic, style = MaterialTheme.typography.titleSmall)
             if (q.question.isNotBlank()) Text(q.question, style = MaterialTheme.typography.bodyLarge)
-            if (item.isRepeated) Occurrences(item.occurrences, s)
+            if (item.isRepeated) Occurrences(item.occurrences, s.occurrencesTitle(kind))
             if (q.solution.isNotBlank()) Answer(q.solution, s)
         }
     }
 }
 
 @Composable
-private fun Occurrences(list: List<Pair<PastQuestion, Paper?>>, s: Strings) {
+private fun Occurrences(list: List<Pair<PastQuestion, Paper?>>, title: String) {
     Column {
-        Text(s.askedIn, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
+        Text(title, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
         list.forEach { (q, p) -> Text("• " + PastPapers.reference(q, p), style = MaterialTheme.typography.bodySmall) }
     }
 }
 
 /** One repeated question in a chapter: the topic, how often, every paper and number, and a solution. */
 @Composable
-fun RepeatCard(view: RepeatView, s: Strings) {
+fun RepeatCard(view: RepeatView, s: Strings, kind: PaperKind) {
     val first = view.occurrences.firstOrNull()?.first
     Card(
         Modifier.fillMaxWidth(),
@@ -124,12 +124,12 @@ fun RepeatCard(view: RepeatView, s: Strings) {
     ) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                Tag(s.askedTimes(view.group.count), highlight = true)
+                Tag(s.timesLabel(kind, view.group.count), highlight = true)
                 if (first != null) Tag(s.marks(first.marks))
             }
             Text(view.group.topic, style = MaterialTheme.typography.titleMedium)
             first?.question?.takeIf { it.isNotBlank() }?.let { Text(it, style = MaterialTheme.typography.bodyLarge) }
-            Occurrences(view.occurrences, s)
+            Occurrences(view.occurrences, s.occurrencesTitle(kind))
             val solution = view.occurrences.map { it.first.solution }.firstOrNull { it.isNotBlank() }
             if (solution != null) Answer(solution, s)
         }

@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -46,6 +47,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.cbse12.guide.data.ChapterPast
 import com.cbse12.guide.data.ContentIndex
 import com.cbse12.guide.data.PastPapers
 import com.cbse12.guide.data.Subject
@@ -105,7 +107,8 @@ fun HomeScreen(index: ContentIndex, studied: Set<String>, onSubject: (String) ->
                         Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                             Tag("${s.chapters} " + if (s.language == "hi") "भाग" else "chapters")
                             if (s.guides > 0) Tag("${s.guides} guides")
-                            if (s.pyq > 0) Tag("${s.pyq} past Qs")
+                            if (s.pyq > 0) Tag("${s.pyq} board Qs")
+                            if (s.sample > 0) Tag("${s.sample} sample-paper Qs")
                             Tag("${s.bank} practice")
                         }
                         if (done > 0) {
@@ -138,7 +141,7 @@ fun SubjectScreen(
         ) {
             item {
                 OutlinedButton(onClick = onBank, modifier = Modifier.fillMaxWidth()) {
-                    Text("${s.questionBank}: ${s.pastPapers} · ${s.practice}")
+                    Text("${s.questionBank}: ${s.papers} · ${s.practice}")
                 }
             }
             if (subject.notes.isNotEmpty() || subject.notExamined.isNotEmpty()) item { ExamNotes(subject, s) }
@@ -152,13 +155,17 @@ fun SubjectScreen(
                 }
                 items(unit.chapters, key = { "c-${it.id}" }) { ch ->
                     val done = "${subject.id}/${ch.id}" in studied
-                    val repeats = PastPapers.repeatCount(subject, ch.id)
+                    val repeats = PastPapers.repeatCount(subject.board, ch.id)
+                    val recurring = PastPapers.repeatCount(subject.sample, ch.id)
                     Card(Modifier.fillMaxWidth().clickable { onChapter(ch.id) }) {
                         Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
                             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                                 Text(chapterTitle(subject, ch.id, ch.name), style = MaterialTheme.typography.bodyLarge)
                                 ch.note?.let { Note(it) }
-                                if (repeats > 0) Tag(s.repeatsBadge(repeats), highlight = true)
+                                if (repeats > 0 || recurring > 0) Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                    if (repeats > 0) Tag(s.repeatsBadge(repeats), highlight = true)
+                                    if (recurring > 0) Tag(s.recurringBadge(recurring), highlight = true)
+                                }
                             }
                             if (done) Icon(Icons.Filled.CheckCircle, contentDescription = s.studied,
                                 tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(22.dp))
@@ -205,24 +212,30 @@ fun ChapterScreen(
     val chapters = subject.chapters
     val pos = chapters.indexOfFirst { it.id == chapterId }
     val chapter = chapters.getOrNull(pos) ?: return
-    val past = PastPapers.forChapter(subject, chapterId)
+    val board = PastPapers.forChapter(subject.board, chapterId)
+    val sample = PastPapers.forChapter(subject.sample, chapterId)
     val bank = subject.bank.filter { it.chapter == chapterId }
-    val pastCount = past.repeated.size + past.others.size
+    val paperCount = board.size + sample.size
+    val repeatedCount = board.repeated.size + sample.repeated.size
     var tab by rememberSaveable(chapterId) { mutableIntStateOf(0) }
 
     Screen(chapterTitle(subject, chapter.id, chapter.name), subject.title, onBack) { pad ->
         Column(Modifier.padding(top = pad.calculateTopPadding()).fillMaxSize()) {
             PrimaryTabRow(selectedTabIndex = tab) {
-                listOf(s.guide, "${s.practice} (${bank.size})", "${s.pastPapers} ($pastCount)").forEachIndexed { i, label ->
+                listOf(s.guide, "${s.practice} (${bank.size})", "${s.papers} ($paperCount)").forEachIndexed { i, label ->
                     Tab(selected = tab == i, onClick = { tab = i }, text = { Text(label, maxLines = 1) })
                 }
             }
             when (tab) {
                 0 -> Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp)) {
-                    if (past.repeated.isNotEmpty()) {
+                    if (repeatedCount > 0) {
                         Card(Modifier.fillMaxWidth().clickable { tab = 2 },
                             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer)) {
-                            Text("${s.repeatsBadge(past.repeated.size)} → ${s.pastPapers}",
+                            val label = listOfNotNull(
+                                board.repeated.size.takeIf { it > 0 }?.let(s.repeatsBadge),
+                                sample.repeated.size.takeIf { it > 0 }?.let(s.recurringBadge),
+                            ).joinToString(" · ")
+                            Text("$label → ${s.papers}",
                                 modifier = Modifier.padding(12.dp), color = MaterialTheme.colorScheme.onErrorContainer)
                         }
                         Spacer(Modifier.height(12.dp))
@@ -247,24 +260,42 @@ fun ChapterScreen(
                     items(bank, key = { it.id }) { BankCard(it, s) }
                 }
                 else -> LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    item { Note(s.pastDisclaimer) }
-                    if (pastCount == 0) item { EmptyNote(s.noPast) }
-                    if (past.repeated.isNotEmpty()) {
-                        item {
-                            Text(s.repeatedHeading, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.error)
-                            Note(s.repeatedHint)
-                        }
-                        items(past.repeated, key = { "r-" + it.group.key }) { RepeatCard(it, s) }
-                    }
-                    if (past.others.isNotEmpty()) {
-                        if (past.repeated.isNotEmpty()) item {
-                            Text(s.otherPast, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
-                        }
-                        items(past.others, key = { it.question.id }) { PastCard(it, s) }
-                    }
+                    // Sections with something in them first; board papers before sample papers.
+                    val sections = listOf(PaperKind.BOARD to board, PaperKind.SAMPLE to sample)
+                        .sortedBy { it.second.isEmpty }
+                    sections.forEach { (kind, past) -> paperSection(kind, past, s) }
                 }
             }
         }
+    }
+}
+
+/** One kind of paper in a chapter: heading, note, repeated topics highlighted, then the rest. */
+private fun LazyListScope.paperSection(kind: PaperKind, past: ChapterPast, s: Strings) {
+    item(key = "h-$kind") {
+        Column(Modifier.padding(top = 8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Text(s.kindTitle(kind), style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+            Note(s.disclaimer(kind))
+        }
+    }
+    if (past.isEmpty) {
+        item(key = "e-$kind") { EmptyNote(s.emptyFor(kind)) }
+        return
+    }
+    if (past.repeated.isNotEmpty()) {
+        item(key = "rh-$kind") {
+            Column {
+                Text(s.repeatedTitle(kind), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.error)
+                Note(s.repeatedHintFor(kind))
+            }
+        }
+        items(past.repeated, key = { "r-$kind-" + it.group.key }) { RepeatCard(it, s, kind) }
+    }
+    if (past.others.isNotEmpty()) {
+        if (past.repeated.isNotEmpty()) item(key = "oh-$kind") {
+            Text(s.othersTitle(kind), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
+        }
+        items(past.others, key = { "o-$kind-" + it.question.id }) { PastCard(it, s, kind) }
     }
 }
 
@@ -273,37 +304,42 @@ fun ChapterScreen(
 @Composable
 fun BankScreen(subject: Subject, onBack: () -> Unit) {
     val s = Strings.forLanguage(subject.language)
-    var tab by rememberSaveable { mutableIntStateOf(if (subject.pyq.isEmpty()) 1 else 0) }
+    // Tabs: board papers, sample papers, practice. Open on the first one with something in it.
+    val counts = listOf(subject.board.questions.size, subject.sample.questions.size, subject.bank.size)
+    var tab by rememberSaveable { mutableIntStateOf(counts.indexOfFirst { it > 0 }.coerceAtLeast(0)) }
     var chapterIdx by rememberSaveable { mutableIntStateOf(0) }
     var marksIdx by rememberSaveable { mutableIntStateOf(0) }
     var repeatedOnly by rememberSaveable { mutableStateOf(false) }
 
     val chapters = subject.chapters
     val chapter = chapters.getOrNull(chapterIdx - 1)?.id
-    val markValues = (if (tab == 0) subject.pyq.map { it.marks } else subject.bank.map { it.marks }).distinct().sorted()
+    val set = when (tab) { 0 -> subject.board; 1 -> subject.sample; else -> null }
+    val kind = if (tab == 0) PaperKind.BOARD else PaperKind.SAMPLE
+    val markValues = (set?.questions?.map { it.marks } ?: subject.bank.map { it.marks }).distinct().sorted()
     val marks = markValues.getOrNull(marksIdx - 1)
     val names = chapters.associate { it.id to chapterTitle(subject, it.id, it.name) }
 
     Screen(s.questionBank, subject.title, onBack) { pad ->
         Column(Modifier.padding(top = pad.calculateTopPadding()).fillMaxSize()) {
             PrimaryTabRow(selectedTabIndex = tab) {
-                listOf("${s.pastPapers} (${subject.pyq.size})", "${s.practice} (${subject.bank.size})").forEachIndexed { i, label ->
-                    Tab(selected = tab == i, onClick = { tab = i; marksIdx = 0 }, text = { Text(label, maxLines = 1) })
+                listOf(s.boardPapers, s.samplePapers, s.practice).forEachIndexed { i, label ->
+                    Tab(selected = tab == i, onClick = { tab = i; marksIdx = 0; repeatedOnly = false },
+                        text = { Text("$label (${counts[i]})", maxLines = 2) })
                 }
             }
             Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 FilterChipRow(listOf(s.allChapters) + chapters.map { names.getValue(it.id) }, chapterIdx) { chapterIdx = it }
                 FilterChipRow(listOf(s.allMarks) + markValues.map { s.marks(it) }, marksIdx.coerceAtMost(markValues.size)) { marksIdx = it }
-                if (tab == 0 && subject.repeats.isNotEmpty()) {
-                    FilterChipRow(listOf(s.repeatedHeading), if (repeatedOnly) 0 else -1) { repeatedOnly = !repeatedOnly }
+                if (set != null && set.repeats.isNotEmpty()) {
+                    FilterChipRow(listOf(s.repeatedTitle(kind)), if (repeatedOnly) 0 else -1) { repeatedOnly = !repeatedOnly }
                 }
             }
-            if (tab == 0) {
-                val list = PastPapers.items(subject, chapter, marks).filter { !repeatedOnly || it.isRepeated }
+            if (set != null) {
+                val list = PastPapers.items(set, chapter, marks).filter { !repeatedOnly || it.isRepeated }
                 LazyColumn(contentPadding = PaddingValues(16.dp, 0.dp, 16.dp, 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    item { Note(s.pastDisclaimer) }
-                    if (list.isEmpty()) item { EmptyNote(s.noPast) }
-                    items(list, key = { it.question.id }) { PastCard(it, s, names[it.question.chapter]) }
+                    item { Note(s.disclaimer(kind)) }
+                    if (list.isEmpty()) item { EmptyNote(s.emptyFor(kind)) }
+                    items(list, key = { it.question.id }) { PastCard(it, s, kind, names[it.question.chapter]) }
                 }
             } else {
                 val list = subject.bank.filter { (chapter == null || it.chapter == chapter) && (marks == null || it.marks == marks) }
