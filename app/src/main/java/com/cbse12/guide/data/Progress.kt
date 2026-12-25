@@ -1,6 +1,7 @@
 package com.cbse12.guide.data
 
 import android.content.Context
+import androidx.core.content.edit
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -18,7 +19,7 @@ class Progress(context: Context) {
         val key = "$subject/$chapter"
         val next = if (done) _studied.value + key else _studied.value - key
         _studied.value = next
-        prefs.edit().putStringSet(KEY, next).apply()
+        prefs.edit { putStringSet(KEY, next) }
     }
 
     fun countFor(subject: String, studied: Set<String>) = studied.count { it.startsWith("$subject/") }

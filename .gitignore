@@ -24,3 +24,6 @@ app/src/main/assets/content/
 .DS_Store
 Thumbs.db
 __pycache__/
+
+# CBSE papers for reference (CBSE copyright, large): keep out of Git
+/cbse-12-papers/
