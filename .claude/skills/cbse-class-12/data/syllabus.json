@@ -1,0 +1,3196 @@
+{
+ "class": "12",
+ "session": "2026-27",
+ "curriculum_base": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/",
+ "sqp_base": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/",
+ "subjects": {
+  "maths": {
+   "code": "041",
+   "title": "Mathematics",
+   "aliases": [
+    "mathematics",
+    "math"
+   ],
+   "max_marks": 80,
+   "minutes": 180,
+   "levels": {
+    "R": 55,
+    "A": 25,
+    "H": 20
+   },
+   "pdf": "Maths_SecP2_2026-27.pdf",
+   "sqp": "Maths",
+   "units": [
+    {
+     "name": "Relations and Functions",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "1",
+       "name": "Relations and Functions"
+      },
+      {
+       "id": "2",
+       "name": "Inverse Trigonometric Functions"
+      }
+     ]
+    },
+    {
+     "name": "Algebra",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "3",
+       "name": "Matrices"
+      },
+      {
+       "id": "4",
+       "name": "Determinants"
+      }
+     ]
+    },
+    {
+     "name": "Calculus",
+     "marks": 35,
+     "chapters": [
+      {
+       "id": "5",
+       "name": "Continuity and Differentiability"
+      },
+      {
+       "id": "6",
+       "name": "Application of Derivatives",
+       "note": "rate of change, increasing/decreasing, maxima and minima"
+      },
+      {
+       "id": "7",
+       "name": "Integrals"
+      },
+      {
+       "id": "8",
+       "name": "Application of Integrals",
+       "note": "lines, circles, parabolas, ellipses in standard form"
+      },
+      {
+       "id": "9",
+       "name": "Differential Equations",
+       "note": "separable, homogeneous, linear"
+      }
+     ]
+    },
+    {
+     "name": "Vectors and Three-dimensional Geometry",
+     "marks": 14,
+     "chapters": [
+      {
+       "id": "10",
+       "name": "Vector Algebra"
+      },
+      {
+       "id": "11",
+       "name": "Three-dimensional Geometry",
+       "note": "lines only"
+      }
+     ]
+    },
+    {
+     "name": "Linear Programming",
+     "marks": 5,
+     "chapters": [
+      {
+       "id": "12",
+       "name": "Linear Programming",
+       "note": "graphical, two variables"
+      }
+     ]
+    },
+    {
+     "name": "Probability",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "13",
+       "name": "Probability",
+       "note": "conditional, independence, total probability, Bayes"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       18,
+       0
+      ],
+      [
+       "AR",
+       1,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "VSA",
+       2,
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       3,
+       6,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "LA",
+       5,
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "CASE",
+       4,
+       3,
+       0
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Calculators are not allowed.",
+    "Two of the three case questions carry an internal choice in one part."
+   ],
+   "notes": [
+    "No longer listed: composition and inverse of functions beyond one-one and onto, tangents and normals, approximations, Rolle's and Mean Value theorems, planes, scalar triple product, random variables and binomial distribution."
+   ],
+   "banned": [
+    [
+     "equation of (the |a )?plane|coplanar",
+     "planes are not listed"
+    ],
+    [
+     "random variable|binomial distribution|bernoulli trial|probability distribution",
+     "random variables and distributions are not listed"
+    ],
+    [
+     "scalar triple",
+     "scalar triple product is not listed"
+    ],
+    [
+     "rolle|mean value theorem|lagrange",
+     "these theorems are not listed"
+    ],
+    [
+     "(tangents?|normals?) to the curve|approximate value",
+     "tangents, normals and approximations are not listed"
+    ],
+    [
+     "elementary (row |column )?(operation|transformation)",
+     "elementary operations are not listed"
+    ],
+    [
+     "limit of a sum",
+     "definite integral as a limit of a sum is not listed"
+    ]
+   ]
+  },
+  "applied-maths": {
+   "code": "241",
+   "title": "Applied Mathematics",
+   "aliases": [
+    "applied",
+    "applied-mathematics"
+   ],
+   "max_marks": 80,
+   "minutes": 180,
+   "levels": {
+    "R": 45,
+    "A": 30,
+    "H": 25
+   },
+   "pdf": "Applied_Mathematics_SecP2_2026-27.pdf",
+   "sqp": "Applied-Maths",
+   "units": [
+    {
+     "name": "Numbers, Quantification and Numerical Applications",
+     "marks": 11,
+     "chapters": [
+      {
+       "id": "1",
+       "name": "Modulo arithmetic, alligation, boats, pipes, races, inequalities"
+      }
+     ]
+    },
+    {
+     "name": "Algebra",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "2",
+       "name": "Matrices, determinants, systems of equations"
+      }
+     ]
+    },
+    {
+     "name": "Calculus",
+     "marks": 15,
+     "chapters": [
+      {
+       "id": "3a",
+       "name": "Derivatives and applications, marginal cost and revenue, maxima and minima"
+      },
+      {
+       "id": "3b",
+       "name": "Integration, area, surplus, differential equations"
+      }
+     ]
+    },
+    {
+     "name": "Probability Distributions",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "4",
+       "name": "Random variables, expectation, variance, binomial, Poisson, normal"
+      }
+     ]
+    },
+    {
+     "name": "Inferential Statistics",
+     "marks": 5,
+     "chapters": [
+      {
+       "id": "5",
+       "name": "Population, sample, parameter, statistic, one-sample t-test"
+      }
+     ]
+    },
+    {
+     "name": "Time-based Data",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "6",
+       "name": "Time series, moving average, straight-line trend"
+      }
+     ]
+    },
+    {
+     "name": "Financial Mathematics",
+     "marks": 15,
+     "chapters": [
+      {
+       "id": "7",
+       "name": "Perpetuity, sinking fund, bonds, EMI, CAGR, linear depreciation"
+      }
+     ]
+    },
+    {
+     "name": "Linear Programming",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "8",
+       "name": "Formulation and graphical solution"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       18,
+       0
+      ],
+      [
+       "AR",
+       1,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "VSA",
+       2,
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       3,
+       6,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "LA",
+       5,
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "CASE",
+       4,
+       3,
+       0
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Calculators are not allowed.",
+    "Two of the three case questions carry an internal choice in one part."
+   ],
+   "notes": [
+    "The skill's level split for this subject is an estimate; the syllabus text did not give a readable table."
+   ],
+   "banned": []
+  },
+  "physics": {
+   "code": "042",
+   "title": "Physics",
+   "aliases": [
+    "phy"
+   ],
+   "max_marks": 70,
+   "minutes": 180,
+   "levels": {
+    "R": 38,
+    "A": 32,
+    "H": 30
+   },
+   "pdf": "Physics_SecP2_2026-27.pdf",
+   "sqp": "Physics",
+   "units": [
+    {
+     "name": "Electrostatics and Current Electricity",
+     "marks": 16,
+     "chapters": [
+      {
+       "id": "1",
+       "name": "Electric Charges and Fields"
+      },
+      {
+       "id": "2",
+       "name": "Electrostatic Potential and Capacitance"
+      },
+      {
+       "id": "3",
+       "name": "Current Electricity"
+      }
+     ]
+    },
+    {
+     "name": "Magnetism, Induction and Alternating Currents",
+     "marks": 17,
+     "chapters": [
+      {
+       "id": "4",
+       "name": "Moving Charges and Magnetism"
+      },
+      {
+       "id": "5",
+       "name": "Magnetism and Matter"
+      },
+      {
+       "id": "6",
+       "name": "Electromagnetic Induction"
+      },
+      {
+       "id": "7",
+       "name": "Alternating Current"
+      }
+     ]
+    },
+    {
+     "name": "Electromagnetic Waves and Optics",
+     "marks": 18,
+     "chapters": [
+      {
+       "id": "8",
+       "name": "Electromagnetic Waves"
+      },
+      {
+       "id": "9",
+       "name": "Ray Optics and Optical Instruments"
+      },
+      {
+       "id": "10",
+       "name": "Wave Optics"
+      }
+     ]
+    },
+    {
+     "name": "Dual Nature, Atoms and Nuclei",
+     "marks": 12,
+     "chapters": [
+      {
+       "id": "11",
+       "name": "Dual Nature of Radiation and Matter"
+      },
+      {
+       "id": "12",
+       "name": "Atoms"
+      },
+      {
+       "id": "13",
+       "name": "Nuclei"
+      }
+     ]
+    },
+    {
+     "name": "Electronic Devices",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "14",
+       "name": "Semiconductor Electronics"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       12,
+       0
+      ],
+      [
+       "AR",
+       1,
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "VSA",
+       2,
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       3,
+       7,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "CASE",
+       4,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "LA",
+       5,
+       3,
+       3
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Calculators are not allowed. Give any physical constants the questions need."
+   ],
+   "notes": [
+    "Formula only, no derivation: energy stored in a capacitor; Young's fringe width.",
+    "Qualitative only: solenoid field, bar-magnet field and torque, single-slit central maximum, hydrogen spectrum, energy bands.",
+    "NCERT passages marked as excluded for 2026-27 are not tested."
+   ],
+   "banned": [
+    [
+     "radioactiv|half.?life|decay constant|alpha decay|beta decay",
+     "radioactivity is not listed"
+    ],
+    [
+     "potentiometer|met(re|er) bridge",
+     "potentiometer and metre bridge are not in theory"
+    ],
+    [
+     "zener|\\bLED\\b|photodiode|solar cell|transistor|logic gate",
+     "only the junction diode and rectifier are listed"
+    ],
+    [
+     "polari[sz]ation of light|brewster|malus|resolving power",
+     "polarisation of light and resolving power are not listed"
+    ],
+    [
+     "cyclotron|toroid|van de graaff",
+     "not listed"
+    ],
+    [
+     "davisson",
+     "Davisson-Germer experiment is not listed"
+    ],
+    [
+     "colou?r code",
+     "resistor colour code is not listed"
+    ],
+    [
+     "magnetic declination|angle of dip|earth's magnetism",
+     "Earth's magnetism is not listed"
+    ]
+   ]
+  },
+  "chemistry": {
+   "code": "043",
+   "title": "Chemistry",
+   "aliases": [
+    "chem"
+   ],
+   "max_marks": 70,
+   "minutes": 180,
+   "levels": {
+    "R": 40,
+    "A": 30,
+    "H": 30
+   },
+   "pdf": "Chemistry_SecP2_2026-27.pdf",
+   "sqp": "Chemistry",
+   "units": [
+    {
+     "name": "Solutions",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "1",
+       "name": "Solutions"
+      }
+     ]
+    },
+    {
+     "name": "Electrochemistry",
+     "marks": 9,
+     "chapters": [
+      {
+       "id": "2",
+       "name": "Electrochemistry"
+      }
+     ]
+    },
+    {
+     "name": "Chemical Kinetics",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "3",
+       "name": "Chemical Kinetics"
+      }
+     ]
+    },
+    {
+     "name": "d- and f-Block Elements",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "4",
+       "name": "d- and f-Block Elements"
+      }
+     ]
+    },
+    {
+     "name": "Coordination Compounds",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "5",
+       "name": "Coordination Compounds"
+      }
+     ]
+    },
+    {
+     "name": "Haloalkanes and Haloarenes",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "6",
+       "name": "Haloalkanes and Haloarenes"
+      }
+     ]
+    },
+    {
+     "name": "Alcohols, Phenols and Ethers",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "7",
+       "name": "Alcohols, Phenols and Ethers"
+      }
+     ]
+    },
+    {
+     "name": "Aldehydes, Ketones and Carboxylic Acids",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "8",
+       "name": "Aldehydes, Ketones and Carboxylic Acids"
+      }
+     ]
+    },
+    {
+     "name": "Amines",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "9",
+       "name": "Amines"
+      }
+     ]
+    },
+    {
+     "name": "Biomolecules",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "10",
+       "name": "Biomolecules"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       12,
+       0
+      ],
+      [
+       "AR",
+       1,
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "VSA",
+       2,
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       3,
+       7,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "CASE",
+       4,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "LA",
+       5,
+       3,
+       3
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Log tables and calculators are not allowed. Give log values the questions need."
+   ],
+   "notes": [
+    "School-assessed only: Surface Chemistry; Isolation of Elements; Polymers; Chemistry in Everyday Life.",
+    "Solid State and p-Block Elements are not in the list.",
+    "The question-paper design says no chapter-wise weightage is fixed, so unit marks are a guide."
+   ],
+   "banned": [
+    [
+     "unit cell|crystal lattice|packing efficiency|schottky|frenkel",
+     "Solid State is not in the syllabus"
+    ],
+    [
+     "adsorption|colloid|emulsion|tyndall",
+     "Surface Chemistry is school-assessed only"
+    ],
+    [
+     "froth floatation|zone refining|ellingham|mond process",
+     "Isolation of Elements is school-assessed only"
+    ],
+    [
+     "polymeri[sz]ation|bakelite|nylon|buna",
+     "Polymers are school-assessed only"
+    ],
+    [
+     "analgesic|antacid|tranquili[sz]er|antihistamine|artificial sweeten",
+     "Chemistry in Everyday Life is school-assessed only"
+    ],
+    [
+     "interhalogen|noble gas compound|ostwald process|contact process",
+     "p-Block is not in the syllabus"
+    ]
+   ]
+  },
+  "biology": {
+   "code": "044",
+   "title": "Biology",
+   "aliases": [
+    "bio"
+   ],
+   "max_marks": 70,
+   "minutes": 180,
+   "levels": {
+    "R": 50,
+    "A": 30,
+    "H": 20
+   },
+   "pdf": "Biology_SecP2_2026-27.pdf",
+   "sqp": "Biology",
+   "units": [
+    {
+     "name": "Reproduction",
+     "marks": 16,
+     "chapters": [
+      {
+       "id": "1",
+       "name": "Sexual Reproduction in Flowering Plants"
+      },
+      {
+       "id": "2",
+       "name": "Human Reproduction"
+      },
+      {
+       "id": "3",
+       "name": "Reproductive Health"
+      }
+     ]
+    },
+    {
+     "name": "Genetics and Evolution",
+     "marks": 20,
+     "chapters": [
+      {
+       "id": "4",
+       "name": "Principles of Inheritance and Variation"
+      },
+      {
+       "id": "5",
+       "name": "Molecular Basis of Inheritance"
+      },
+      {
+       "id": "6",
+       "name": "Evolution"
+      }
+     ]
+    },
+    {
+     "name": "Biology and Human Welfare",
+     "marks": 12,
+     "chapters": [
+      {
+       "id": "7",
+       "name": "Human Health and Disease"
+      },
+      {
+       "id": "8",
+       "name": "Microbes in Human Welfare"
+      }
+     ]
+    },
+    {
+     "name": "Biotechnology",
+     "marks": 12,
+     "chapters": [
+      {
+       "id": "9",
+       "name": "Biotechnology: Principles and Processes"
+      },
+      {
+       "id": "10",
+       "name": "Biotechnology and its Applications"
+      }
+     ]
+    },
+    {
+     "name": "Ecology and Environment",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "11",
+       "name": "Organisms and Populations",
+       "note": "population attributes and interactions"
+      },
+      {
+       "id": "12",
+       "name": "Ecosystem",
+       "note": "structure, productivity, decomposition, energy flow, pyramids"
+      },
+      {
+       "id": "13",
+       "name": "Biodiversity and Conservation"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       12,
+       0
+      ],
+      [
+       "AR",
+       1,
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "VSA",
+       2,
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       3,
+       7,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "CASE",
+       4,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "LA",
+       5,
+       3,
+       3
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Draw neat, labelled diagrams where needed."
+   ],
+   "notes": [
+    "School-assessed only: Environmental Issues.",
+    "Reproduction in Organisms and Strategies for Food Production are not in the list; nor are adaptations, ecological succession and nutrient cycling."
+   ],
+   "banned": [
+    [
+     "succession|nutrient cycl|carbon cycle|phosphorus cycle",
+     "succession and nutrient cycles are not listed"
+    ],
+    [
+     "animal husbandry|inbreeding depression|single cell protein|tissue culture|plant breeding",
+     "Strategies for Food Production is not in the syllabus"
+    ],
+    [
+     "kangaroo rat|xerophyt|osmoregulat|thermoregulat",
+     "organism adaptations are not listed"
+    ],
+    [
+     "electrostatic precipitator|catalytic converter|eutrophication|montreal protocol",
+     "Environmental Issues is school-assessed only"
+    ]
+   ]
+  },
+  "english-core": {
+   "code": "301",
+   "title": "English Core",
+   "aliases": [
+    "english",
+    "eng"
+   ],
+   "language": true,
+   "max_marks": 80,
+   "minutes": 180,
+   "levels": {
+    "R": 30,
+    "A": 35,
+    "H": 35
+   },
+   "pdf": "English_core_SecP2_2026-27.pdf",
+   "sqp": "EnglishCore",
+   "units": [
+    {
+     "name": "Reading Skills",
+     "marks": 22,
+     "chapters": [
+      {
+       "id": "read",
+       "name": "Unseen passage 12 marks, case-based passage 10 marks"
+      }
+     ]
+    },
+    {
+     "name": "Creative Writing Skills",
+     "marks": 18,
+     "chapters": [
+      {
+       "id": "write",
+       "name": "Notice, invitation and reply, letter, article or report"
+      }
+     ]
+    },
+    {
+     "name": "Literature: Flamingo and Vistas",
+     "marks": 40,
+     "chapters": [
+      {
+       "id": "flamingo",
+       "name": "Flamingo"
+      },
+      {
+       "id": "vistas",
+       "name": "Vistas"
+      }
+     ]
+    }
+   ],
+   "bank_groups": {
+    "write": 1,
+    "flamingo": 1,
+    "vistas": 1
+   },
+   "pools": {
+    "prose": [
+     "The Last Lesson",
+     "Lost Spring",
+     "Deep Water",
+     "The Rattrap",
+     "Indigo",
+     "Poets and Pancakes",
+     "The Interview",
+     "Going Places"
+    ],
+    "poetry": [
+     "My Mother at Sixty-Six",
+     "Keeping Quiet",
+     "A Thing of Beauty",
+     "A Roadside Stand",
+     "Aunt Jennifer's Tigers"
+    ],
+    "vistas": [
+     "The Third Level",
+     "The Tiger King",
+     "Journey to the End of the Earth",
+     "The Enemy",
+     "On the Face of It",
+     "Memories of Childhood"
+    ]
+   },
+   "pattern": [
+    {
+     "name": "A Reading",
+     "slots": [
+      [
+       "TASK",
+       12,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       10,
+       1,
+       0
+      ]
+     ],
+     "tasks": [
+      {
+       "task": "Unseen factual, descriptive or literary passage: MCQ, objective and 40-50 word answers"
+      },
+      {
+       "task": "Case-based passage with chart or data (both passages together 700-750 words)"
+      }
+     ]
+    },
+    {
+     "name": "B Writing",
+     "slots": [
+      [
+       "TASK",
+       4,
+       2,
+       2
+      ],
+      [
+       "TASK",
+       5,
+       2,
+       2
+      ]
+     ],
+     "tasks": [
+      {
+       "task": "Notice, up to 50 words, one of two (format 1, content 2, accuracy 1)"
+      },
+      {
+       "task": "Formal or informal invitation or reply, up to 50 words, one of two (format 1, content 2, accuracy 1)"
+      },
+      {
+       "task": "Job application with bio-data, or letter to the editor, 120-150 words (format 1, organisation 1, content 2, accuracy 1)"
+      },
+      {
+       "task": "Article or report, 120-150 words (format 1, organisation 1, content 2, accuracy 1)"
+      }
+     ]
+    },
+    {
+     "name": "C Literature",
+     "slots": [
+      [
+       "TASK",
+       6,
+       1,
+       1
+      ],
+      [
+       "TASK",
+       4,
+       1,
+       1
+      ],
+      [
+       "TASK",
+       6,
+       1,
+       1
+      ],
+      [
+       "TASK",
+       10,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       4,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       5,
+       2,
+       2
+      ]
+     ],
+     "tasks": [
+      {
+       "task": "Poetry extract, one of two, 6 x 1",
+       "pool": "poetry",
+       "pick": 2
+      },
+      {
+       "task": "Vistas prose extract, one of two, 4 x 1",
+       "pool": "vistas",
+       "pick": 2
+      },
+      {
+       "task": "Flamingo prose extract, one of two, 6 x 1",
+       "pool": "prose",
+       "pick": 2
+      },
+      {
+       "task": "Flamingo short answers, 5 of 6, 2 marks each, 40-50 words (mix prose and poetry)",
+       "pool": "prose",
+       "pick": 6
+      },
+      {
+       "task": "Vistas short answers, 2 of 3, 2 marks each, 40-50 words",
+       "pool": "vistas",
+       "pick": 3
+      },
+      {
+       "task": "Flamingo long answer, one of two, 120-150 words",
+       "pool": "prose",
+       "pick": 2
+      },
+      {
+       "task": "Vistas long answer, one of two, 120-150 words",
+       "pool": "vistas",
+       "pick": 2
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "Literature is copyrighted. Ask the student to open the textbook, or use a very short extract and name the text; do not reprint poems or pages."
+   ],
+   "banned": [
+    [
+     "elementary school classroom|evans tries|should wizard",
+     "this text has been removed from the course"
+    ]
+   ]
+  },
+  "hindi-core": {
+   "code": "302",
+   "title": "Hindi Core (हिंदी आधार)",
+   "aliases": [
+    "hindi"
+   ],
+   "language": true,
+   "max_marks": 80,
+   "minutes": 180,
+   "levels": {
+    "R": 40,
+    "A": 30,
+    "H": 30
+   },
+   "pdf": "Hindi_Core_SecP2_2026-27.pdf",
+   "sqp": "HindiCore",
+   "units": [
+    {
+     "name": "अपठित बोध",
+     "marks": 18,
+     "chapters": [
+      {
+       "id": "apathit",
+       "name": "गद्यांश 10, पद्यांश 8"
+      }
+     ]
+    },
+    {
+     "name": "अभिव्यक्ति और माध्यम",
+     "marks": 22,
+     "chapters": [
+      {
+       "id": "madhyam",
+       "name": "पाठ 3, 4, 5, 11, 12, 13"
+      }
+     ]
+    },
+    {
+     "name": "आरोह 2 और वितान 2",
+     "marks": 40,
+     "chapters": [
+      {
+       "id": "sahitya",
+       "name": "पाठ्यपुस्तक"
+      }
+     ]
+    }
+   ],
+   "bank_groups": {
+    "madhyam": 1,
+    "sahitya": 1
+   },
+   "pools": {
+    "kavya": [
+     "आत्मपरिचय / एक गीत",
+     "पतंग",
+     "कविता के बहाने / बात सीधी थी पर",
+     "कैमरे में बंद अपाहिज",
+     "उषा",
+     "बादल राग",
+     "कवितावली / लक्ष्मण-मूर्च्छा और राम का विलाप",
+     "रुबाइयाँ",
+     "छोटा मेरा खेत / बगुलों के पंख"
+    ],
+    "gadya": [
+     "भक्तिन",
+     "बाज़ार दर्शन",
+     "काले मेघा पानी दे",
+     "पहलवान की ढोलक",
+     "शिरीष के फूल",
+     "श्रम विभाजन और जाति-प्रथा / मेरी कल्पना का आदर्श समाज"
+    ],
+    "vitan": [
+     "सिल्वर वैडिंग",
+     "जूझ",
+     "अतीत में दबे पाँव"
+    ]
+   },
+   "pattern": [
+    {
+     "name": "क अपठित बोध",
+     "slots": [
+      [
+       "TASK",
+       10,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       8,
+       1,
+       0
+      ]
+     ],
+     "tasks": [
+      {
+       "task": "गद्यांश, लगभग 250 शब्द: 3 बहुविकल्पी, 1 अतिलघु, 3 × 2 लघु"
+      },
+      {
+       "task": "पद्यांश, लगभग 100 शब्द: 3 बहुविकल्पी, 1 अतिलघु, 2 × 2 लघु"
+      }
+     ]
+    },
+    {
+     "name": "ख अभिव्यक्ति और माध्यम",
+     "slots": [
+      [
+       "TASK",
+       6,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       8,
+       2,
+       0
+      ]
+     ],
+     "tasks": [
+      {
+       "task": "तीन अप्रत्याशित विषयों में से एक पर रचनात्मक लेखन, लगभग 120 शब्द"
+      },
+      {
+       "task": "4 प्रश्न × 2 अंक, लगभग 40 शब्द"
+      },
+      {
+       "task": "2 प्रश्न × 4 अंक, लगभग 80 शब्द"
+      }
+     ]
+    },
+    {
+     "name": "ग पाठ्यपुस्तक",
+     "slots": [
+      [
+       "TASK",
+       5,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       6,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       4,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       5,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       6,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       4,
+       1,
+       0
+      ],
+      [
+       "TASK",
+       10,
+       1,
+       0
+      ]
+     ],
+     "tasks": [
+      {
+       "task": "पठित काव्यांश पर 5 बहुविकल्पी",
+       "pool": "kavya",
+       "pick": 1
+      },
+      {
+       "task": "काव्य: 3 में से 2 × 3 अंक, 60 शब्द",
+       "pool": "kavya",
+       "pick": 3
+      },
+      {
+       "task": "काव्य: 3 में से 2 × 2 अंक, 40 शब्द",
+       "pool": "kavya",
+       "pick": 3
+      },
+      {
+       "task": "पठित गद्यांश पर 5 बहुविकल्पी",
+       "pool": "gadya",
+       "pick": 1
+      },
+      {
+       "task": "गद्य: 3 में से 2 × 3 अंक, 60 शब्द",
+       "pool": "gadya",
+       "pick": 3
+      },
+      {
+       "task": "गद्य: 3 में से 2 × 2 अंक, 40 शब्द",
+       "pool": "gadya",
+       "pick": 3
+      },
+      {
+       "task": "वितान: 3 में से 2 × 5 अंक, 60 शब्द",
+       "pool": "vitan",
+       "pick": 3
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "हटाए गए पाठ: सहर्ष स्वीकारा है; गज़ल (फ़िराक); चार्ली चैप्लिन यानी हम सब; नमक; डायरी के पन्ने।"
+   ],
+   "banned": [
+    [
+     "सहर्ष स्वीकारा|चार्ली चैप्लिन|डायरी के पन्ने",
+     "हटाया गया पाठ"
+    ]
+   ]
+  },
+  "accountancy": {
+   "code": "055",
+   "title": "Accountancy",
+   "aliases": [
+    "accounts",
+    "acc"
+   ],
+   "max_marks": 80,
+   "minutes": 180,
+   "levels": {
+    "R": 40,
+    "A": 30,
+    "H": 30
+   },
+   "pdf": "Accountancy_SecP2_2026-27.pdf",
+   "sqp": "Accountancy",
+   "units": [
+    {
+     "name": "Accounting for Partnership Firms",
+     "marks": 36,
+     "chapters": [
+      {
+       "id": "1",
+       "name": "Fundamentals and Goodwill"
+      },
+      {
+       "id": "2",
+       "name": "Change in Profit-sharing Ratio"
+      },
+      {
+       "id": "3",
+       "name": "Admission of a Partner"
+      },
+      {
+       "id": "4",
+       "name": "Retirement and Death of a Partner"
+      },
+      {
+       "id": "5",
+       "name": "Dissolution of a Firm"
+      }
+     ],
+     "area": "A"
+    },
+    {
+     "name": "Accounting for Companies",
+     "marks": 24,
+     "chapters": [
+      {
+       "id": "6",
+       "name": "Share Capital"
+      },
+      {
+       "id": "7",
+       "name": "Debentures",
+       "note": "issue; interest without TDS"
+      }
+     ],
+     "area": "A"
+    },
+    {
+     "name": "Analysis of Financial Statements",
+     "marks": 12,
+     "chapters": [
+      {
+       "id": "8",
+       "name": "Financial Statements of a Company"
+      },
+      {
+       "id": "9",
+       "name": "Comparative and Common-size Statements"
+      },
+      {
+       "id": "10",
+       "name": "Accounting Ratios"
+      }
+     ],
+     "area": "B"
+    },
+    {
+     "name": "Cash Flow Statement",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "11",
+       "name": "Cash Flow Statement",
+       "note": "indirect method, AS 3"
+      }
+     ],
+     "area": "B"
+    }
+   ],
+   "pattern": [
+    {
+     "name": "Part A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       14,
+       0
+      ],
+      [
+       "AR",
+       1,
+       2,
+       0
+      ],
+      [
+       "SA",
+       3,
+       4,
+       1
+      ],
+      [
+       "LA",
+       4,
+       2,
+       1
+      ],
+      [
+       "LA",
+       6,
+       4,
+       1
+      ]
+     ],
+     "area": "A"
+    },
+    {
+     "name": "Part B Analysis of Financial Statements",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       3,
+       0
+      ],
+      [
+       "AR",
+       1,
+       1,
+       0
+      ],
+      [
+       "SA",
+       3,
+       2,
+       1
+      ],
+      [
+       "LA",
+       4,
+       1,
+       1
+      ],
+      [
+       "LA",
+       6,
+       1,
+       1
+      ]
+     ],
+     "area": "B"
+    }
+   ],
+   "instructions": [
+    "Show working notes; they carry marks."
+   ],
+   "notes": [
+    "Part B can instead be Computerised Accounting; this skill plans the Analysis of Financial Statements option.",
+    "Interest on a partner's loan is a charge against profit.",
+    "If realised value is not given: tangible assets at book value, intangible assets nil.",
+    "Loss or discount on issue of debentures is written off in the year of allotment, first from Securities Premium.",
+    "Bank overdraft and cash credit count as short-term borrowings in the cash flow statement.",
+    "Previous year's proposed dividend is given effect; the current year's is not."
+   ],
+   "banned": [
+    [
+     "piecemeal|sale (of the firm )?to a company|insolven",
+     "excluded from dissolution"
+    ],
+    [
+     "\\bTDS\\b|debenture redemption reserve|sinking fund|own debentures",
+     "redemption entries and TDS are excluded"
+    ],
+    [
+     "not.for.profit|receipts and payments account|subscription",
+     "not-for-profit organisations are not in Class 12"
+    ],
+    [
+     "extraordinary item|discontinu",
+     "excluded from financial statements"
+    ],
+    [
+     "interest on calls",
+     "interest on calls in arrears or advance is excluded"
+    ]
+   ]
+  },
+  "business-studies": {
+   "code": "054",
+   "title": "Business Studies",
+   "aliases": [
+    "bst",
+    "business"
+   ],
+   "max_marks": 80,
+   "minutes": 180,
+   "levels": {
+    "R": 40,
+    "A": 30,
+    "H": 30
+   },
+   "pdf": "BusinessStudies_SecP2_2026-27.pdf",
+   "sqp": "BusinessStudies",
+   "units": [
+    {
+     "name": "Management, Principles and Business Environment",
+     "marks": 16,
+     "chapters": [
+      {
+       "id": "1",
+       "name": "Nature and Significance of Management"
+      },
+      {
+       "id": "2",
+       "name": "Principles of Management"
+      },
+      {
+       "id": "3",
+       "name": "Business Environment"
+      }
+     ]
+    },
+    {
+     "name": "Planning and Organising",
+     "marks": 14,
+     "chapters": [
+      {
+       "id": "4",
+       "name": "Planning"
+      },
+      {
+       "id": "5",
+       "name": "Organising"
+      }
+     ]
+    },
+    {
+     "name": "Staffing, Directing and Controlling",
+     "marks": 20,
+     "chapters": [
+      {
+       "id": "6",
+       "name": "Staffing"
+      },
+      {
+       "id": "7",
+       "name": "Directing"
+      },
+      {
+       "id": "8",
+       "name": "Controlling"
+      }
+     ]
+    },
+    {
+     "name": "Finance",
+     "marks": 15,
+     "chapters": [
+      {
+       "id": "9",
+       "name": "Financial Management"
+      },
+      {
+       "id": "10",
+       "name": "Financial Markets"
+      }
+     ]
+    },
+    {
+     "name": "Marketing and Consumer Protection",
+     "marks": 15,
+     "chapters": [
+      {
+       "id": "11",
+       "name": "Marketing"
+      },
+      {
+       "id": "12",
+       "name": "Consumer Protection",
+       "note": "Consumer Protection Act, 2019"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "Objective",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       18,
+       0
+      ],
+      [
+       "AR",
+       1,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "3 marks",
+     "slots": [
+      [
+       "SA",
+       3,
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "4 marks",
+     "slots": [
+      [
+       "SA",
+       4,
+       6,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "6 marks",
+     "slots": [
+      [
+       "LA",
+       6,
+       4,
+       2
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Word guide: 3 marks 50-75, 4 marks about 150, 6 marks about 200."
+   ],
+   "notes": [
+    "Most application questions are short cases: identify the concept, quote the line that shows it, then explain."
+   ],
+   "banned": [
+    [
+     "consumer protection act,? 1986",
+     "use the 2019 Act"
+    ],
+    [
+     "span of management|entrepreneurship development",
+     "not listed"
+    ],
+    [
+     "break.?even|responsibility accounting|\\bPERT\\b|management audit",
+     "techniques of control are not listed"
+    ],
+    [
+     "commercial paper|call money|certificate of deposit|treasury bill",
+     "only the concept of the money market is listed"
+    ]
+   ]
+  },
+  "economics": {
+   "code": "030",
+   "title": "Economics",
+   "aliases": [
+    "eco"
+   ],
+   "max_marks": 80,
+   "minutes": 180,
+   "levels": {
+    "R": 40,
+    "A": 30,
+    "H": 30
+   },
+   "pdf": "Economics_SecP2_2026-27.pdf",
+   "sqp": "Economics",
+   "units": [
+    {
+     "name": "National Income and Related Aggregates",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "m1",
+       "name": "National Income and Related Aggregates"
+      }
+     ],
+     "area": "Macro"
+    },
+    {
+     "name": "Money and Banking",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "m2",
+       "name": "Money and Banking"
+      }
+     ],
+     "area": "Macro"
+    },
+    {
+     "name": "Determination of Income and Employment",
+     "marks": 12,
+     "chapters": [
+      {
+       "id": "m3",
+       "name": "Determination of Income and Employment"
+      }
+     ],
+     "area": "Macro"
+    },
+    {
+     "name": "Government Budget and the Economy",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "m4",
+       "name": "Government Budget and the Economy"
+      }
+     ],
+     "area": "Macro"
+    },
+    {
+     "name": "Balance of Payments",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "m5",
+       "name": "Balance of Payments and Exchange Rate"
+      }
+     ],
+     "area": "Macro"
+    },
+    {
+     "name": "Development Experience and Economic Reforms",
+     "marks": 12,
+     "chapters": [
+      {
+       "id": "d1",
+       "name": "Indian Economy on the Eve of Independence"
+      },
+      {
+       "id": "d2",
+       "name": "Indian Economy 1950-1990"
+      },
+      {
+       "id": "d3",
+       "name": "Reforms since 1991"
+      }
+     ],
+     "area": "Indian"
+    },
+    {
+     "name": "Current Challenges",
+     "marks": 20,
+     "chapters": [
+      {
+       "id": "d4",
+       "name": "Human Capital Formation"
+      },
+      {
+       "id": "d5",
+       "name": "Rural Development"
+      },
+      {
+       "id": "d6",
+       "name": "Employment"
+      },
+      {
+       "id": "d7",
+       "name": "Environment and Sustainable Development"
+      }
+     ],
+     "area": "Indian"
+    },
+    {
+     "name": "Comparison with Neighbours",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "d8",
+       "name": "India, China and Pakistan"
+      }
+     ],
+     "area": "Indian"
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A Macroeconomics",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       9,
+       0
+      ],
+      [
+       "AR",
+       1,
+       1,
+       0
+      ],
+      [
+       "SA",
+       3,
+       2,
+       1
+      ],
+      [
+       "SA",
+       4,
+       3,
+       1
+      ],
+      [
+       "LA",
+       6,
+       2,
+       1
+      ]
+     ],
+     "area": "Macro"
+    },
+    {
+     "name": "B Indian Economic Development",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       9,
+       0
+      ],
+      [
+       "AR",
+       1,
+       1,
+       0
+      ],
+      [
+       "SA",
+       3,
+       2,
+       1
+      ],
+      [
+       "SA",
+       4,
+       3,
+       1
+      ],
+      [
+       "LA",
+       6,
+       2,
+       1
+      ]
+     ],
+     "area": "Indian"
+    }
+   ],
+   "instructions": [
+    "Word guide: 3 marks 60-80, 4 marks 80-100, 6 marks 100-150."
+   ],
+   "notes": [
+    "Poverty and Infrastructure are not in the list."
+   ],
+   "banned": [
+    [
+     "poverty line|poverty alleviation",
+     "Poverty is not in the syllabus"
+    ],
+    [
+     "\\bIS.?LM\\b|phillips curve",
+     "not listed"
+    ],
+    [
+     "elasticity of demand|indifference curve",
+     "this is Class 11 microeconomics"
+    ]
+   ]
+  },
+  "history": {
+   "code": "027",
+   "title": "History",
+   "aliases": [
+    "his"
+   ],
+   "max_marks": 80,
+   "minutes": 180,
+   "levels": {
+    "R": 52,
+    "A": 32,
+    "H": 16
+   },
+   "pdf": "History_SecP2_2026-27.pdf",
+   "sqp": "History",
+   "units": [
+    {
+     "name": "Themes in Indian History, Part I",
+     "marks": 25,
+     "chapters": [
+      {
+       "id": "1",
+       "name": "Bricks, Beads and Bones: Harappan Civilisation"
+      },
+      {
+       "id": "2",
+       "name": "Kings, Farmers and Towns"
+      },
+      {
+       "id": "3",
+       "name": "Kinship, Caste and Class"
+      },
+      {
+       "id": "4",
+       "name": "Thinkers, Beliefs and Buildings"
+      }
+     ]
+    },
+    {
+     "name": "Themes in Indian History, Part II",
+     "marks": 25,
+     "chapters": [
+      {
+       "id": "5",
+       "name": "Through the Eyes of Travellers"
+      },
+      {
+       "id": "6",
+       "name": "Bhakti-Sufi Traditions"
+      },
+      {
+       "id": "7",
+       "name": "An Imperial Capital: Vijayanagara"
+      },
+      {
+       "id": "8",
+       "name": "Peasants, Zamindars and the State"
+      }
+     ]
+    },
+    {
+     "name": "Themes in Indian History, Part III",
+     "marks": 25,
+     "chapters": [
+      {
+       "id": "9",
+       "name": "Colonialism and the Countryside"
+      },
+      {
+       "id": "10",
+       "name": "Rebels and the Raj"
+      },
+      {
+       "id": "11",
+       "name": "Mahatma Gandhi and the Nationalist Movement"
+      },
+      {
+       "id": "12",
+       "name": "Framing the Constitution"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       19,
+       0
+      ],
+      [
+       "AR",
+       1,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "SA",
+       3,
+       6,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "LA",
+       8,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "CASE",
+       4,
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "MAP",
+       5,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Word guide: 3 marks 60-80, 8 marks 300-350."
+   ],
+   "notes": [
+    "Each part carries 7 one-mark, 2 three-mark, 1 eight-mark and 1 source question.",
+    "Kings and Chronicles, Colonial Cities and Understanding Partition are not in the list.",
+    "Map, Part I: Harappa, Banawali, Kalibangan, Balakot, Rakhigarhi, Dholavira, Nageshwar, Lothal, Mohenjodaro, Chanhudaro, Kot Diji; mahajanapadas and cities; Ashokan pillars at Sanchi, Topra, Meerut, Kaushambi; Buddhist sites Nagarjunakonda, Sanchi, Amaravati, Lumbini, Bharhut, Bodh Gaya, Ajanta.",
+    "Map, Part II: Bidar, Golconda, Bijapur, Vijayanagar, Chandragiri, Kanchipuram, Mysore, Thanjavur, Kolar, Tirunelveli; Delhi, Agra, Panipat, Amber, Ajmer, Lahore, Goa.",
+    "Map, Part III: 1857 centres Delhi, Meerut, Jhansi, Lucknow, Kanpur, Azamgarh, Calcutta, Benaras, Gwalior, Jabalpur, Agra, Awadh; national movement Champaran, Kheda, Ahmedabad, Benaras, Amritsar, Chauri Chaura, Lahore, Bardoli, Dandi, Bombay, Karachi."
+   ],
+   "banned": [
+    [
+     "akbarnama|badshahnama|kitabkhana",
+     "Kings and Chronicles is not in the syllabus"
+    ],
+    [
+     "colonial cities|white town",
+     "Colonial Cities is not in the syllabus"
+    ],
+    [
+     "two.nation theory|partition of (india|punjab)",
+     "Understanding Partition is not in the syllabus"
+    ]
+   ]
+  },
+  "geography": {
+   "code": "029",
+   "title": "Geography",
+   "aliases": [
+    "geo"
+   ],
+   "max_marks": 70,
+   "minutes": 180,
+   "levels": {
+    "R": 41,
+    "A": 37,
+    "H": 22
+   },
+   "pdf": "Geography_SecP2_2026-27.pdf",
+   "sqp": "Geography",
+   "units": [
+    {
+     "name": "Human Geography",
+     "marks": 3,
+     "chapters": [
+      {
+       "id": "w1",
+       "name": "Human Geography: Nature and Scope"
+      }
+     ]
+    },
+    {
+     "name": "World Population and Human Development",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "w2",
+       "name": "World Population: Distribution, Density and Growth"
+      },
+      {
+       "id": "w3",
+       "name": "Human Development"
+      }
+     ]
+    },
+    {
+     "name": "World Economic Activities, Transport and Trade",
+     "marks": 19,
+     "chapters": [
+      {
+       "id": "w4",
+       "name": "Primary Activities"
+      },
+      {
+       "id": "w5",
+       "name": "Secondary Activities"
+      },
+      {
+       "id": "w6",
+       "name": "Tertiary and Quaternary Activities"
+      },
+      {
+       "id": "w7",
+       "name": "Transport and Communication"
+      },
+      {
+       "id": "w8",
+       "name": "International Trade"
+      }
+     ]
+    },
+    {
+     "name": "India: Population",
+     "marks": 5,
+     "chapters": [
+      {
+       "id": "i1",
+       "name": "Population: Distribution, Density, Growth and Composition"
+      }
+     ]
+    },
+    {
+     "name": "India: Human Settlements",
+     "marks": 3,
+     "chapters": [
+      {
+       "id": "i2",
+       "name": "Human Settlements"
+      }
+     ]
+    },
+    {
+     "name": "India: Land, Water, Minerals and Planning",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "i3",
+       "name": "Land Resources and Agriculture"
+      },
+      {
+       "id": "i4",
+       "name": "Water Resources"
+      },
+      {
+       "id": "i5",
+       "name": "Mineral and Energy Resources"
+      },
+      {
+       "id": "i6",
+       "name": "Planning and Sustainable Development"
+      }
+     ]
+    },
+    {
+     "name": "India: Transport and Trade",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "i7",
+       "name": "Transport and Communication"
+      },
+      {
+       "id": "i8",
+       "name": "International Trade"
+      }
+     ]
+    },
+    {
+     "name": "India: Selected Issues",
+     "marks": 5,
+     "chapters": [
+      {
+       "id": "i9",
+       "name": "Geographical Perspective on Selected Issues and Problems"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       16,
+       0
+      ],
+      [
+       "AR",
+       1,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "CASE",
+       3,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       3,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "LA",
+       5,
+       5,
+       4
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "MAP",
+       5,
+       2,
+       0
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Word guide: 3 marks 80-100, 5 marks 120-150."
+   ],
+   "notes": [
+    "One map question is on the world (identify) and one on India (locate and label).",
+    "School-assessed only: world Population Composition, world Human Settlements, Migration in India.",
+    "Manufacturing Industries of India is not in the list.",
+    "World map items: subsistence gathering, nomadic herding, commercial livestock rearing, extensive commercial grain farming, mixed farming; ends of the Trans-Siberian, Trans-Canadian and Trans-Australian railways; listed ports and airports; Suez, Panama, Rhine, St Lawrence.",
+    "India map items: highest and lowest population density states (2011); leading states for rice, wheat, cotton, jute, sugarcane, tea, coffee; iron ore Mayurbhanj, Bailadila, Ratnagiri, Bellary; manganese Balaghat, Shimoga; copper Hazaribagh, Singhbhum, Khetri; bauxite Katni, Bilaspur, Koraput; coal Jharia, Bokaro, Raniganj, Neyveli; refineries Mathura, Jamnagar, Barauni; listed ports and airports."
+   ],
+   "banned": [
+    [
+     "age.?sex pyramid|sex composition of the world",
+     "world Population Composition is school-assessed only"
+    ],
+    [
+     "causes of migration|streams of migration",
+     "Migration is school-assessed only"
+    ],
+    [
+     "industrial regions? of india|mumbai-pune industrial",
+     "Manufacturing Industries of India is not in the syllabus"
+    ]
+   ]
+  },
+  "political-science": {
+   "code": "028",
+   "title": "Political Science",
+   "aliases": [
+    "polsci",
+    "pol",
+    "civics"
+   ],
+   "max_marks": 80,
+   "minutes": 180,
+   "levels": {
+    "R": 57,
+    "A": 28,
+    "H": 15
+   },
+   "pdf": "PoliticalScience_SecP2_2026-27.pdf",
+   "sqp": "PolSci",
+   "soft_units": true,
+   "units": [
+    {
+     "name": "End of Bipolarity",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "w1",
+       "name": "End of Bipolarity"
+      }
+     ]
+    },
+    {
+     "name": "Contemporary Centres of Power",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "w2",
+       "name": "Contemporary Centres of Power"
+      }
+     ]
+    },
+    {
+     "name": "Contemporary South Asia",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "w3",
+       "name": "Contemporary South Asia"
+      }
+     ]
+    },
+    {
+     "name": "International Organizations",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "w4",
+       "name": "International Organizations"
+      }
+     ]
+    },
+    {
+     "name": "Security in the Contemporary World",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "w5",
+       "name": "Security in the Contemporary World"
+      }
+     ]
+    },
+    {
+     "name": "Environment and Natural Resources",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "w6",
+       "name": "Environment and Natural Resources"
+      }
+     ]
+    },
+    {
+     "name": "Globalisation",
+     "marks": 4,
+     "chapters": [
+      {
+       "id": "w7",
+       "name": "Globalisation"
+      }
+     ]
+    },
+    {
+     "name": "Challenges of Nation-Building",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "i1",
+       "name": "Challenges of Nation-Building"
+      }
+     ]
+    },
+    {
+     "name": "Era of One-Party Dominance",
+     "marks": 4,
+     "chapters": [
+      {
+       "id": "i2",
+       "name": "Era of One-Party Dominance"
+      }
+     ]
+    },
+    {
+     "name": "Politics of Planned Development",
+     "marks": 2,
+     "chapters": [
+      {
+       "id": "i3",
+       "name": "Politics of Planned Development"
+      }
+     ]
+    },
+    {
+     "name": "India's External Relations",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "i4",
+       "name": "India's External Relations"
+      }
+     ]
+    },
+    {
+     "name": "Challenges to and Restoration of the Congress System",
+     "marks": 4,
+     "chapters": [
+      {
+       "id": "i5",
+       "name": "Challenges to and Restoration of the Congress System"
+      }
+     ]
+    },
+    {
+     "name": "The Crisis of Democratic Order",
+     "marks": 4,
+     "chapters": [
+      {
+       "id": "i6",
+       "name": "The Crisis of Democratic Order"
+      }
+     ]
+    },
+    {
+     "name": "Regional Aspirations",
+     "marks": 6,
+     "chapters": [
+      {
+       "id": "i7",
+       "name": "Regional Aspirations"
+      }
+     ]
+    },
+    {
+     "name": "Recent Developments in Indian Politics",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "i8",
+       "name": "Recent Developments in Indian Politics"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       11,
+       0
+      ],
+      [
+       "AR",
+       1,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "VSA",
+       2,
+       6,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       4,
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "CASE",
+       4,
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "LA",
+       6,
+       4,
+       4
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Word guide: 2 marks 50-60, 4 marks 100-120, 6 marks 170-180."
+   ],
+   "notes": [
+    "Section D has one passage, one cartoon or picture and one map question. The map question comes from Politics in India since Independence.",
+    "The Cold War Era, US Hegemony and Rise of Popular Movements are not separate chapters now."
+   ],
+   "banned": [
+    [
+     "cuban missile|chipko|narmada bachao|dalit panther",
+     "from a chapter that is no longer in the list"
+    ],
+    [
+     "us hegemony|operation iraqi freedom",
+     "US Hegemony is not in the list"
+    ]
+   ]
+  },
+  "computer-science": {
+   "code": "083",
+   "title": "Computer Science",
+   "aliases": [
+    "cs"
+   ],
+   "max_marks": 70,
+   "minutes": 180,
+   "levels": {
+    "R": 40,
+    "A": 35,
+    "H": 25
+   },
+   "pdf": "Computer_Science_SecP2_2026-27.pdf",
+   "sqp": "ComputerScience",
+   "units": [
+    {
+     "name": "Computational Thinking and Programming 2",
+     "marks": 40,
+     "chapters": [
+      {
+       "id": "1a",
+       "name": "Python revision and functions"
+      },
+      {
+       "id": "1b",
+       "name": "Exception handling"
+      },
+      {
+       "id": "1c",
+       "name": "File handling: text, binary, CSV"
+      },
+      {
+       "id": "1d",
+       "name": "Stack using list"
+      }
+     ]
+    },
+    {
+     "name": "Computer Networks",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "2",
+       "name": "Computer Networks"
+      }
+     ]
+    },
+    {
+     "name": "Database Management",
+     "marks": 20,
+     "chapters": [
+      {
+       "id": "3a",
+       "name": "Relational model and SQL"
+      },
+      {
+       "id": "3b",
+       "name": "Python-SQL connectivity"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       19,
+       0
+      ],
+      [
+       "AR",
+       1,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "VSA",
+       2,
+       7,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       3,
+       3,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "SA",
+       4,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "LA",
+       5,
+       2,
+       1
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "All programs are in Python.",
+    "In MCQs write the text of the correct answer too."
+   ],
+   "notes": [
+    "The syllabus gives no competency split; the skill's split is an estimate.",
+    "Run every program and output question before giving it to a student."
+   ],
+   "banned": [
+    [
+     "\\bqueue\\b|linked list|binary tree",
+     "only the stack is listed"
+    ],
+    [
+     "django|recursi",
+     "not listed for Class 12"
+    ],
+    [
+     "matplotlib|pandas",
+     "this is Informatics Practices"
+    ]
+   ]
+  },
+  "informatics-practices": {
+   "code": "065",
+   "title": "Informatics Practices",
+   "aliases": [
+    "ip"
+   ],
+   "max_marks": 70,
+   "minutes": 180,
+   "levels": {
+    "R": 40,
+    "A": 35,
+    "H": 25
+   },
+   "pdf": "Informatics_Practices_SecP2_2026-27.pdf",
+   "sqp": "InformaticsPractices",
+   "units": [
+    {
+     "name": "Data Handling using Pandas and Data Visualization",
+     "marks": 25,
+     "chapters": [
+      {
+       "id": "1a",
+       "name": "Series"
+      },
+      {
+       "id": "1b",
+       "name": "DataFrames and CSV"
+      },
+      {
+       "id": "1c",
+       "name": "Matplotlib charts",
+       "note": "line, bar, histogram"
+      }
+     ]
+    },
+    {
+     "name": "Database Query using SQL",
+     "marks": 25,
+     "chapters": [
+      {
+       "id": "2",
+       "name": "SQL functions, grouping, equi-join"
+      }
+     ]
+    },
+    {
+     "name": "Introduction to Computer Networks",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "3",
+       "name": "Computer Networks"
+      }
+     ]
+    },
+    {
+     "name": "Societal Impacts",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "4",
+       "name": "Societal Impacts"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       19,
+       0
+      ],
+      [
+       "AR",
+       1,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "VSA",
+       2,
+       7,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       3,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "CASE",
+       4,
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "LA",
+       5,
+       3,
+       1
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "All programs are in Python.",
+    "In MCQs write the text of the correct answer too."
+   ],
+   "notes": [
+    "The syllabus gives no competency split; the skill's split is an estimate.",
+    "Run every program and output question before giving it to a student."
+   ],
+   "banned": [
+    [
+     "pivot|quantile|quartile|box ?plot|pie chart|scatter",
+     "not listed"
+    ],
+    [
+     "pickle|stack|binary file",
+     "this is Computer Science"
+    ],
+    [
+     "subquer|nested query",
+     "subqueries are not listed"
+    ]
+   ]
+  },
+  "physical-education": {
+   "code": "048",
+   "title": "Physical Education",
+   "aliases": [
+    "pe"
+   ],
+   "max_marks": 80,
+   "attempt": 70,
+   "minutes": 180,
+   "levels": {
+    "R": 45,
+    "A": 30,
+    "H": 25
+   },
+   "pdf": "PhysicalEducation_SecP2_2026-27.pdf",
+   "sqp": "PhysicalEducation",
+   "soft_units": true,
+   "units": [
+    {
+     "name": "Management of Sporting Events",
+     "marks": 9,
+     "chapters": [
+      {
+       "id": "1",
+       "name": "Management of Sporting Events"
+      }
+     ]
+    },
+    {
+     "name": "Children and Women in Sports",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "2",
+       "name": "Children and Women in Sports"
+      }
+     ]
+    },
+    {
+     "name": "Yoga as Preventive Measure for Lifestyle Disease",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "3",
+       "name": "Yoga as Preventive Measure for Lifestyle Disease"
+      }
+     ]
+    },
+    {
+     "name": "Physical Education and Sports for CWSN",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "4",
+       "name": "Physical Education and Sports for CWSN"
+      }
+     ]
+    },
+    {
+     "name": "Sports and Nutrition",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "5",
+       "name": "Sports and Nutrition"
+      }
+     ]
+    },
+    {
+     "name": "Test and Measurement in Sports",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "6",
+       "name": "Test and Measurement in Sports"
+      }
+     ]
+    },
+    {
+     "name": "Physiology and Injuries in Sport",
+     "marks": 8,
+     "chapters": [
+      {
+       "id": "7",
+       "name": "Physiology and Injuries in Sport"
+      }
+     ]
+    },
+    {
+     "name": "Biomechanics and Sports",
+     "marks": 10,
+     "chapters": [
+      {
+       "id": "8",
+       "name": "Biomechanics and Sports"
+      }
+     ]
+    },
+    {
+     "name": "Psychology and Sports",
+     "marks": 7,
+     "chapters": [
+      {
+       "id": "9",
+       "name": "Psychology and Sports"
+      }
+     ]
+    },
+    {
+     "name": "Training in Sports",
+     "marks": 9,
+     "chapters": [
+      {
+       "id": "10",
+       "name": "Training in Sports"
+      }
+     ]
+    }
+   ],
+   "pattern": [
+    {
+     "name": "A",
+     "slots": [
+      [
+       "MCQ",
+       1,
+       15,
+       0
+      ],
+      [
+       "AR",
+       1,
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "B",
+     "slots": [
+      [
+       "VSA",
+       2,
+       6,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "C",
+     "slots": [
+      [
+       "SA",
+       3,
+       6,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "D",
+     "slots": [
+      [
+       "CASE",
+       4,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "slots": [
+      [
+       "LA",
+       5,
+       4,
+       0
+      ]
+     ]
+    }
+   ],
+   "instructions": [
+    "Section B: attempt any 5 of 6. Section C: attempt any 5 of 6. Section E: attempt any 3 of 4."
+   ],
+   "notes": [
+    "80 marks are printed and 70 attempted, which is why the unit marks add to 80.",
+    "The skill's competency split is an estimate."
+   ],
+   "banned": []
+  }
+ }
+}
