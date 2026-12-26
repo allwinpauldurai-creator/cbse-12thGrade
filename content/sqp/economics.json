@@ -1,0 +1,1272 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Economics/2026-27 Economics-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Economics/2025-26 Economics-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Economics/2024-25 Economics-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "Economics/2023-24 Economics-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "m4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which spending is capital expenditure",
+   "repeat": "budget-receipts-expenditure"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "m2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on the M1 measure of money supply",
+   "repeat": "money-supply"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "m5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Chain of effects of a rise in the price of foreign currency",
+   "repeat": "exchange-rate"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "m4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Primary deficit from the fiscal deficit and interest",
+   "repeat": "deficits"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "m4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Tax exemption in the budget: which objective",
+   "repeat": "budget-objectives"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Slope of the consumption curve and the multiplier",
+   "repeat": "investment-multiplier"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "m1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: durable goods and final use",
+   "repeat": "final-intermediate"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "m5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Export of a painting: entry in the balance of payments",
+   "repeat": "bop-accounts"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "m2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Functions of money after barter",
+   "repeat": "money-functions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Range of the investment multiplier",
+   "repeat": "investment-multiplier"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "m1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Factor incomes earned by factors of production",
+   "repeat": "factor-incomes"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "m4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Effect of a new tax, or direct vs indirect taxes",
+   "repeat": "taxes"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "m2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Cash reserve ratio and credit creation",
+   "repeat": "credit-creation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "m5",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Equilibrium exchange rate and foreign investment",
+   "repeat": "exchange-rate"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "m3",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Equilibrium income from a consumption function; effect of excess demand",
+   "repeat": "equilibrium-income"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "m1",
+   "marks": 6,
+   "type": "LA",
+   "topic": "GDP growth text: national income ideas",
+   "repeat": "gdp-concepts"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "m3",
+   "marks": 6,
+   "type": "LA",
+   "topic": "True or false on aggregate demand and investment",
+   "repeat": "aggregate-demand"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "d8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Shift of output and jobs between sectors in India and Pakistan",
+   "repeat": "sectoral-shift"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "d6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching types of employment with examples",
+   "repeat": "self-employed-hired"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "d1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: commercialisation of colonial agriculture",
+   "repeat": "colonial-agriculture"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "d4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Evidence on human capital and growth",
+   "repeat": "human-capital-growth"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "d2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Mahalanobis and planning in India",
+   "repeat": "mahalanobis"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "d8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order of events in India, China and Pakistan",
+   "repeat": "development-events"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "d3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Immediate steps in the 1991 crisis",
+   "repeat": "reforms-1991"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "d5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Functions of NABARD",
+   "repeat": "rural-credit"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "d2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Why land ceiling laws failed",
+   "repeat": "land-reforms"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "d1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on colonial India (Bernier's observations)",
+   "repeat": "colonial-economy"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "d3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Reducing the government's role: disinvestment",
+   "repeat": "disinvestment"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "d6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Formal and informal sector work in a case",
+   "repeat": "formal-informal"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "d2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Karve Committee and small industries",
+   "repeat": "small-scale-industry"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "d6",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Government's role in creating jobs",
+   "repeat": "govt-employment"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "d4",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Human capital vs human development in cases",
+   "repeat": "human-capital-development"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "d8",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Picture on China; problems of the Great Leap Forward",
+   "repeat": "great-leap-forward"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "34",
+   "chapter": "d7",
+   "marks": 6,
+   "type": "LA",
+   "topic": "India's energy transition",
+   "repeat": "sustainable-development"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Break-even point of the consumption curve",
+   "repeat": "consumption-saving"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "m1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "GDP deflator from real and nominal GDP",
+   "repeat": "gdp-deflator"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "m2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Money as a store of value",
+   "repeat": "money-functions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "m5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Devaluation and the floating exchange rate",
+   "repeat": "exchange-rate"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "m1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Circular flow: factor and product markets",
+   "repeat": "circular-flow"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Meaning of a deflationary gap",
+   "repeat": "deflationary-gap"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "m1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on final goods",
+   "repeat": "final-intermediate"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "m2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Calculating M1 from given data",
+   "repeat": "money-supply"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "m5",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: where external assistance is recorded",
+   "repeat": "bop-accounts"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "m2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Year the RBI was set up",
+   "repeat": "rbi-functions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "m1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Value added by two firms",
+   "repeat": "value-added"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "m2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "RBI as banker to the government",
+   "repeat": "rbi-functions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "m1",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Expenditure method of GDP",
+   "repeat": "national-income-methods"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "m5",
+   "marks": 4,
+   "type": "SA",
+   "topic": "A loan from abroad in the balance of payments",
+   "repeat": "bop-accounts"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "m2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Measures of the central bank to control inflation",
+   "repeat": "monetary-policy"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "m3",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Multiplier from savings; effective demand with excess demand",
+   "repeat": "investment-multiplier"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "m4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Revenue receipts of the Union Government",
+   "repeat": "budget-receipts-expenditure"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "d3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Guidelines for mutual funds: financial sector reforms",
+   "repeat": "financial-sector-reforms"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "d1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Britain's monopoly over India's trade",
+   "repeat": "colonial-trade"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "d4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Features of human capital",
+   "repeat": "human-capital-features"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "d5",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: rural credit lending",
+   "repeat": "rural-credit"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "d6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "ILO and modernising informal enterprises",
+   "repeat": "formal-informal"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "d6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Sectors of economic activity",
+   "repeat": "sectors-employment"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "d7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Population growth, industry and global warming",
+   "repeat": "global-warming"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "d5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching diversification activities",
+   "repeat": "diversification"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "d5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Regulated markets in agricultural marketing",
+   "repeat": "agri-marketing"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "d8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on the Great Leap Forward",
+   "repeat": "great-leap-forward"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "d8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Pakistan's growth slowdown after 1990",
+   "repeat": "pakistan-growth"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "d6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Self-employed vs hired workers",
+   "repeat": "self-employed-hired"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "d1",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Census 1951 and demographic indicators",
+   "repeat": "colonial-demography"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "d8",
+   "marks": 4,
+   "type": "SA",
+   "topic": "India in regional and global groupings",
+   "repeat": "development-events"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "d5",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Two types of farming in pictures (organic farming)",
+   "repeat": "organic-farming"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "d3",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Globalisation and reasons for the 1991 reforms",
+   "repeat": "reforms-1991"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "34",
+   "chapter": "d4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "National Education Policy 2020 and human capital",
+   "repeat": "human-capital-growth"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "m2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: lending capacity of banks",
+   "repeat": "credit-creation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "m4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Budget objective in a cabinet decision",
+   "repeat": "budget-objectives"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "m1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Gross value added at market price",
+   "repeat": "value-added"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "m5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Market forces adjusting the balance of payments",
+   "repeat": "exchange-rate"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reference line at 45 degrees",
+   "repeat": "aggregate-demand"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "m4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Total receipts in the Union Budget",
+   "repeat": "budget-receipts-expenditure"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on the marginal propensity to consume",
+   "repeat": "consumption-saving"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Aggregate demand in a two-sector economy",
+   "repeat": "aggregate-demand"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "m4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Grants-in-aid and disinvestment receipts",
+   "repeat": "budget-receipts-expenditure"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "m5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Trade balance from a chart",
+   "repeat": "bop-accounts"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "m1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Domestic income from data, or steps of a method",
+   "repeat": "national-income-methods"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "m4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Direct and indirect taxes",
+   "repeat": "taxes"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "m5",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Foreign portfolio investment in the balance of payments",
+   "repeat": "bop-accounts"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "m3",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Saving curve from the consumption curve, or MPC of two economies",
+   "repeat": "consumption-saving"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "m4",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Capital spending in the budget and the multiplier",
+   "repeat": "budget-objectives"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "m2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "From barter to money: functions of money",
+   "repeat": "money-functions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "m1",
+   "marks": 6,
+   "type": "LA",
+   "topic": "National income from data; consumption and capital goods",
+   "repeat": "national-income-methods"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "d7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Functions of the environment",
+   "repeat": "environment-functions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "d1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on colonial industry",
+   "repeat": "colonial-industry"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "d4",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: spending on education as a share of GDP",
+   "repeat": "education-spending"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "d2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Economic system chosen after independence",
+   "repeat": "mixed-economy"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "d5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Institutions of rural banking",
+   "repeat": "rural-credit"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "d3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on financial sector reforms",
+   "repeat": "financial-sector-reforms"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "d8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "China's 4-2-1 problem from the one-child policy",
+   "repeat": "one-child-policy"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "d7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Body set up in 1974 against water and air pollution",
+   "repeat": "pollution-control"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "d6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Fast growth with few jobs (jobless growth)",
+   "repeat": "jobless-growth"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "d5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Operation Flood and milk output",
+   "repeat": "diversification"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "d3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Disinvestment, or globalisation and liberalisation",
+   "repeat": "disinvestment"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "d8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Liberty indicators of development",
+   "repeat": "development-indicators"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "d8",
+   "marks": 4,
+   "type": "SA",
+   "topic": "China's reforms of the late 1970s",
+   "repeat": "china-reforms"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31",
+   "chapter": "d7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Net zero pledge of the G-20",
+   "repeat": "sustainable-development"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31 OR",
+   "chapter": "d4",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Human capital and economic growth",
+   "repeat": "human-capital-growth"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "32",
+   "chapter": "d5",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Saansad Adarsh Gram Yojana",
+   "repeat": "rural-development"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33",
+   "chapter": "d6",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Employment in a growing economy",
+   "repeat": "jobless-growth"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "34",
+   "chapter": "d2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Industrial Policy Resolution 1956",
+   "repeat": "industrial-policy"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "34 OR",
+   "chapter": "d1",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Colonial foreign trade",
+   "repeat": "colonial-trade"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on the consumption function",
+   "repeat": "consumption-saving"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "m1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "GDP and GNP in a closed economy",
+   "repeat": "gdp-concepts"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which ratio can be more than one (APC)",
+   "repeat": "consumption-saving"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "m5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "RBI data: current and capital account",
+   "repeat": "bop-accounts"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "m2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Money as a unit of account",
+   "repeat": "money-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "m2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Credit creation table",
+   "repeat": "credit-creation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Adding curves to get aggregate demand",
+   "repeat": "aggregate-demand"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "m5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What raises demand for foreign exchange",
+   "repeat": "exchange-rate"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "m3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Equilibrium income from saving and investment",
+   "repeat": "equilibrium-income"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "m5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Items of the capital account",
+   "repeat": "bop-accounts"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "m5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Financing a current account deficit",
+   "repeat": "bop-accounts"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "m1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Domestic income from data",
+   "repeat": "national-income-methods"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "m3",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Change in income when the MPS changes",
+   "repeat": "investment-multiplier"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "m3",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Excess demand, or an RBI step",
+   "repeat": "excess-demand"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "m2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "RBI as bankers' bank and supervisor",
+   "repeat": "rbi-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "m4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Fiscal deficit, public goods, or the stability objective",
+   "repeat": "deficits"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "m1",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Treatment of items in national income",
+   "repeat": "national-income-methods"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "d2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Goals of the Five Year Plans",
+   "repeat": "plan-goals"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "d8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "China's health and economic indicators",
+   "repeat": "development-indicators"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "d2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Green revolution inputs",
+   "repeat": "green-revolution"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "d5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Women in rural households and animal husbandry",
+   "repeat": "diversification"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "d3",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: 1991 crisis and foreign exchange",
+   "repeat": "reforms-1991"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "d8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Dual pricing in China",
+   "repeat": "china-reforms"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "d5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Micro-credit and self-help groups",
+   "repeat": "rural-credit"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "25",
+   "chapter": "d8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Demographic indicators",
+   "repeat": "development-indicators"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "d6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on unemployment"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "27",
+   "chapter": "d8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching events of India, China and Pakistan",
+   "repeat": "development-events"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "d1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Socio-economic indicators in colonial India",
+   "repeat": "colonial-demography"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "29",
+   "chapter": "d4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Changing jobs and human capital",
+   "repeat": "human-capital-development"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "30",
+   "chapter": "d8",
+   "marks": 4,
+   "type": "SA",
+   "topic": "One-child policy and the sex ratio",
+   "repeat": "one-child-policy"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "31",
+   "chapter": "d5",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Agricultural marketing and Jan-Dhan Yojana",
+   "repeat": "agri-marketing"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "31 OR",
+   "chapter": "d6",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Government's role in creating jobs",
+   "repeat": "govt-employment"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "33",
+   "chapter": "d2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Green revolution and import substitution",
+   "repeat": "green-revolution"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "34",
+   "chapter": "d7",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Sustainable development and the budget",
+   "repeat": "sustainable-development"
+  }
+ ]
+}
