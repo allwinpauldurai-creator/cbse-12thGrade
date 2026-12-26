@@ -1,0 +1,939 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Physical Education/2026-27 PhysicalEducation-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Physical Education/2025-26 PhysicalEducation-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Physical Education/2024-25 PhysicalEducation-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Committee in charge of tournament rules",
+   "repeat": "committees"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: knockout tournaments",
+   "repeat": "knockout"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching postural deformities",
+   "repeat": "postural-deformities"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Carbohydrates for strength sports"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Identifying a yoga asana",
+   "repeat": "asana-identify"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Preparatory asana for pawanmuktasana"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Father of the Paralympic Games",
+   "repeat": "paralympics"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Nutrient deficiency causing osteoporosis"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Water-soluble vitamins",
+   "repeat": "vitamins"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "An aerobic endurance test"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Effect of exercise on the muscular system",
+   "repeat": "exercise-effects"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Overstretched ligament (sprain)",
+   "repeat": "soft-tissue-injuries"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Friction between surfaces",
+   "repeat": "friction"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What biomechanics deals with"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What psychology deals with"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "9",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: introverts",
+   "repeat": "personality"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Two components of training load"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Ability to overcome resistance (strength)",
+   "repeat": "strength"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Osteoporosis in women",
+   "repeat": "female-athlete-triad"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Roughage and its importance"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Changes in the senses with age"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "PRICE treatment",
+   "repeat": "soft-tissue-injuries"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "9",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Extrinsic vs intrinsic motivation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Isometric exercises for the shoulders",
+   "repeat": "strength"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Why league tournaments judge the best team",
+   "repeat": "league"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Scoliosis and its causes",
+   "repeat": "postural-deformities"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Inclusion: need and implementation",
+   "repeat": "cwsn-inclusion"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Proteins: functions and daily need",
+   "repeat": "proteins"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Advantages of friction",
+   "repeat": "friction"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Self-esteem and physical activity",
+   "repeat": "self-talk-esteem"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "1",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: a knockout fixture with byes",
+   "repeat": "knockout"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "4",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: the International Paralympic Committee",
+   "repeat": "paralympics"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "7",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: first aid for a sprain",
+   "repeat": "soft-tissue-injuries"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "34",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Diabetes and Gomukhasana",
+   "repeat": "lifestyle-diseases"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "35",
+   "chapter": "6",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Johnson–Metheny test of motor educability"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "36",
+   "chapter": "10",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Training cycles: micro, meso, macro"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "37",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Projectiles and their trajectory",
+   "repeat": "projectile"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Tournament where every team meets every other (league)",
+   "repeat": "league"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: planning comes first",
+   "repeat": "committees"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What nutrition means"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Identifying a yoga asana",
+   "repeat": "asana-identify"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Asana for obesity",
+   "repeat": "lifestyle-diseases"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Who takes part in the Special Olympics",
+   "repeat": "special-olympics"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Female athlete triad",
+   "repeat": "female-athlete-triad"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Short-term effects of exercise on muscles",
+   "repeat": "exercise-effects"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which is not a soft tissue injury",
+   "repeat": "soft-tissue-injuries"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Friction in ice skating",
+   "repeat": "friction"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Factors of projectile trajectory",
+   "repeat": "projectile"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Self-talk",
+   "repeat": "self-talk-esteem"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "9",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: aggression",
+   "repeat": "aggression"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interval training",
+   "repeat": "training-methods"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Three spinal deformities",
+   "repeat": "postural-deformities"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Balanced diet"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Fitness index from the Harvard step test"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Types of fracture",
+   "repeat": "fractures"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "9",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Sports psychology"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Training for acceleration and reaction",
+   "repeat": "training-methods"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Why league tournaments judge the best team",
+   "repeat": "league"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Exercise guidelines for age groups",
+   "repeat": "who-guidelines"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Making activities accessible for CWSN",
+   "repeat": "cwsn-inclusion"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Diet before, during and after competition"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Stable and unstable equilibrium in gymnastics"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Personality and its dimensions",
+   "repeat": "personality"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "1",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: tournaments and byes",
+   "repeat": "knockout"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "4",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: the Paralympic logo",
+   "repeat": "paralympics"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "7",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: fractures, and vitamins for bones",
+   "repeat": "fractures"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "34",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Asthma, and an asana for arthritis",
+   "repeat": "lifestyle-diseases"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "35",
+   "chapter": "6",
+   "marks": 5,
+   "type": "LA",
+   "topic": "SAI fitness test: 50 m run and curl-ups",
+   "repeat": "sai-fitness-test"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "36",
+   "chapter": "10",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Planning circuit training",
+   "repeat": "training-methods"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "37",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Levers in sport"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matches in a knockout of 19 teams",
+   "repeat": "knockout"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: knockout is an elimination tournament",
+   "repeat": "knockout"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching postural deformities",
+   "repeat": "postural-deformities"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Identifying a yoga asana",
+   "repeat": "asana-identify"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Asana like a cobra"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "First Deaflympics"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Menarche"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Fat-soluble vitamins",
+   "repeat": "vitamins"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Physiological factor in flexibility"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Tolerating lactic acid for endurance"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Law of motion when a ball stops",
+   "repeat": "newton-laws"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Sport where friction matters least",
+   "repeat": "friction"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Instrumental aggression",
+   "repeat": "aggression"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "9",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: aggression",
+   "repeat": "aggression"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Types of endurance"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Coordinative ability in judo and wrestling"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "WHO exercise guidelines for age groups",
+   "repeat": "who-guidelines"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Protein as an essential nutrient",
+   "repeat": "proteins"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "SAI Khelo India fitness test for 9–18 years",
+   "repeat": "sai-fitness-test"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Types of bone injuries",
+   "repeat": "fractures"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "9",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Goal setting"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Flexibility and its types"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Sports programmes for community service"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Health problems from the female athlete triad",
+   "repeat": "female-athlete-triad"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Aims of Special Olympics Bharat",
+   "repeat": "special-olympics"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Nutritive and non-nutritive components"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Newton's third law in sport",
+   "repeat": "newton-laws"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Self-talk and self-esteem",
+   "repeat": "self-talk-esteem"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31",
+   "chapter": "1",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: committees for a tournament",
+   "repeat": "committees"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "32",
+   "chapter": "4",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: the Paralympics",
+   "repeat": "paralympics"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33",
+   "chapter": "7",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: exercise and the heart and lungs",
+   "repeat": "exercise-effects"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "34",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Asanas for hypertension",
+   "repeat": "lifestyle-diseases"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "35",
+   "chapter": "6",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Rikli and Jones senior fitness test"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "36",
+   "chapter": "10",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Isometric, isotonic and isokinetic exercises",
+   "repeat": "strength"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "37",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Types of friction and why it matters",
+   "repeat": "friction"
+  }
+ ]
+}
