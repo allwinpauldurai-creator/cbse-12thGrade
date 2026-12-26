@@ -1,0 +1,1422 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Mathematics/2026-27 Maths-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Mathematics/2025-26 Maths-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Mathematics/2024-25 Maths-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "Mathematics/2023-24 Maths-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Recognising an inverse cosine function from its graph",
+   "repeat": "inverse-trig-graph"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Domain of an inverse secant function",
+   "repeat": "inverse-trig-domain"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Value of a nested inverse trigonometric expression",
+   "repeat": "inverse-trig-value"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Unknown entries of a symmetric matrix",
+   "repeat": "symmetric-matrix"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Determinant of a product using given determinants",
+   "repeat": "det-properties"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Solving for an unknown in a matrix product",
+   "repeat": "matrix-product"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Derivative of one inverse function with respect to another",
+   "repeat": "inverse-trig-derivative"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Constants that make a piecewise function differentiable",
+   "repeat": "continuity-constant"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interval where a trigonometric function is decreasing",
+   "repeat": "increasing-decreasing"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Where an exponential's derivative exceeds the function"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order and degree of a differential equation",
+   "repeat": "order-degree"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Integral of a given form: finding the missing function"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Unknown in a vector of given magnitude",
+   "repeat": "vector-magnitude"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Angle of a vector with the z-axis",
+   "repeat": "direction-cosines"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Vector perpendicular to two vectors (cross product)",
+   "repeat": "cross-product"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "13",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Rain on independent days",
+   "repeat": "independent-events"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "13",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Conditional probability with two dice",
+   "repeat": "conditional-probability"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "13",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Exactly one of two independent events occurs",
+   "repeat": "independent-events"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: definite integral of a modulus function",
+   "repeat": "definite-modulus"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "9",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: general solution as a family of curves"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Evaluating an integral (choice of two forms)",
+   "repeat": "integration-substitution"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Implicit differentiation proof",
+   "repeat": "implicit-differentiation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Vectors along the sides of a rectangle",
+   "repeat": "vector-geometry"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Magnitude from dot and cross product values",
+   "repeat": "cross-product"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "12",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Writing constraints from a feasible region",
+   "repeat": "lpp-constraints"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Matrix products and the inverse of the product",
+   "repeat": "matrix-inverse"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Rate of change: area seen by a rising drone",
+   "repeat": "rate-of-change"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Derivative of a function raised to a function (logarithmic differentiation)",
+   "repeat": "log-differentiation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Particular solution of a differential equation",
+   "repeat": "de-particular"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Angle between two lines; line through a point",
+   "repeat": "lines-angle"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "12",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Solving a linear programming problem graphically",
+   "repeat": "lpp-graphical"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "1",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Is a relation a function; one-one and onto check",
+   "repeat": "one-one-onto"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "7",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Integral of a square-root quadratic form",
+   "repeat": "integration-special"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "34",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Area under a parabola between two lines",
+   "repeat": "area-curve"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "35",
+   "chapter": "13",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Bayes' theorem with four types of smartwatch",
+   "repeat": "bayes"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "36",
+   "chapter": "11",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: laser beams as lines in space (angle, intersection, distance)",
+   "repeat": "lines-case"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "37",
+   "chapter": "6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: maximum of a water-quality function",
+   "repeat": "maxima-case"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "38",
+   "chapter": "4",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: fruit packets solved as a system of equations",
+   "repeat": "system-equations"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Domain of an inverse cosine function",
+   "repeat": "inverse-trig-domain"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Orders of matrices for products to be defined",
+   "repeat": "matrix-order"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Unknowns in a skew-symmetric matrix",
+   "repeat": "skew-symmetric"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Determinant of the adjoint of a matrix",
+   "repeat": "adjoint-det"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Inverse of a diagonal matrix",
+   "repeat": "matrix-inverse"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Value of a trigonometric determinant"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Constant that makes a piecewise function continuous",
+   "repeat": "continuity-constant"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Derivative of an inverse tangent function",
+   "repeat": "inverse-trig-derivative"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interval where a quadratic is increasing",
+   "repeat": "increasing-decreasing"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Curves given by the solution of a differential equation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Integral of an exponential times a function plus its derivative"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Finding a constant in an integral of powers of sine and cosine"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Angle between two paths given as vectors",
+   "repeat": "vector-angle"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Distance of a point from the y-axis"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Simplifying a combination of vectors with dot products"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Completing an LPP with a missing constraint",
+   "repeat": "lpp-constraints"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Minimum at more than one point of a feasible region",
+   "repeat": "lpp-corner"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "13",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Probability of guessing a PIN"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: principal values of inverse trigonometric functions",
+   "repeat": "inverse-trig-value"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "10",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: vector perpendicular to a sum"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Value of a tangent of inverse tangents",
+   "repeat": "inverse-trig-value"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21 OR",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Domain of an inverse cosine expression",
+   "repeat": "inverse-trig-domain"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Proving a derivative of a log-tan function"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Integral by partial fractions or substitution",
+   "repeat": "integration-substitution"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23 OR",
+   "chapter": "8",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Area of a shaded region",
+   "repeat": "area-curve"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Derivative from the definition using a functional equation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Area of a parallelogram from a median (cross product)",
+   "repeat": "vector-area"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Logarithmic differentiation and its value at a point",
+   "repeat": "log-differentiation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26 OR",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Second derivative of a parametric function",
+   "repeat": "parametric-second"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Rate of change: melting ice ball",
+   "repeat": "rate-of-change"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Definite integral of a modulus function and its meaning",
+   "repeat": "definite-modulus"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28 OR",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Area between a parabola and a line",
+   "repeat": "area-curve"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "11",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Distance of a point from a line measured parallel to an axis"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "12",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Solving a linear programming problem graphically",
+   "repeat": "lpp-graphical"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "13",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Selection of two independent students",
+   "repeat": "independent-events"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "4",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Product of matrices to solve a system of equations",
+   "repeat": "system-equations"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "7",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Definite integral with a logarithm",
+   "repeat": "definite-property"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33 OR",
+   "chapter": "7",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Integral of a trigonometric rational function"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "34",
+   "chapter": "9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Linear differential equation",
+   "repeat": "linear-de"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "34 OR",
+   "chapter": "9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Particular solution of a homogeneous differential equation",
+   "repeat": "homogeneous-de"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "35",
+   "chapter": "11",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Intersection of two lines and the line perpendicular to both",
+   "repeat": "lines-intersection"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "36",
+   "chapter": "1",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: traffic flow as a relation (reflexive, transitive, function)",
+   "repeat": "relation-types"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "37",
+   "chapter": "6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: maximum profit for LED bulbs",
+   "repeat": "maxima-case"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "38",
+   "chapter": "13",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: screen time and anxiety (total probability, Bayes)",
+   "repeat": "bayes"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Value of A times its adjoint",
+   "repeat": "adjoint-det"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Orders of matrices for a sum of products",
+   "repeat": "matrix-order"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interval where a function is strictly increasing",
+   "repeat": "increasing-decreasing"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Determinant of an inverse of a product",
+   "repeat": "det-properties"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Power that makes a differential equation homogeneous",
+   "repeat": "homogeneous-de"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Collinear points using a determinant",
+   "repeat": "det-area"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Unknowns in a skew-symmetric matrix",
+   "repeat": "skew-symmetric"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "13",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Conditional probability from given values",
+   "repeat": "conditional-probability"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Values for an obtuse angle between vectors",
+   "repeat": "vector-angle"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Magnitude of a difference of vectors",
+   "repeat": "vector-magnitude"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Where the objective function is largest on a region",
+   "repeat": "lpp-corner"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Integral of a given form",
+   "repeat": "integration-substitution"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Definite integral by a property",
+   "repeat": "definite-property"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "General solution of a simple differential equation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which inverse trigonometric function a graph shows",
+   "repeat": "inverse-trig-graph"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reading an LPP from its graph",
+   "repeat": "lpp-constraints"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Continuity of the greatest integer function"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Area of a parabolic beehive",
+   "repeat": "area-curve"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "5",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: differentiability of a modulus function",
+   "repeat": "modulus-differentiability"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: is a secant function one-one",
+   "repeat": "one-one-onto"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Range of x from an inverse trigonometric inequality"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Marginal cost from a cost function",
+   "repeat": "rate-of-change"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Differentiating a given function"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "11",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Direction angles of a line of sight",
+   "repeat": "direction-cosines"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Diagonals and area of a parallelogram",
+   "repeat": "vector-area"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Rate of change: a kite moving away",
+   "repeat": "rate-of-change"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Is a learning function increasing",
+   "repeat": "increasing-decreasing"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "11",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Line through a point perpendicular to two lines",
+   "repeat": "lines-perpendicular"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Evaluating an integral"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "12",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Minimising with an unbounded feasible region",
+   "repeat": "lpp-graphical"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31",
+   "chapter": "13",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Rain today and tomorrow: conditional probabilities",
+   "repeat": "conditional-probability"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "32",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Area under a curve after sketching it",
+   "repeat": "area-curve"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33",
+   "chapter": "4",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Path of a ball: solving for coefficients by the matrix method",
+   "repeat": "system-equations"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "34",
+   "chapter": "5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Proving a derivative is independent of constants"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "35",
+   "chapter": "11",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Image of a point in a line",
+   "repeat": "image-point-line"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "36",
+   "chapter": "6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: box of largest volume from a sheet",
+   "repeat": "maxima-case"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "37",
+   "chapter": "1",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: relations and functions between two sets of racers",
+   "repeat": "relation-types"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "38",
+   "chapter": "13",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: birds from two cages (Bayes)",
+   "repeat": "bayes"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Writing a matrix from a rule for its entries"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Properties of inverses of invertible matrices",
+   "repeat": "matrix-inverse"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Unknown vertex from the area of a triangle",
+   "repeat": "det-area"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Constant that makes a function continuous",
+   "repeat": "continuity-constant"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Are two lines parallel, skew or intersecting"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Degree of a differential equation",
+   "repeat": "order-degree"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Maximum of an objective function at corner points",
+   "repeat": "lpp-corner"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Sum of vectors in a rhombus",
+   "repeat": "vector-geometry"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Definite integral of an odd function",
+   "repeat": "definite-property"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Value of a determinant"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reading the constraints of a feasible region",
+   "repeat": "lpp-constraints"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Vector component (projection) of one vector on another",
+   "repeat": "projection"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Determinant of adj(2A)",
+   "repeat": "adjoint-det"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "13",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Probability that a problem is solved by one of three students",
+   "repeat": "independent-events"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "General solution of a simple differential equation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Value that makes two vectors perpendicular"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Where a function is differentiable",
+   "repeat": "modulus-differentiability"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Direction cosines of a line",
+   "repeat": "direction-cosines"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "6",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: maxima and minima of a polynomial"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: is a function bijective",
+   "repeat": "one-one-onto"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Principal value of an inverse trigonometric expression",
+   "repeat": "inverse-trig-value"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21 OR",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Domain of an inverse sine expression",
+   "repeat": "inverse-trig-domain"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Interval where a function is increasing",
+   "repeat": "increasing-decreasing"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Maximum value of a function"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Evaluating an integral"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "25",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Critical points of a cubic"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Integral by partial fractions",
+   "repeat": "partial-fractions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Evaluating an integral; definite integral by a property",
+   "repeat": "definite-property"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "29",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Solving a differential equation",
+   "repeat": "linear-de"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "30",
+   "chapter": "12",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Solving a linear programming problem graphically",
+   "repeat": "lpp-graphical"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "31",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Proving a second-order derivative relation",
+   "repeat": "second-derivative"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "32",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Area of a region bounded by a parabola and a line",
+   "repeat": "area-curve"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "33",
+   "chapter": "1",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Is a relation an equivalence relation",
+   "repeat": "equivalence-relation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "34",
+   "chapter": "4",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Solving equations by the matrix method",
+   "repeat": "system-equations"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "35",
+   "chapter": "11",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Image of a point in a line",
+   "repeat": "image-point-line"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "36",
+   "chapter": "13",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: errors by three employees (total probability, Bayes)",
+   "repeat": "bayes"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "37",
+   "chapter": "10",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: forces in a tug of war as vectors"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "38",
+   "chapter": "6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: growth rate of a plant",
+   "repeat": "rate-of-change"
+  }
+ ]
+}
