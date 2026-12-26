@@ -33,6 +33,25 @@ class MarkdownParserTest {
         )
     }
 
+    @Test fun numberedStepsKeepTheirNumbers() {
+        val blocks = MarkdownParser.parse(
+            """
+            - **Steps:**
+              1. Set objectives.
+              2. Develop premises
+                 and assumptions.
+            """.trimIndent()
+        )
+        assertEquals(
+            listOf(
+                Block.Bullet("**Steps:**", 0),
+                Block.Bullet("Set objectives.", 1, "1."),
+                Block.Bullet("Develop premises and assumptions.", 1, "2."),
+            ),
+            blocks,
+        )
+    }
+
     @Test fun boldBecomesPlainTextWithSpans() {
         val s = MarkdownParser.inline("Use **F = qE** here, not **this")
         assertEquals("Use F = qE here, not **this", s.text)

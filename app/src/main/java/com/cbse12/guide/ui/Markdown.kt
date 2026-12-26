@@ -23,7 +23,8 @@ import androidx.compose.ui.unit.dp
 /** The small Markdown subset the guides use: #/##/### headings, "- " bullets, "> " tips, **bold**. */
 sealed interface Block {
     data class Heading(val level: Int, val text: String) : Block
-    data class Bullet(val text: String, val depth: Int) : Block
+    /** A list item; [marker] is "•" for "- " items or "3." for numbered ones. */
+    data class Bullet(val text: String, val depth: Int, val marker: String = "•") : Block
     data class Tip(val text: String) : Block
     data class Paragraph(val text: String) : Block
 }
@@ -40,6 +41,7 @@ object MarkdownParser {
             val line = raw.trimEnd()
             val trimmed = line.trimStart()
             val heading = Regex("^(#{1,3}) +(.*)$").find(trimmed)
+            val numbered = Regex("^(\\d{1,2}\\.) +(.*)$").find(trimmed)
             when {
                 trimmed.isEmpty() -> flush()
                 heading != null -> {
@@ -47,6 +49,12 @@ object MarkdownParser {
                 }
                 trimmed.startsWith("- ") || trimmed.startsWith("* ") -> {
                     flush(); blocks += Block.Bullet(trimmed.drop(2), (line.length - trimmed.length) / 2)
+                }
+                numbered != null -> {
+                    flush()
+                    blocks += Block.Bullet(
+                        numbered.groupValues[2], (line.length - trimmed.length) / 2, numbered.groupValues[1],
+                    )
                 }
                 trimmed.startsWith(">") -> {
                     flush()
@@ -98,7 +106,7 @@ fun MarkdownText(source: String, modifier: Modifier = Modifier) {
                     modifier = Modifier.padding(top = if (b.level <= 2) 12.dp else 4.dp),
                 )
                 is Block.Bullet -> Row(Modifier.padding(start = (b.depth * 16).dp)) {
-                    Text("•", style = MaterialTheme.typography.bodyLarge)
+                    Text(b.marker, style = MaterialTheme.typography.bodyLarge)
                     Spacer(Modifier.width(8.dp))
                     Text(MarkdownParser.inline(b.text), style = MaterialTheme.typography.bodyLarge)
                 }
