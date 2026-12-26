@@ -1,0 +1,1171 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "History/2026-27 History-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "History/2025-26 History-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "History/2024-25 History-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "History/2023-24 History-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about the Indus Valley Civilisation",
+   "repeat": "harappa-features"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Source of carnelian for the Harappans",
+   "repeat": "harappa-raw-materials"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Megasthenes on Mauryan military committees",
+   "repeat": "mauryan-administration"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "3",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: the Mandasor inscription on silk weavers",
+   "repeat": "mandasor-inscription"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Archaeologist who excavated Hastinapura",
+   "repeat": "hastinapura"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Vows of Jaina monks and nuns",
+   "repeat": "jainism"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Source of lines on masters and servants (Sutta Pitaka)"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about Bernier",
+   "repeat": "bernier"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Kitab-ul-Hind",
+   "repeat": "al-biruni"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Who coined \"great and little traditions\"",
+   "repeat": "great-little-traditions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Chola ruler who installed images of the Nayanars",
+   "repeat": "chola-patronage"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Zamindars paying village artisans",
+   "repeat": "village-artisans"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Crops that were not jins-i-kamil",
+   "repeat": "jins-i-kamil"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Damin-i-Koh and the Santhals",
+   "repeat": "santhals"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching jotedars, Paharias and others",
+   "repeat": "jotedars"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "10",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: the Nawab of Awadh and subsidiary alliance",
+   "repeat": "subsidiary-alliance"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching subsidiary alliance and Company terms",
+   "repeat": "subsidiary-alliance"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about Gandhi and the national movement",
+   "repeat": "gandhi-national-movement"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Importance of 9 December 1946",
+   "repeat": "constituent-assembly-start"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Who called separate electorates a poison",
+   "repeat": "separate-electorates"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Harappan town planning, or weights",
+   "repeat": "harappa-town-planning"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "How the Buddha's first journey changed his life",
+   "repeat": "buddha-life"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Shankaradeva and Vaishnavism"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Women in agrarian society",
+   "repeat": "women-agrarian"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Why the Permanent Settlement was introduced",
+   "repeat": "permanent-settlement"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Sources for 1857, or Hindu-Muslim unity in the revolt",
+   "repeat": "revolt-1857-unity"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "2",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Land grants and cultivators, or coins and trade",
+   "repeat": "land-grants"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "7",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Fortifications of Vijayanagara, or the Mahanavami Dibba",
+   "repeat": "vijayanagara-fortification"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Gandhi's appeal to peasants, or non-cooperation",
+   "repeat": "non-cooperation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "3",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: a mother's advice in the Mahabharata",
+   "repeat": "mahabharata-source"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "5",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: Ibn Battuta on slaves",
+   "repeat": "ibn-battuta-slaves"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "12",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: debates in the Constituent Assembly",
+   "repeat": "constituent-assembly-debates"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Harappan site with fire altars",
+   "repeat": "harappa-sites"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reconstructing Harappan diet from charred grains",
+   "repeat": "harappa-subsistence"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about mahajanapadas",
+   "repeat": "mahajanapadas"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching marriage terms such as polyandry",
+   "repeat": "marriage-rules"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Equal division of the paternal estate (Manusmriti)",
+   "repeat": "property-rules"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Text on Asoka distributing the Buddha's relics",
+   "repeat": "stupas"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about Bernier",
+   "repeat": "bernier"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Ibn Battuta describing coconut trees",
+   "repeat": "ibn-battuta"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "6",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: Lingayat funeral practice",
+   "repeat": "lingayats"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "First dynasty of Vijayanagara",
+   "repeat": "vijayanagara-dynasties"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Amara-nayaka system",
+   "repeat": "amara-nayaka"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Ain-i Akbari",
+   "repeat": "ain-i-akbari"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Akbar's classification of land",
+   "repeat": "land-classification"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Why zamindars defaulted after the Permanent Settlement",
+   "repeat": "permanent-settlement"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Jotedars in North Bengal",
+   "repeat": "jotedars"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Chronological order of events in 1857",
+   "repeat": "revolt-1857-events"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "\"South Africa made the Mahatma\"",
+   "repeat": "gandhi-south-africa"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching Gandhi's movements",
+   "repeat": "gandhi-national-movement"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Who proposed the National Flag",
+   "repeat": "national-flag"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Group that first refused to join the Constituent Assembly",
+   "repeat": "constituent-assembly-start"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Centres of power, or Harappan trade contacts",
+   "repeat": "harappa-trade"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Critical edition of the Mahabharata",
+   "repeat": "mahabharata-critical-edition"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Barriers Al-Biruni faced",
+   "repeat": "al-biruni"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "An average peasant of North India",
+   "repeat": "peasant-life"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "British policy towards the Paharias",
+   "repeat": "paharias"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Rumours in 1857, or grievances in Awadh",
+   "repeat": "awadh-1857"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "2",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Mauryan administration, or the rise of Magadha",
+   "repeat": "mauryan-administration"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "7",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Krishnadeva Raya, or Abdur Razzaq on the forts",
+   "repeat": "vijayanagara-fortification"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Letters and autobiographies as sources",
+   "repeat": "gandhi-sources"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "4",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: how we know the Buddha's teachings",
+   "repeat": "buddha-teachings"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: Tantric practices and the goddess",
+   "repeat": "tantra"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "12",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: Pant against separate electorates",
+   "repeat": "separate-electorates"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Importance of the Sangam age"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Dynasty of Gotami-puta Siri-Satakani",
+   "repeat": "satavahanas"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: how archaeologists classify artefacts",
+   "repeat": "harappa-artefacts"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about Buddhism",
+   "repeat": "buddha-teachings"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching archaeologists of the Indus valley",
+   "repeat": "harappa-archaeologists"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "A Shaka ruler (Rudradaman)"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Identifying an ancient cave painting"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Skills seen in Al-Biruni's writing",
+   "repeat": "al-biruni"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about Andal",
+   "repeat": "alvars-nayanars"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "A historical document from Vijayanagara"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching travellers to Vijayanagara",
+   "repeat": "vijayanagara-travellers"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Why silver flowed into India",
+   "repeat": "silver-trade"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "How the Ain-i Akbari served Akbar's governance",
+   "repeat": "ain-i-akbari"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Bernier on the Mughal economy",
+   "repeat": "bernier"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "American Civil War and Indian cotton",
+   "repeat": "cotton-boom"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Awadh as a symbol of resistance",
+   "repeat": "awadh-1857"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Chronological order of agrarian events"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Gandhi's demand for Champaran peasants",
+   "repeat": "champaran"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Role of leaders in the national movement",
+   "repeat": "gandhi-national-movement"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "A ruler of the 1850s (Dalhousie)"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Ideals of social struggles since the 19th century"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Cleanliness in Harappan cities, or the script",
+   "repeat": "harappa-town-planning"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "The Mahabharata and a multicultural society",
+   "repeat": "mahabharata-society"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Bhakti and Sufi poetry and regional languages",
+   "repeat": "bhakti-sufi-languages"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Villages as \"little republics\"",
+   "repeat": "little-republics"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Aims of the rebels of 1857",
+   "repeat": "rebel-proclamations"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "The rise of the jotedars",
+   "repeat": "jotedars"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "4",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Thinkers of the 6th century BCE, or stupas",
+   "repeat": "stupas"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "7",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Architecture of Vijayanagara, or its importance",
+   "repeat": "vijayanagara-architecture"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "12",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Social justice, or Centre-State powers",
+   "repeat": "centre-state"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31",
+   "chapter": "2",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: inscriptions",
+   "repeat": "inscriptions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "32",
+   "chapter": "5",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: Al-Biruni translating texts",
+   "repeat": "al-biruni"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33",
+   "chapter": "11",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: why salt was the symbol of protest",
+   "repeat": "salt-satyagraha"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Main demand of the Khilafat movement",
+   "repeat": "non-cooperation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What did not spread the revolt of 1857",
+   "repeat": "revolt-1857-events"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Best-known Satavahana ruler",
+   "repeat": "satavahanas"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Where Asoka put up a pillar"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about Harappan culture",
+   "repeat": "harappa-features"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: Asoka's inscriptions",
+   "repeat": "asoka-inscriptions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Harappan centres for shell objects",
+   "repeat": "harappa-crafts"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Author of Kitab-ul-Hind",
+   "repeat": "al-biruni"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about Magadha",
+   "repeat": "mahajanapadas"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Dargah of Moinuddin Chishti at Ajmer",
+   "repeat": "sufi-dargahs"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Source of cotton after the American Civil War",
+   "repeat": "cotton-boom"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Leader of 1857 in Bihar (Kunwar Singh)"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Jama and hasil",
+   "repeat": "land-revenue"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Traveller impressed by Vijayanagara's forts",
+   "repeat": "vijayanagara-travellers"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Emperor whose court historian was Abu'l Fazl",
+   "repeat": "ain-i-akbari"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Where Dussehra was celebrated (Mahanavami Dibba)",
+   "repeat": "mahanavami-dibba"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Why defining minority rights was hard",
+   "repeat": "separate-electorates"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Identifying Ibn Battuta from clues",
+   "repeat": "ibn-battuta"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Movement asking tax remission for peasants (Kheda)"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Harappan burials, or the Great Bath",
+   "repeat": "harappa-features"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Limits of inscriptions as evidence",
+   "repeat": "inscriptions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Ibn Battuta on communication in India",
+   "repeat": "ibn-battuta"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "25",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Amara-nayaka system",
+   "repeat": "amara-nayaka"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "The Burdwan auction of 1797",
+   "repeat": "permanent-settlement"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "27",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Sepoys and their officers, or Awadh \"a cherry\"",
+   "repeat": "awadh-1857"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "3",
+   "marks": 8,
+   "type": "LA",
+   "topic": "The Mahabharata as a source on social norms",
+   "repeat": "mahabharata-society"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "29",
+   "chapter": "8",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Land revenue in the Mughal system, or zamindars",
+   "repeat": "land-revenue"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 8,
+   "type": "LA",
+   "topic": "Quit India as a mass movement, or sources on Gandhi",
+   "repeat": "gandhi-sources"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "31",
+   "chapter": "4",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: a queen persuades a king (Jaina text)",
+   "repeat": "jainism"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "32",
+   "chapter": "6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: Karaikal Ammaiyar",
+   "repeat": "alvars-nayanars"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "33",
+   "chapter": "12",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Source: Patel and the legacy of separate electorates",
+   "repeat": "separate-electorates"
+  }
+ ]
+}
