@@ -1,0 +1,349 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Hindi Core/2026-27 HindiCore-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Hindi Core/2025-26 HindiCore-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Hindi Core/2024-25 HindiCore-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "apathit",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "अपठित गद्यांश पर प्रश्न",
+   "repeat": "apathit-gadyansh"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "apathit",
+   "marks": 8,
+   "type": "TASK",
+   "topic": "अपठित पद्यांश पर प्रश्न",
+   "repeat": "apathit-padyansh"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "madhyam",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "अप्रत्याशित विषय पर रचनात्मक लेखन",
+   "repeat": "rachnatmak-lekhan"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "madhyam",
+   "marks": 8,
+   "type": "TASK",
+   "topic": "जनसंचार और पत्रकारीय लेखन पर लघु प्रश्न",
+   "repeat": "patrakariya-lekhan"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "madhyam",
+   "marks": 8,
+   "type": "TASK",
+   "topic": "कहानी, नाट्य रूपांतरण और रेडियो नाटक पर प्रश्न",
+   "repeat": "kahani-natak"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "sahitya",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "आरोह: काव्यांश पर बहुविकल्पी प्रश्न",
+   "repeat": "kavyansh"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "sahitya",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "आरोह: कविताओं पर प्रश्न (3 अंक वाले)",
+   "repeat": "kavita-prashn"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "sahitya",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "आरोह: कविताओं पर प्रश्न (2 अंक वाले)",
+   "repeat": "kavita-laghu"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "sahitya",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "आरोह: गद्यांश पर बहुविकल्पी प्रश्न",
+   "repeat": "gadyansh"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "sahitya",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "आरोह: गद्य पाठों पर प्रश्न (3 अंक वाले)",
+   "repeat": "gadya-prashn"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "sahitya",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "आरोह: गद्य पाठों पर प्रश्न (2 अंक वाले)",
+   "repeat": "gadya-laghu"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "sahitya",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "वितान: पाठों पर प्रश्न",
+   "repeat": "vitan"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "apathit",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "अपठित गद्यांश पर प्रश्न",
+   "repeat": "apathit-gadyansh"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "apathit",
+   "marks": 8,
+   "type": "TASK",
+   "topic": "अपठित पद्यांश पर प्रश्न",
+   "repeat": "apathit-padyansh"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "madhyam",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "दिए गए विषयों में से एक पर रचनात्मक लेखन",
+   "repeat": "rachnatmak-lekhan"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "madhyam",
+   "marks": 8,
+   "type": "TASK",
+   "topic": "डेडलाइन, रेडियो समाचार, संपादकीय, फ़ीचर और बीट पर प्रश्न",
+   "repeat": "patrakariya-lekhan"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "madhyam",
+   "marks": 8,
+   "type": "TASK",
+   "topic": "नाटक और कहानी का अंतर, रेडियो नाटक के संवाद, अप्रत्याशित विषयों पर लेखन",
+   "repeat": "kahani-natak"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "sahitya",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "काव्यांश: छोटा मेरा खेत",
+   "repeat": "kavyansh"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "sahitya",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "आरोह: कविताओं पर प्रश्न (3 अंक वाले)",
+   "repeat": "kavita-prashn"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "sahitya",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "आरोह: कविताओं पर प्रश्न (2 अंक वाले)",
+   "repeat": "kavita-laghu"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "sahitya",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "आरोह: गद्यांश पर बहुविकल्पी प्रश्न",
+   "repeat": "gadyansh"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "sahitya",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "आरोह: गद्य पाठों पर प्रश्न (3 अंक वाले)",
+   "repeat": "gadya-prashn"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "sahitya",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "आरोह: गद्य पाठों पर प्रश्न (2 अंक वाले)",
+   "repeat": "gadya-laghu"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "sahitya",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "वितान: पाठों पर प्रश्न",
+   "repeat": "vitan"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "apathit",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "अपठित गद्यांश पर प्रश्न",
+   "repeat": "apathit-gadyansh"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "apathit",
+   "marks": 8,
+   "type": "TASK",
+   "topic": "अपठित पद्यांश पर प्रश्न",
+   "repeat": "apathit-padyansh"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "madhyam",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "दिए गए विषयों में से एक पर रचनात्मक लेखन",
+   "repeat": "rachnatmak-lekhan"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "madhyam",
+   "marks": 8,
+   "type": "TASK",
+   "topic": "जनसंचार और पत्रकारीय लेखन पर लघु प्रश्न",
+   "repeat": "patrakariya-lekhan"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "madhyam",
+   "marks": 8,
+   "type": "TASK",
+   "topic": "कहानी, नाटक और रेडियो नाटक पर प्रश्न",
+   "repeat": "kahani-natak"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "sahitya",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "आरोह: काव्यांश पर बहुविकल्पी प्रश्न",
+   "repeat": "kavyansh"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "sahitya",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "आरोह: कविताओं पर प्रश्न (3 अंक वाले)",
+   "repeat": "kavita-prashn"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "sahitya",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "आरोह: कविताओं पर प्रश्न (2 अंक वाले)",
+   "repeat": "kavita-laghu"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "sahitya",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "आरोह: गद्यांश पर बहुविकल्पी प्रश्न",
+   "repeat": "gadyansh"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "sahitya",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "आरोह: गद्य पाठों पर प्रश्न (3 अंक वाले)",
+   "repeat": "gadya-prashn"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "sahitya",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "आरोह: गद्य पाठों पर प्रश्न (2 अंक वाले)",
+   "repeat": "gadya-laghu"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "sahitya",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "वितान: पाठों पर प्रश्न",
+   "repeat": "vitan"
+  }
+ ]
+}
