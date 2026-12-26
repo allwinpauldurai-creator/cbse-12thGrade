@@ -1,0 +1,1245 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Chemistry/2026-27 Chemistry-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Chemistry/2025-26 Chemistry-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Chemistry/2024-25 Chemistry-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "Chemistry/2023-24 Chemistry-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Boiling point, basicity and Hinsberg test of isomeric amines",
+   "repeat": "amine-basicity"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which complex is tetrahedral",
+   "repeat": "complex-geometry"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Faradays needed to deposit a metal from its oxide",
+   "repeat": "faraday-law"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Carbylamine test: which amine gives the foul smell",
+   "repeat": "carbylamine"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Gas over a solution compressed: Henry's law",
+   "repeat": "henry-law"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Hydrolysis with excess water: pseudo first order",
+   "repeat": "pseudo-first-order"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Classifying an amino acid made in the body (non-essential, acidic)",
+   "repeat": "amino-acids"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Grignard reagent and carbonyl for a tertiary alcohol",
+   "repeat": "grignard"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which M3+ ion is the strongest oxidising agent",
+   "repeat": "d-block-redox"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "SN2 inversion of an optically active bromide",
+   "repeat": "sn1-sn2"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Time for 75% of a first-order reaction from its half-life",
+   "repeat": "half-life"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which 0.1 M solution conducts best",
+   "repeat": "conductivity-compare"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "9",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: meta product in nitration of aniline",
+   "repeat": "aniline-substitution"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "4",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: shape of permanganate and manganate",
+   "repeat": "permanganate"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "7",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: miscibility of ethers with water",
+   "repeat": "ethers"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "5",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: diamagnetic Co(III) ammine complex",
+   "repeat": "cft-magnetism"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Balancing permanganate or dichromate redox; why Ti and Sc form complexes",
+   "repeat": "d-block-redox"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Is rate ever constant: zero-order reactions",
+   "repeat": "zero-order"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Complementary DNA bases; denaturation of casein by acid",
+   "repeat": "protein-denaturation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Effect of nitro and methoxy groups on substitution in chlorobenzene",
+   "repeat": "haloarene-reactivity"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Sacrificial protection of iron; electrolysis of molten MgCl2",
+   "repeat": "corrosion-electrolysis"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Highest magnetic moment among ions; iron as catalyst and interstitial compounds",
+   "repeat": "magnetic-moment"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Activation energy from a log k vs 1/T plot",
+   "repeat": "arrhenius"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Name reactions: aldol, Etard, Wolff-Kishner",
+   "repeat": "name-reactions-carbonyl"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Non-ideal mixtures: volume change and deviation; a colligative calculation",
+   "repeat": "raoult-deviation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Conversions with diazonium salts; why aniline is acetylated first",
+   "repeat": "amine-conversions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "IUPAC name; cyanide vs isocyanide; which halide hydrolyses faster",
+   "repeat": "haloalkane-reactions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Molar mass from lowering of vapour pressure; azeotropes",
+   "repeat": "vapour-pressure-calc"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "7",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: substituent effects on the acidity of phenols",
+   "repeat": "phenol-acidity"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "10",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: identifying a carbohydrate by its tests",
+   "repeat": "carbohydrate-tests"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Carbonyl compounds: reasons, orders of reactivity, isomers and Tollens test",
+   "repeat": "carbonyl-reactivity"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Coordination compounds: conductivity, CFT configuration, formula, isomerism, colour",
+   "repeat": "coordination-mixed"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "2",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Nernst equation from cell data; Kohlrausch law; lead battery and fuel cell",
+   "repeat": "nernst"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which reaction gives ethyl methyl ketone",
+   "repeat": "carbonyl-preparation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Hydration vs hydroboration of an alkene",
+   "repeat": "alcohol-preparation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Counter ion in a coordination compound",
+   "repeat": "coordination-terms"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Hinsberg test to tell primary, secondary and tertiary amines",
+   "repeat": "hinsberg"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Ratio of molality to molarity from density",
+   "repeat": "concentration-terms"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching reaction types: addition, elimination, SN1, SN2",
+   "repeat": "sn1-sn2"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Hybridisation of the carbon bearing OH in cresol"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which sugar is laevorotatory",
+   "repeat": "sugar-rotation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What inner transition elements means",
+   "repeat": "lanthanoids"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Molar conductivity at infinite dilution of a weak acid: Kohlrausch law",
+   "repeat": "kohlrausch"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which compounds give a precipitate with 2,4-DNP",
+   "repeat": "carbonyl-tests"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Classifying halides: benzylic, primary, secondary",
+   "repeat": "halide-classification"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "9",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: aliphatic diazonium salts are unstable",
+   "repeat": "diazonium"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: isotonic solutions for injection",
+   "repeat": "osmotic-pressure"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "10",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: amylose and amylopectin in starch",
+   "repeat": "polysaccharides"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: secondary cells in inverters",
+   "repeat": "batteries"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Volume change on mixing two liquids; salt on ice",
+   "repeat": "raoult-deviation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17 OR",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Second choice: solutions (deviation and colligative property)"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Energy profile: enthalpy and activation energy; effect of a catalyst",
+   "repeat": "activation-energy-graph"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "9",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Conversions: nitrobenzene and benzyl chloride to amines",
+   "repeat": "amine-conversions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Writing formulas of complexes from their names",
+   "repeat": "iupac-complex"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Correcting the mechanism of acid-catalysed hydration",
+   "repeat": "hydration-mechanism"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Vapour pressure of a dissociating salt solution",
+   "repeat": "vapour-pressure-calc"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Writing the Nernst equation for cells",
+   "repeat": "nernst"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Free-radical vs ring chlorination; Finkelstein; boiling points of isomers",
+   "repeat": "haloalkane-reactions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Similar magnetism and white salts of transition elements",
+   "repeat": "magnetic-moment"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Order of pKa of acids formed in reactions (HVZ, Grignard)",
+   "repeat": "carboxylic-acidity"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Conversions among ketones, ethers, phenol and alcohols",
+   "repeat": "alcohol-conversions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Enthalpy of atomisation; acid for permanganate titration; balancing",
+   "repeat": "permanganate"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "2",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: strong and weak electrolytes and conductivity",
+   "repeat": "conductivity-compare"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "5",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: iron-EDTA complex in food fortification",
+   "repeat": "chelate"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Cannizzaro, effect of substituents, conversions, distinguishing test",
+   "repeat": "carbonyl-tests"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31 OR",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Wolff-Kishner, substituent effect on acidity, conversions, test",
+   "repeat": "name-reactions-carbonyl"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "10",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Proteins and sugars: fibrous vs globular, reducing sugars, zwitterion, vitamins",
+   "repeat": "protein-structure"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32 OR",
+   "chapter": "10",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Sucrose vs lactose, oxidising glucose, amino acid pH, helix and sheet, vitamin C",
+   "repeat": "vitamins"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Activation energy from rates at two temperatures; integrated rate law",
+   "repeat": "arrhenius"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33 OR",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "First-order gas decomposition from pressures; Arrhenius equation",
+   "repeat": "first-order-pressure"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Ammonolysis and methylation of an amine",
+   "repeat": "amine-preparation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which halomethane has the highest dipole moment"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching properties of lanthanoids and actinoids",
+   "repeat": "lanthanoids"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Boiling points of bromoalkanes from a graph",
+   "repeat": "haloalkane-boiling"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Half-life of a reaction from its rate constant units",
+   "repeat": "half-life"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Hydrolysis of a mixed anhydride"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Formula of a cobalt complex from its conductivity ratio",
+   "repeat": "complex-conductivity"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which polysaccharide is made of only alpha-glucose",
+   "repeat": "polysaccharides"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order of paramagnetism of transition-metal ions",
+   "repeat": "magnetic-moment"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Time for a first-order reaction to complete a fraction",
+   "repeat": "half-life"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Preparing aniline by reduction",
+   "repeat": "amine-preparation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which compound gives an oxime",
+   "repeat": "carbonyl-tests"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "5",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: magnetism of manganese complexes with strong and weak ligands",
+   "repeat": "cft-magnetism"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: molar conductivity of strong electrolytes with dilution",
+   "repeat": "kohlrausch"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "10",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: missing reactions of glucose (ring structure)",
+   "repeat": "glucose-structure"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "3",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: half-life of a zero-order reaction",
+   "repeat": "zero-order"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Henry's constant and solubility; azeotrope boiling point",
+   "repeat": "henry-law"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "IUPAC name of a complex; metals in haemoglobin and vitamin B12",
+   "repeat": "iupac-complex"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Representing a cell, salt bridge, anode reaction",
+   "repeat": "cell-notation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Products of reactions of haloalkanes (Markovnikov, elimination)",
+   "repeat": "haloalkane-reactions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Proof of the carbonyl group in glucose",
+   "repeat": "glucose-structure"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Electrolysis of copper chloride; Kohlrausch expression",
+   "repeat": "corrosion-electrolysis"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Reasons: oxides of transition metals, hardness, ionisation energy",
+   "repeat": "d-block-reasons"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Etard reaction; dimers of benzoic acid; Friedel-Crafts on benzoic acid",
+   "repeat": "name-reactions-carbonyl"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Dipeptides; fibrous and globular proteins",
+   "repeat": "protein-structure"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Dehydration of an alcohol at two temperatures",
+   "repeat": "alcohol-dehydration"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Most reactive butyl chloride by SN1 and its mechanism",
+   "repeat": "sn1-sn2"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Standard emf from the equilibrium constant",
+   "repeat": "emf-equilibrium"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "3",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: rate laws and reaction mechanism",
+   "repeat": "rate-law-case"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "9",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: substituent effect on basicity of amines (pKb data)",
+   "repeat": "amine-basicity"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31",
+   "chapter": "4",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Potassium permanganate: reactions and properties",
+   "repeat": "permanganate"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "32",
+   "chapter": "7",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Reasons on alcohols and phenols; Williamson synthesis; conversions",
+   "repeat": "williamson"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33",
+   "chapter": "1",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Depression of freezing point (van't Hoff factor); osmotic pressure on dilution",
+   "repeat": "vant-hoff"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which solution conducts best",
+   "repeat": "conductivity-compare"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Identifying carbonyl compounds in a reaction"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which vitamins can be stored in the body",
+   "repeat": "vitamins"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Ketone from its iodoform reaction products",
+   "repeat": "iodoform"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about bonding in haloarenes",
+   "repeat": "haloarene-reactivity"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching properties of 3d elements",
+   "repeat": "d-block-reasons"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Molecularity of reactions",
+   "repeat": "molecularity"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Solubility of an ammonium salt"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Lucas test on an alcohol",
+   "repeat": "lucas"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order and rate from concentration change"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Bromination of anisole without a catalyst",
+   "repeat": "ethers"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Trend of a 3d-series property from a graph",
+   "repeat": "d-block-reasons"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "7",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: alcohols as acids and bases"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "8",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: oxidation of toluene to benzoic acid"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "10",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: specificity of enzymes"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: products of electrolysis",
+   "repeat": "corrosion-electrolysis"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "First-order decay of two radioactive elements",
+   "repeat": "half-life"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Isotonic solutions: molar mass of a solute",
+   "repeat": "osmotic-pressure"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Melting and boiling points of dichlorobenzenes",
+   "repeat": "haloalkane-boiling"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "8",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Reactivity of substituted benzaldehydes to nucleophiles",
+   "repeat": "carbonyl-reactivity"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "DNA fingerprinting and nucleic acids",
+   "repeat": "nucleic-acids"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Formula from a name; isomerism of a complex",
+   "repeat": "iupac-complex"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Can a cell be built from identical half-cells (concentration cell)",
+   "repeat": "nernst"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Named reactions of phenol",
+   "repeat": "phenol-reactions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "25",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Identifying four carbonyl compounds from their tests",
+   "repeat": "carbonyl-tests"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Inversion of cane sugar",
+   "repeat": "sugar-rotation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "27",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Hydrolysis of an optically active bromide",
+   "repeat": "sn1-sn2"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Activation energy from rate constants at two temperatures",
+   "repeat": "arrhenius"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "29",
+   "chapter": "5",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: crystal field splitting and colour",
+   "repeat": "cft-colour"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "30",
+   "chapter": "2",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: lead-acid battery",
+   "repeat": "batteries"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "31",
+   "chapter": "4",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Transition and inner transition elements (any five parts)",
+   "repeat": "magnetic-moment"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "32",
+   "chapter": "1",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Solubility with temperature; colligative calculations",
+   "repeat": "vant-hoff"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "33",
+   "chapter": "9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Isomers of nitrotoluene and their reactions to amines",
+   "repeat": "amine-conversions"
+  }
+ ]
+}
