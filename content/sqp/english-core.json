@@ -1,0 +1,499 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "English Core/2026-27 EnglishCore-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "English Core/2025-26 EnglishCore-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "English Core/2024-25 EnglishCore-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "English Core/2023-24 EnglishCore-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "read",
+   "marks": 12,
+   "type": "TASK",
+   "topic": "Unseen passage: a meteor shower",
+   "repeat": "unseen-passage"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "read",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "Case passage with data: growth of UPI payments",
+   "repeat": "case-passage"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "write",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Notice: a school workshop or a conservation drive",
+   "repeat": "notice"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "write",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Invitation to a guest, or a formal reply accepting",
+   "repeat": "invitation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "write",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Letter to the editor, or a job application",
+   "repeat": "letter"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "write",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Article on digital wellbeing, or a report on a campaign",
+   "repeat": "article-report"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "flamingo",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "Poetry extract: A Thing of Beauty, or A Roadside Stand",
+   "repeat": "poetry-extract"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "vistas",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Extract: On the Face of It, or Memories of Childhood",
+   "repeat": "vistas-extract"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "flamingo",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "Prose extract: Going Places, or Poets and Pancakes",
+   "repeat": "prose-extract"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "flamingo",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "Short answers: Lost Spring, Deep Water, The Rattrap, The Interview, and two poems",
+   "repeat": "flamingo-short"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "vistas",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Short answers: The Third Level, The Tiger King, Journey to the End of the Earth",
+   "repeat": "vistas-short"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "flamingo",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Long answer: Indigo, Poets and Pancakes, Going Places or Keeping Quiet",
+   "repeat": "flamingo-long"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "vistas",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Long answer: The Enemy",
+   "repeat": "vistas-long"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "read",
+   "marks": 12,
+   "type": "TASK",
+   "topic": "Unseen passage: a literary extract",
+   "repeat": "unseen-passage"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "read",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "Case passage with data: a survey of college students",
+   "repeat": "case-passage"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "write",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Notice",
+   "repeat": "notice"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "write",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Invitation, or a formal reply",
+   "repeat": "invitation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "write",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Letter",
+   "repeat": "letter"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "write",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Article on digital communication, or a report",
+   "repeat": "article-report"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "flamingo",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "Poetry extract: My Mother at Sixty-Six, or Aunt Jennifer's Tigers",
+   "repeat": "poetry-extract"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "vistas",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Extract: The Third Level, or On the Face of It",
+   "repeat": "vistas-extract"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "flamingo",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "Prose extract: The Rattrap",
+   "repeat": "prose-extract"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "flamingo",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "Short answers: The Last Lesson, Lost Spring, Deep Water, The Interview, and two poems",
+   "repeat": "flamingo-short"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "vistas",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Short answers: Journey to the End of the Earth, On the Face of It, Memories of Childhood",
+   "repeat": "vistas-short"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "flamingo",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Long answer: Indigo, Poets and Pancakes or Going Places",
+   "repeat": "flamingo-long"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "vistas",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Long answer: The Tiger King or The Enemy",
+   "repeat": "vistas-long"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "read",
+   "marks": 12,
+   "type": "TASK",
+   "topic": "Unseen passage: life with digital devices",
+   "repeat": "unseen-passage"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "read",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "Case passage: digital detox",
+   "repeat": "case-passage"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "write",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Notice for a school event",
+   "repeat": "notice"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "write",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Invitation, or a formal reply",
+   "repeat": "invitation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "write",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Letter to the editor on financial literacy, or another letter",
+   "repeat": "letter"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "write",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Article on preserving culture, or a report",
+   "repeat": "article-report"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "flamingo",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "Poetry extract: Keeping Quiet",
+   "repeat": "poetry-extract"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "vistas",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Extract: Journey to the End of the Earth, or Memories of Childhood",
+   "repeat": "vistas-extract"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "flamingo",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "Prose extract: The Last Lesson, or Lost Spring",
+   "repeat": "prose-extract"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "flamingo",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "Short answers: The Last Lesson, Lost Spring, The Rattrap, Indigo, The Interview",
+   "repeat": "flamingo-short"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "vistas",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Short answers: The Third Level, The Tiger King, On the Face of It",
+   "repeat": "vistas-short"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "flamingo",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Long answer: Poets and Pancakes, Going Places, or a poem",
+   "repeat": "flamingo-long"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "vistas",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Long answer: The Third Level or The Enemy",
+   "repeat": "vistas-long"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "read",
+   "marks": 12,
+   "type": "TASK",
+   "topic": "Unseen passage: a story extract",
+   "repeat": "unseen-passage"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "read",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "Case passage: group and solo travel",
+   "repeat": "case-passage"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "write",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Notice for a guided walk or a society change",
+   "repeat": "notice"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "write",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Invitation to a yoga camp, or a reply accepting",
+   "repeat": "invitation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "write",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Job application, or letter to the editor",
+   "repeat": "letter"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "write",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Article for the school magazine, or a report",
+   "repeat": "article-report"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "flamingo",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "Poetry extract: My Mother at Sixty-Six, or A Thing of Beauty",
+   "repeat": "poetry-extract"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "vistas",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Extract: The Tiger King, or Journey to the End of the Earth",
+   "repeat": "vistas-extract"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "flamingo",
+   "marks": 6,
+   "type": "TASK",
+   "topic": "Prose extract: The Last Lesson, or Lost Spring",
+   "repeat": "prose-extract"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "flamingo",
+   "marks": 10,
+   "type": "TASK",
+   "topic": "Short answers: Deep Water, The Rattrap, Indigo, Poets and Pancakes, The Interview, a poem",
+   "repeat": "flamingo-short"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "vistas",
+   "marks": 4,
+   "type": "TASK",
+   "topic": "Short answers: The Enemy, On the Face of It",
+   "repeat": "vistas-short"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "flamingo",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Long answer: Lost Spring, Going Places or a poem",
+   "repeat": "flamingo-long"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "vistas",
+   "marks": 5,
+   "type": "TASK",
+   "topic": "Long answer: The Third Level or Memories of Childhood",
+   "repeat": "vistas-long"
+  }
+ ]
+}
