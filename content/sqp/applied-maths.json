@@ -1,0 +1,913 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Applied Mathematics/2026-27 Applied-Maths-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Applied Mathematics/2025-26 Applied-Maths-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Applied Mathematics/2024-25 Applied-Maths-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Rules for multiplying inequalities",
+   "repeat": "inequalities"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Mixing milk and water from two vessels (alligation)",
+   "repeat": "alligation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Counting symmetric matrices",
+   "repeat": "matrix-types"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Length of a car race from the margins",
+   "repeat": "races"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "3a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Second derivative of a parametric function",
+   "repeat": "second-derivative"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Future value of a perpetuity",
+   "repeat": "perpetuity"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "3b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order of a differential equation from its solution",
+   "repeat": "de-order"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "3b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Extra revenue from marginal revenue",
+   "repeat": "marginal-integration"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Principal and interest in a reducing-balance EMI",
+   "repeat": "emi"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interest rate implied by a perpetuity",
+   "repeat": "perpetuity"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Poisson model of defects",
+   "repeat": "poisson"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on population mean and statistics",
+   "repeat": "parameter-statistic"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Comparing variances for consistency",
+   "repeat": "variance"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Best-fit trend line and least squares",
+   "repeat": "trend-line"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reading a confidence interval"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Binomial probability equation for p",
+   "repeat": "binomial"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Binomial probability property",
+   "repeat": "binomial"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "LPP constraints for two lubricants",
+   "repeat": "lpp"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: determinant of a scalar times the adjoint",
+   "repeat": "adjoint-determinant"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "4",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: same mean, same variance?",
+   "repeat": "variance"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Congruences modulo 8 or 11",
+   "repeat": "modulo"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Book value by linear depreciation",
+   "repeat": "linear-depreciation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Boat rowing downstream and upstream",
+   "repeat": "boats-streams"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Poisson mean and variance, or trains in an interval",
+   "repeat": "poisson"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "3a",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Where a stock price decreases and increases",
+   "repeat": "increasing-decreasing"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Price of a bond with quarterly coupons",
+   "repeat": "bonds"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Years from a CAGR, or a sinking fund",
+   "repeat": "cagr"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Matrix satisfying a polynomial equation",
+   "repeat": "matrix-algebra"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Normal distribution of exam marks",
+   "repeat": "normal"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "One-sample t-test on calorie intake",
+   "repeat": "t-test"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "3b",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Consumer surplus for a monopolist",
+   "repeat": "consumer-surplus"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "2",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Solving a production problem with matrices",
+   "repeat": "matrix-equations"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "34",
+   "chapter": "8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "LPP for buying goats",
+   "repeat": "lpp"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "35",
+   "chapter": "6",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Moving averages or trend of wheat production",
+   "repeat": "moving-average"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "36",
+   "chapter": "1",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: three pipes filling a tank",
+   "repeat": "pipes-cisterns"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "37",
+   "chapter": "3a",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: minimum average cost of an office block",
+   "repeat": "cost-minimum"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "38",
+   "chapter": "7",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: EMI for a house loan",
+   "repeat": "emi"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Mixing two teas for a given gain",
+   "repeat": "alligation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Starts given in a 100 m race",
+   "repeat": "races"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "3a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Second derivative of a parametric function",
+   "repeat": "second-derivative"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching time-series components",
+   "repeat": "time-series-components"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Present value of a perpetuity when the rate falls",
+   "repeat": "perpetuity"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Inequality that always holds",
+   "repeat": "inequalities"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Properties of a given matrix",
+   "repeat": "matrix-types"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "3b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Integration by splitting the numerator",
+   "repeat": "integration-methods"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Central limit theorem",
+   "repeat": "sampling"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Comparing two groups' mean scores",
+   "repeat": "t-test"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Determinant from the adjoint",
+   "repeat": "adjoint-determinant"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "3b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order of a differential equation",
+   "repeat": "de-order"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interest rate of a quarterly perpetuity",
+   "repeat": "perpetuity"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Square of a sum of matrices",
+   "repeat": "matrix-algebra"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Redundant constraints in an LPP",
+   "repeat": "lpp"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Binomial probabilities of heads",
+   "repeat": "binomial"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Determinant of a product of matrices",
+   "repeat": "adjoint-determinant"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "EMI by the flat-rate method",
+   "repeat": "emi"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: determinant of a transpose",
+   "repeat": "adjoint-determinant"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "4",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: binomial mean vs variance",
+   "repeat": "binomial"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Last digit with modular arithmetic, or an inequality",
+   "repeat": "modulo"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Mean of a probability distribution",
+   "repeat": "expectation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Years from a CAGR for population",
+   "repeat": "cagr"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Poisson probabilities of outages or failures",
+   "repeat": "poisson"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Linear depreciation of a machine",
+   "repeat": "linear-depreciation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Speed of a boat and stream from times",
+   "repeat": "boats-streams"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "3a",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Critical points, or maximum average revenue",
+   "repeat": "maxima-minima"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Purchase price of a bond, or depreciation",
+   "repeat": "bonds"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Pipes filling a tank",
+   "repeat": "pipes-cisterns"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "t-test on hole diameters",
+   "repeat": "t-test"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "LPP with labour hours",
+   "repeat": "lpp"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "2",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Chemicals problem, or equilibrium by Cramer's rule",
+   "repeat": "matrix-equations"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "3b",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Profit from marginal cost and revenue",
+   "repeat": "marginal-integration"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "34",
+   "chapter": "6",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Trend of rice production, or traffic counts",
+   "repeat": "trend-line"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "35",
+   "chapter": "7",
+   "marks": 5,
+   "type": "LA",
+   "topic": "EMI for a car loan",
+   "repeat": "emi"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "36",
+   "chapter": "4",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case: normal distribution of scores",
+   "repeat": "normal"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "3b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Area under a curve",
+   "repeat": "area"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Sampling with equal chance (random sampling)",
+   "repeat": "sampling"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "3a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Marginal cost from a cost function",
+   "repeat": "marginal-cost"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "3a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Absolute minimum on an interval",
+   "repeat": "maxima-minima"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Degrees of freedom for a t-test",
+   "repeat": "t-test"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Feasible region of an LPP",
+   "repeat": "lpp"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Expected winnings from a die",
+   "repeat": "expectation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Depreciation rate from cost and scrap value",
+   "repeat": "linear-depreciation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "3a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Highest point of a fish's path",
+   "repeat": "maxima-minima"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Defective items in a sample",
+   "repeat": "binomial"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Clock arithmetic",
+   "repeat": "modulo"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Solving an inequality",
+   "repeat": "inequalities"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Long-term component of a time series",
+   "repeat": "time-series-components"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Present value of a half-yearly perpetuity",
+   "repeat": "perpetuity"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "3b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Differential equation from a tangent"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Determinant from the adjoint",
+   "repeat": "adjoint-determinant"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matrix subtraction with a transpose",
+   "repeat": "matrix-algebra"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "3b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order and degree of a differential equation",
+   "repeat": "de-order"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: effective rate with continuous compounding"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: scalar and identity matrices",
+   "repeat": "matrix-types"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Starts given in a race",
+   "repeat": "races"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Boat upstream and downstream",
+   "repeat": "boats-streams"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Finding a value so that A squared equals B",
+   "repeat": "matrix-algebra"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Remainder of a power by modular arithmetic",
+   "repeat": "modulo"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Poisson model of bicycle riders",
+   "repeat": "poisson"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "CAGR of an investment",
+   "repeat": "cagr"
+  }
+ ]
+}
