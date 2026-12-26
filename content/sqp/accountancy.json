@@ -1,0 +1,1254 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Accountancy/2026-27 Accountancy-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Accountancy/2025-26 Accountancy-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Accountancy/2024-25 Accountancy-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "Accountancy/2023-24 Accountancy-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Gain or sacrifice when partners change their ratio",
+   "repeat": "gain-sacrifice"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interest on capital and appropriation of profit",
+   "repeat": "interest-on-capital"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Assertion-reason: securities premium on issue of shares",
+   "repeat": "securities-premium"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Over-subscription and pro-rata allotment",
+   "repeat": "pro-rata"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Sharing a loss after interest on loans to partners",
+   "repeat": "interest-partner-loan"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Deceased partner's share of profit till the date of death",
+   "repeat": "profit-till-death"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Guarantee of minimum profit to a partner",
+   "repeat": "guarantee"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Treatment of goodwill on admission",
+   "repeat": "goodwill-admission"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "New ratio and premium for goodwill on admission",
+   "repeat": "new-ratio"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Value of an undervalued asset after revaluation",
+   "repeat": "revaluation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Amount received on issue of shares at a premium in instalments",
+   "repeat": "share-issue-entries"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Purchase consideration paid by issuing shares",
+   "repeat": "shares-for-assets"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order of steps on retirement of a partner",
+   "repeat": "retirement-steps"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Creditor taking an asset in settlement on dissolution",
+   "repeat": "realisation-entries"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Forfeiture and reissue of shares",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Items not taken to the Realisation Account",
+   "repeat": "realisation-entries"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Journal entries on dissolution in different situations",
+   "repeat": "realisation-entries"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Salary to partners and past adjustments",
+   "repeat": "past-adjustments"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Debentures issued as purchase consideration",
+   "repeat": "debentures-consideration"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Goodwill by average profits method",
+   "repeat": "goodwill-average"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "6",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Share capital in the balance sheet and notes",
+   "repeat": "share-capital-disclosure"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "1",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Commission to a partner and the appropriation account",
+   "repeat": "pl-appropriation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "7",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Journal entries for issue of debentures",
+   "repeat": "debenture-issue"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Change in profit-sharing ratio: reserves, revaluation and goodwill",
+   "repeat": "change-ratio-entries"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Retirement: revaluation, capital accounts and balance sheet",
+   "repeat": "retirement-accounts"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "6",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Issue of shares with calls in arrears, forfeiture and reissue",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Cost of materials consumed from inventory balances",
+   "repeat": "inventory-change"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Assertion-reason: current ratio vs liquid ratio",
+   "repeat": "current-quick"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Asset bought partly by issuing shares: cash flow from investing",
+   "repeat": "investing-activities"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What is not an investing cash flow",
+   "repeat": "investing-activities"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Comparative statement of profit and loss",
+   "repeat": "comparative-pl"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Heads and sub-heads of items in the balance sheet",
+   "repeat": "heads-subheads"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "10",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Calculating several ratios from given data",
+   "repeat": "ratio-calc"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "34",
+   "chapter": "11",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Cash flow from operating and investing activities",
+   "repeat": "cfs-preparation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reasons for a credit in a partner's capital account",
+   "repeat": "capital-accounts"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Guarantee of minimum profit to a partner",
+   "repeat": "guarantee"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Under-subscription and allotment of shares",
+   "repeat": "pro-rata"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Purchase consideration paid by issuing shares",
+   "repeat": "shares-for-assets"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Hidden goodwill on admission",
+   "repeat": "hidden-goodwill"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interest on capital when profits are not enough",
+   "repeat": "interest-on-capital"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interest on drawings",
+   "repeat": "interest-on-drawings"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "New ratio after a partner's death",
+   "repeat": "new-ratio-exit"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Partner's remuneration for dissolution work",
+   "repeat": "realisation-entries"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "New partner bringing his share of goodwill and capital",
+   "repeat": "goodwill-admission"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Value of an overvalued asset in the new balance sheet",
+   "repeat": "revaluation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Writing off loss on issue of debentures",
+   "repeat": "loss-on-issue"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Balance in profit and loss after writing off the loss",
+   "repeat": "loss-on-issue"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Premium payable on redemption: its balance and head",
+   "repeat": "loss-on-issue"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Realisation of assets on dissolution",
+   "repeat": "realisation-entries"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Gain or sacrifice when partners change their ratio",
+   "repeat": "gain-sacrifice"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Admission: sacrifice ratio and goodwill entries",
+   "repeat": "goodwill-admission"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Realisation account on dissolution",
+   "repeat": "realisation-account"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Issue of debentures at a discount, redeemable at a premium",
+   "repeat": "loss-on-issue"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Accumulated profits and goodwill on change in ratio",
+   "repeat": "change-ratio-entries"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "6",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Share capital in the balance sheet and notes",
+   "repeat": "share-capital-disclosure"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "1",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Interest on capital and profit distribution",
+   "repeat": "pl-appropriation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "7",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Issue of debentures from balance sheet extracts",
+   "repeat": "debenture-issue"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Retirement: revaluation, capital accounts and balance sheet",
+   "repeat": "retirement-accounts"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "3",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Admission: revaluation, capital accounts and balance sheet",
+   "repeat": "admission-accounts"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "6",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Issue of shares with forfeiture and reissue",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Change in inventories in the statement of profit and loss",
+   "repeat": "inventory-change"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Using inventory turnover to find inventory",
+   "repeat": "inventory-turnover"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Proposed dividend in the cash flow statement",
+   "repeat": "proposed-dividend"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Operating activities of a finance company",
+   "repeat": "operating-activities"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Completing a comparative balance sheet",
+   "repeat": "comparative-bs"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Kinds of inventories and where items are shown",
+   "repeat": "heads-subheads"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "10",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Effect of transactions on the quick ratio",
+   "repeat": "ratio-effect"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "34",
+   "chapter": "11",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Cash flow from investing and financing activities",
+   "repeat": "cfs-preparation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Guarantee of minimum profit: amount borne by a partner",
+   "repeat": "guarantee"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Assertion-reason: fixed and fluctuating capital accounts",
+   "repeat": "capital-accounts"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which capital is reduced by forfeiture",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Bad debts and provision on revaluation at admission",
+   "repeat": "revaluation-admission"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Normal rate of return from goodwill by capitalisation",
+   "repeat": "goodwill-capitalisation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Forfeiture of shares after pro-rata allotment",
+   "repeat": "pro-rata"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Debentures as collateral security",
+   "repeat": "collateral-security"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Partner taking an asset in settlement of a loan",
+   "repeat": "realisation-entries"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interest on fixed capital and appropriation",
+   "repeat": "interest-on-capital"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Transferring an asset and its depreciation to realisation",
+   "repeat": "realisation-entries"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Retiring partner's dues",
+   "repeat": "retirement-accounts"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Sweat equity shares",
+   "repeat": "sweat-equity"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Forfeiture and reissue: amount to capital reserve",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Gain or sacrifice when partners change their ratio",
+   "repeat": "gain-sacrifice"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interest on capital and appropriation",
+   "repeat": "interest-on-capital"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "New ratio when the old partner sacrifices a share",
+   "repeat": "new-ratio"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Remuneration of a partner for dissolution work",
+   "repeat": "realisation-entries"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Deceased partner's capital account",
+   "repeat": "profit-till-death"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Debentures issued as purchase consideration",
+   "repeat": "debentures-consideration"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Investment fluctuation reserve on retirement",
+   "repeat": "reserves-reconstitution"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "6",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Reissue of forfeited shares at a discount",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "4",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Amount due to the executors of a deceased partner",
+   "repeat": "profit-till-death"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "6",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Issue of shares: pro-rata allotment, forfeiture and reissue",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Retirement: revaluation, capital accounts and balance sheet",
+   "repeat": "retirement-accounts"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "3",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Admission: revaluation, capital accounts and balance sheet",
+   "repeat": "admission-accounts"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "7",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Issue of debentures from balance sheet extracts",
+   "repeat": "debenture-issue"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Name of analysis over many years (horizontal)"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Using profit ratios",
+   "repeat": "ratio-calc"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Items added to net profit for operating cash flow",
+   "repeat": "operating-activities"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Classifying cash flows of a company that expanded",
+   "repeat": "investing-activities"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Heads and sub-heads of items in the balance sheet",
+   "repeat": "heads-subheads"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "32",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Completing a comparative statement of profit and loss",
+   "repeat": "comparative-pl"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33",
+   "chapter": "10",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Gross profit ratio",
+   "repeat": "ratio-calc"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "34",
+   "chapter": "11",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Cash from operating and investing activities",
+   "repeat": "cfs-preparation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Premium for goodwill credited to old partners",
+   "repeat": "goodwill-admission"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Assertion-reason: interest on a partner's loan",
+   "repeat": "interest-partner-loan"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Capital reserve on reissue of forfeited shares",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Gain or sacrifice when partners change their ratio",
+   "repeat": "gain-sacrifice"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Account credited with interest on a partner's loan",
+   "repeat": "interest-partner-loan"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Debentures issued at a discount for an asset",
+   "repeat": "debentures-consideration"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Assertion-reason: authorised and issued capital",
+   "repeat": "share-capital-disclosure"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Goodwill from the amount paid to a retiring partner",
+   "repeat": "retirement-accounts"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Profit and loss appropriation account: missing figure",
+   "repeat": "pl-appropriation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Profit and loss appropriation account: second missing figure",
+   "repeat": "pl-appropriation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What partners get when there is no agreement",
+   "repeat": "partnership-act"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Shares issued as purchase consideration",
+   "repeat": "shares-for-assets"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reissue of forfeited shares with premium",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Capital brought in proportion to the new partner's share",
+   "repeat": "admission-capital"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Interest on drawings made at the end of each quarter",
+   "repeat": "interest-on-drawings"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Amount paid to partners on dissolution",
+   "repeat": "realisation-account"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Profit distribution with guarantee",
+   "repeat": "guarantee"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Past adjustments with fixed capitals",
+   "repeat": "past-adjustments"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Debentures issued as purchase consideration",
+   "repeat": "debentures-consideration"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Goodwill by weighted average profits",
+   "repeat": "goodwill-average"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "6",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Share capital in the balance sheet and notes",
+   "repeat": "share-capital-disclosure"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "5",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Journal entries on dissolution",
+   "repeat": "realisation-entries"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "6",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Issue of shares at a premium with pro-rata allotment and forfeiture",
+   "repeat": "forfeiture"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "3",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Admission: revaluation, capital accounts and balance sheet",
+   "repeat": "admission-accounts"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "25",
+   "chapter": "4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Death of a partner: share of profit and capital account",
+   "repeat": "profit-till-death"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "7",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Issue of debentures at a premium, redeemable at a premium",
+   "repeat": "debenture-issue"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "27",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Limitation of financial analysis: choice of methods",
+   "repeat": "limitations-analysis"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Transactions that lower the debt-equity ratio",
+   "repeat": "ratio-effect"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "29",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Cash flow effect of selling marketable securities",
+   "repeat": "cash-equivalents"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Cash flow from financing activities with dividends",
+   "repeat": "financing-activities"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "31",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Major heads and sub-heads in the balance sheet",
+   "repeat": "heads-subheads"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "32",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Current assets and inventory from liquid and current ratios",
+   "repeat": "current-quick"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "33",
+   "chapter": "9",
+   "marks": 4,
+   "type": "LA",
+   "topic": "Common-size statement of profit and loss",
+   "repeat": "common-size"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "34",
+   "chapter": "11",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Preparing a cash flow statement from balance sheets",
+   "repeat": "cfs-preparation"
+  }
+ ]
+}
