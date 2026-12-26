@@ -1,0 +1,1337 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Informatics Practices/2026-27 InformaticsPractices-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Informatics Practices/2025-26 InformaticsPractices-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Informatics Practices/2024-25 InformaticsPractices-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "Informatics Practices/2023-24 InformaticsPractices-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Label slicing vs position slicing of a Series",
+   "repeat": "series-slicing"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Function that counts characters (LENGTH)",
+   "repeat": "text-functions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Right that protects an invention (patent)",
+   "repeat": "ipr"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "1c",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Function for the y-axis label",
+   "repeat": "chart-labels"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Device that converts digital and analog signals (modem)",
+   "repeat": "network-devices"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which command is DML",
+   "repeat": "ddl-dml"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Refurbishing old electronics",
+   "repeat": "e-waste"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Series made from a single value",
+   "repeat": "series-create"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Clause that filters groups (HAVING)",
+   "repeat": "group-by"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Small files a website stores (cookies)",
+   "repeat": "cookies"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Sorting in descending order",
+   "repeat": "order-by"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Adding Series with different indexes (NaN)",
+   "repeat": "series-arithmetic"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Buying only when needed: reduce e-waste",
+   "repeat": "e-waste"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Function that extracts characters (SUBSTR or MID)",
+   "repeat": "text-functions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Saving a DataFrame to CSV without the index",
+   "repeat": "csv-pandas"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Web hosting",
+   "repeat": "web-hosting"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Rows where a field has a value (IS NOT NULL)",
+   "repeat": "null-values"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "DataFrame from a list of dictionaries: keys become columns",
+   "repeat": "dataframe-create"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "BETWEEN includes both limits"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: drop() with axis 0 and 1",
+   "repeat": "dataframe-drop"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: is SQL case-sensitive"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "1b",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "head() of a DataFrame",
+   "repeat": "head-tail"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Active and passive digital footprints",
+   "repeat": "digital-footprint"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "1c",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Purpose of data visualisation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Star topology and its advantage",
+   "repeat": "topology"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "SQL queries with functions",
+   "repeat": "text-functions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Rules of netiquette",
+   "repeat": "netiquette"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "1b",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "DataFrame from a list of dictionaries",
+   "repeat": "dataframe-create"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Cyber-safety scenarios (fraud messages)",
+   "repeat": "cyber-crime"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "1a",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Series from a dictionary; Series operations",
+   "repeat": "series-create"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Queries on a hospital table",
+   "repeat": "group-by"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Date functions on a table",
+   "repeat": "date-functions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "1c",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Program to draw a line graph",
+   "repeat": "line-chart"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "34",
+   "chapter": "2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Queries joining two tables",
+   "repeat": "equi-join"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "35",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Planning a company network",
+   "repeat": "network-design"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "36",
+   "chapter": "1b",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Creating and changing a DataFrame",
+   "repeat": "dataframe-ops"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "37",
+   "chapter": "2",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Queries on a book table",
+   "repeat": "group-by"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "drop() removes rows or columns",
+   "repeat": "dataframe-drop"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "MOD function",
+   "repeat": "math-functions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Fake email asking to click a link (phishing)",
+   "repeat": "cyber-crime"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Writing a DataFrame to CSV",
+   "repeat": "csv-pandas"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Device that converts digital to analog (modem)",
+   "repeat": "network-devices"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "ROUND with zero places",
+   "repeat": "math-functions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Right that protects a novel (copyright)",
+   "repeat": "ipr"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Default index of a Series",
+   "repeat": "series-create"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Number of candidate keys",
+   "repeat": "keys"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Use of VoIP",
+   "repeat": "voip"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "COUNT of non-NULL values",
+   "repeat": "aggregate-functions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Adding Series with different indexes",
+   "repeat": "series-arithmetic"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Law on e-commerce and cybercrime (IT Act 2000)",
+   "repeat": "it-act"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Sorting rows (ORDER BY)",
+   "repeat": "order-by"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Selecting the first rows of a DataFrame",
+   "repeat": "head-tail"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Mesh topology",
+   "repeat": "topology"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "INSTR function",
+   "repeat": "text-functions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Creating an empty DataFrame",
+   "repeat": "dataframe-create"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which is not an aggregate function",
+   "repeat": "aggregate-functions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: df and df.loc[:]",
+   "repeat": "dataframe-access"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: INSERT INTO is DML",
+   "repeat": "ddl-dml"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "1b",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "What a DataFrame is, or Series vs DataFrame",
+   "repeat": "dataframe-create"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "E-waste and its impact",
+   "repeat": "e-waste"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "1a",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Completing code that creates a Series",
+   "repeat": "series-create"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Making a website available: web hosting",
+   "repeat": "web-hosting"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "SQL date functions",
+   "repeat": "date-functions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Active and passive digital footprints",
+   "repeat": "digital-footprint"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "1a",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Output of Series code",
+   "repeat": "series-ops"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Protecting an invention (patent)",
+   "repeat": "ipr"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "1a",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Series from an ndarray",
+   "repeat": "series-create"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Creating a table with constraints",
+   "repeat": "create-table"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Queries joining two tables",
+   "repeat": "equi-join"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "1c",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Program to draw a line graph",
+   "repeat": "line-chart"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "34",
+   "chapter": "2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Queries on a student table",
+   "repeat": "group-by"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "35",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Planning a company network",
+   "repeat": "network-design"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "36",
+   "chapter": "1b",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Operations on a DataFrame",
+   "repeat": "dataframe-ops"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "37",
+   "chapter": "2",
+   "marks": 5,
+   "type": "LA",
+   "topic": "SQL string and aggregate queries",
+   "repeat": "text-functions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Slicing a Series",
+   "repeat": "series-slicing"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Purpose of WHERE"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Device that routes packets (router)",
+   "repeat": "network-devices"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Command to delete a table (DROP TABLE)",
+   "repeat": "ddl-dml"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What e-waste is",
+   "repeat": "e-waste"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Selecting a column of a DataFrame",
+   "repeat": "dataframe-access"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "1c",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Default plot type (line)",
+   "repeat": "line-chart"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "HAVING filters groups",
+   "repeat": "group-by"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reading a CSV into a DataFrame",
+   "repeat": "csv-pandas"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What plagiarism is",
+   "repeat": "plagiarism"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "COUNT(*) counts rows",
+   "repeat": "aggregate-functions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Star topology",
+   "repeat": "topology"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Default number of rows from tail()",
+   "repeat": "head-tail"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Fraudulent emails (phishing)",
+   "repeat": "cyber-crime"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Series from a dictionary: keys become the index",
+   "repeat": "series-create"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching SQL functions with their use",
+   "repeat": "aggregate-functions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Boolean indexing",
+   "repeat": "dataframe-access"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "1c",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Plot for change over time",
+   "repeat": "line-chart"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Network covering one building (LAN)",
+   "repeat": "network-types"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: adding a column to a DataFrame",
+   "repeat": "dataframe-ops"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: is INSERT INTO DDL",
+   "repeat": "ddl-dml"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "1a",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "What a Series is, with an example",
+   "repeat": "series-create"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Intellectual property rights",
+   "repeat": "ipr"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "String functions on a given string",
+   "repeat": "text-functions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Internet vs WWW, or browser cookies",
+   "repeat": "cookies"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Primary key vs candidate key",
+   "repeat": "keys"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Health concerns of digital devices",
+   "repeat": "health-concerns"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "1b",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Correcting code that makes a DataFrame",
+   "repeat": "dataframe-create"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Safe disposal of an old computer",
+   "repeat": "e-waste"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "1b",
+   "marks": 3,
+   "type": "SA",
+   "topic": "DataFrame from a list of dictionaries",
+   "repeat": "dataframe-create"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Creating a table with constraints",
+   "repeat": "create-table"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "32",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Queries joining two tables",
+   "repeat": "equi-join"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33",
+   "chapter": "1c",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Completing a program for a bar chart",
+   "repeat": "bar-chart"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "34",
+   "chapter": "2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Queries on a bookshop table",
+   "repeat": "group-by"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "35",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Planning a company network",
+   "repeat": "network-design"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "36",
+   "chapter": "1b",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Operations on a DataFrame",
+   "repeat": "dataframe-ops"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "37",
+   "chapter": "2",
+   "marks": 5,
+   "type": "LA",
+   "topic": "SQL aggregate queries",
+   "repeat": "aggregate-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Device connecting a network to the internet (gateway)",
+   "repeat": "network-devices"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Burning e-waste and its harm",
+   "repeat": "e-waste"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Copyright, patent and trademark",
+   "repeat": "ipr"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "MOD with zero",
+   "repeat": "math-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which is not a maths function",
+   "repeat": "math-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which tool is not free and open source",
+   "repeat": "foss"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "1b",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What CSV stands for",
+   "repeat": "csv-pandas"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Average pay for groups (HAVING)",
+   "repeat": "group-by"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "MONTHNAME with LCASE",
+   "repeat": "date-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Last rows of a Series",
+   "repeat": "series-head-tail"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Invalid SQL data type"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Index matching in Series arithmetic",
+   "repeat": "series-arithmetic"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Unethical access to a server (hacking)",
+   "repeat": "cyber-crime"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Equivalent of UCASE",
+   "repeat": "text-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Collection of linked documents (WWW)"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Non-profit platform for sharing creative work",
+   "repeat": "foss"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "3",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: modem",
+   "repeat": "network-devices"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "1a",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: importing Pandas"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Web server and web hosting",
+   "repeat": "web-hosting"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "1a",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Correcting errors in Pandas code"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "String functions on a given string",
+   "repeat": "text-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "1a",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Output of Series code",
+   "repeat": "series-ops"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Active and passive digital footprints",
+   "repeat": "digital-footprint"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "1a",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Completing code that makes a Series from a dictionary",
+   "repeat": "series-create"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "25",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Aggregate functions",
+   "repeat": "aggregate-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Queries on a car sales table",
+   "repeat": "group-by"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "27",
+   "chapter": "1b",
+   "marks": 3,
+   "type": "SA",
+   "topic": "DataFrame from a nested list",
+   "repeat": "dataframe-create"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Creating a database and a table",
+   "repeat": "create-table"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "29",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Problems on social media (cyber bullying)",
+   "repeat": "cyber-crime"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "30",
+   "chapter": "1b",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Operations on a DataFrame",
+   "repeat": "dataframe-ops"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "31",
+   "chapter": "2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Queries on a table",
+   "repeat": "group-by"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "32",
+   "chapter": "1b",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Operations on a DataFrame of quarterly sales",
+   "repeat": "dataframe-ops"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "33",
+   "chapter": "2",
+   "marks": 5,
+   "type": "LA",
+   "topic": "SQL maths, text and date functions",
+   "repeat": "math-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "34",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Planning a campus network",
+   "repeat": "network-design"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "35",
+   "chapter": "1c",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Plotting data on heights",
+   "repeat": "bar-chart"
+  }
+ ]
+}
