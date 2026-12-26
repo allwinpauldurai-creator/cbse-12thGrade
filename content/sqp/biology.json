@@ -1,0 +1,1337 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Biology/2026-27 Biology-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Biology/2025-26 Biology-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Biology/2024-25 Biology-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "Biology/2023-24 Biology-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Pistil maturing before stamens (protogyny) and outbreeding",
+   "repeat": "outbreeding-devices"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Effect of vasectomy",
+   "repeat": "contraception"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Inner cell mass and trophoblast of the blastocyst",
+   "repeat": "blastocyst"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Describing natural selection correctly",
+   "repeat": "natural-selection"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Parts of the transcription initiation complex in bacteria",
+   "repeat": "transcription-prokaryote"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Avery, MacLeod and McCarty: DNA as the transforming principle",
+   "repeat": "genetic-material-proof"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Meselson and Stahl: semi-conservative replication with heavy nitrogen",
+   "repeat": "semiconservative"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Identifying a disorder from a pedigree",
+   "repeat": "pedigree"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Pneumonia from its symptoms",
+   "repeat": "human-diseases"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Base pairs in a stretch of nucleosomes",
+   "repeat": "nucleosome"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Antibiotic production by Streptomyces in a fermenter",
+   "repeat": "microbes-products"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Biofertilisers for a waterlogged rice field",
+   "repeat": "biofertilisers"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: spermatogenesis vs oogenesis timing",
+   "repeat": "gametogenesis"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "4",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: recombination and linkage strength",
+   "repeat": "linkage"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "8",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: aim of sewage treatment",
+   "repeat": "sewage-treatment"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Geitonogamy: self or cross pollination",
+   "repeat": "pollination-types"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17 OR",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Steps to produce hybrid seeds (emasculation and bagging)",
+   "repeat": "artificial-hybridisation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Continental drift and the spread of animals (adaptive radiation)",
+   "repeat": "adaptive-radiation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Data on tumour growth and nearby cells (cancer)",
+   "repeat": "cancer"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Data on milk of the transgenic cow Rosie",
+   "repeat": "transgenic-animals"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20 OR",
+   "chapter": "10",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Challenges after replacing a GM crop",
+   "repeat": "gm-crops"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "12",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Productivity in regions with different temperatures",
+   "repeat": "productivity"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21 OR",
+   "chapter": "11",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Plant-pollinator data: mutualism",
+   "repeat": "mutualism"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Choosing an assisted reproductive technique for a couple",
+   "repeat": "art"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Zygote and primary endosperm: ploidy and which divides first",
+   "repeat": "double-fertilisation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Dihybrid cross in mice and phenotypic ratio",
+   "repeat": "dihybrid-cross"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Phenylketonuria and pleiotropy",
+   "repeat": "pleiotropy"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Drug addiction and dependence",
+   "repeat": "drugs-addiction"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Pathogens turned into cloning vectors",
+   "repeat": "vectors-pathogens"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "11",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Nematode living in ants: parasitism",
+   "repeat": "parasitism"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "2",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: irregular menstrual cycle and hormones",
+   "repeat": "menstrual-cycle"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "8",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: integrated pest management with biocontrol (NPV)",
+   "repeat": "biocontrol"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Mutation in a DNA stretch and the polypeptide made",
+   "repeat": "genetic-code"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31 OR",
+   "chapter": "5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Introns, mature mRNA and untranslated regions",
+   "repeat": "splicing"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Screening transformants with a radioactive probe",
+   "repeat": "probe-screening"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32 OR",
+   "chapter": "9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Isolating DNA from bacteria, plants and fungi",
+   "repeat": "dna-isolation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "13",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Threats to a valley's biodiversity and how to protect it",
+   "repeat": "biodiversity-conservation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33 OR",
+   "chapter": "12",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Decomposition of organic waste in a compost heap",
+   "repeat": "decomposition"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "How male gametes form in plants",
+   "repeat": "male-gametophyte"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Fusion that forms the primary endosperm nucleus",
+   "repeat": "double-fertilisation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Hormone that stimulates the Graafian follicle",
+   "repeat": "menstrual-cycle"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Proof of thermal stability of genetic material (Griffith)",
+   "repeat": "genetic-material-proof"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "DNA probes",
+   "repeat": "probe-screening"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about the Hardy-Weinberg principle",
+   "repeat": "hardy-weinberg"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Chance of an albino child (autosomal recessive)",
+   "repeat": "mendelian-disorders"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Mating calls in crickets and selection"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Transmission cycle of Plasmodium",
+   "repeat": "malaria"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "mRNA giving a polypeptide of a given length (start and stop codons)",
+   "repeat": "genetic-code"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Enzymes to isolate bacterial DNA",
+   "repeat": "dna-isolation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What integrated pest management involves",
+   "repeat": "biocontrol"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: pollen-pistil interaction",
+   "repeat": "pollen-pistil"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "7",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: effects of cocaine",
+   "repeat": "drugs-addiction"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "10",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: Rosie the transgenic cow",
+   "repeat": "transgenic-animals"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Making sure only desired pollen is used in hybridisation",
+   "repeat": "artificial-hybridisation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17 OR",
+   "chapter": "1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Hybridisation in pea vs wheat",
+   "repeat": "artificial-hybridisation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "How promoter use by RNA polymerase is regulated in prokaryotes",
+   "repeat": "gene-regulation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Blood report and barriers of innate immunity",
+   "repeat": "immunity-types"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "8",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Cheese making as biotechnology",
+   "repeat": "microbes-products"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20 OR",
+   "chapter": "9",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Why insertional inactivation is preferred for selecting recombinants",
+   "repeat": "insertional-inactivation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "12",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Upright and inverted pyramids of biomass",
+   "repeat": "ecological-pyramids"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21 OR",
+   "chapter": "13",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Species richness of a tropical rainforest",
+   "repeat": "biodiversity-patterns"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Choosing a contraceptive for different cases",
+   "repeat": "contraception"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Path of the ovum, fertilisation and implantation",
+   "repeat": "fertilisation-implantation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Dihybrid cross in guinea pigs",
+   "repeat": "dihybrid-cross"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Aquatic vertebrates and convergent evolution",
+   "repeat": "evolution-evidence"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "How BOD is reduced in secondary treatment",
+   "repeat": "sewage-treatment"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "ELISA: principle and use in diagnosis",
+   "repeat": "molecular-diagnosis"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "11",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Population pyramids of Japan over time",
+   "repeat": "age-pyramids"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "1",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: true and false fruits, apomixis, polyembryony",
+   "repeat": "apomixis"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "7",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: antibody levels in calves (passive and active immunity)",
+   "repeat": "immunity-types"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Building a transcription unit; processing in eukaryotes",
+   "repeat": "transcription-unit"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31 OR",
+   "chapter": "5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Charging of tRNA and ribosomes in translation",
+   "repeat": "translation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Pathogens as vectors, enzymes of rDNA, Bt cotton",
+   "repeat": "vectors-pathogens"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32 OR",
+   "chapter": "9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Sticky ends with BamHI and making recombinant DNA",
+   "repeat": "restriction-enzymes"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "11",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Competition between unrelated species and with plenty of resources",
+   "repeat": "competition"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33 OR",
+   "chapter": "12",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Energy flow in a food chain; species counts across regions",
+   "repeat": "energy-flow"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Signals for parturition",
+   "repeat": "parturition"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Meiotic divisions needed for a number of seeds"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Base percentages by Chargaff's rule",
+   "repeat": "chargaff"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Base pairing in a nucleic acid diagram"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Qualitative and quantitative haemoglobin disorders",
+   "repeat": "mendelian-disorders"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "When the lac operon is switched on",
+   "repeat": "lac-operon"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Sex determination in honey bees",
+   "repeat": "sex-determination"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which strand is transcribed",
+   "repeat": "transcription-unit"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Gas that makes dough rise",
+   "repeat": "microbes-household"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Result of adaptive radiation",
+   "repeat": "adaptive-radiation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Fragments made by EcoRI",
+   "repeat": "restriction-enzymes"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Role of flocs in secondary treatment",
+   "repeat": "sewage-treatment"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: multinucleate tapetum cells",
+   "repeat": "microsporangium"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "5",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: dual role of deoxynucleoside triphosphates",
+   "repeat": "replication"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "8",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: rising cover of a biogas plant",
+   "repeat": "biogas"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "9",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: separating DNA by gel electrophoresis",
+   "repeat": "gel-electrophoresis"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "What a negative hCG test means",
+   "repeat": "pregnancy-hormones"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17 OR",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Why only one sperm fertilises the ovum",
+   "repeat": "fertilisation-implantation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Identifying types of mutation in a DNA strand"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18 OR",
+   "chapter": "5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Translational unit and untranslated regions of mRNA",
+   "repeat": "splicing"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "HIV level and helper T cells",
+   "repeat": "aids"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "9",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Blue and colourless colonies: selection of recombinants",
+   "repeat": "insertional-inactivation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "12",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "GPP, NPP and respiration of a forest",
+   "repeat": "productivity"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Seeds from apomixis vs sexual reproduction",
+   "repeat": "apomixis"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Oogenesis: where meiosis I is completed and its products",
+   "repeat": "gametogenesis"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Central dogma and reverse transcription",
+   "repeat": "central-dogma"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Southern blotting with a VNTR probe (DNA fingerprinting)",
+   "repeat": "dna-fingerprinting"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Main sources of biofertilisers",
+   "repeat": "biofertilisers"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Amplifying DNA by PCR",
+   "repeat": "pcr"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "11",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Warblers on one tree: resource partitioning and Gause's principle",
+   "repeat": "competition"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: Hardy-Weinberg calculations in beetles",
+   "repeat": "hardy-weinberg"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "7",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: fever pattern in malaria",
+   "repeat": "malaria"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31",
+   "chapter": "2",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Undescended testes and the male reproductive system",
+   "repeat": "male-reproductive"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31 OR",
+   "chapter": "1",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Devices in plants that favour outbreeding",
+   "repeat": "outbreeding-devices"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "32",
+   "chapter": "10",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Nematode-resistant plants by RNA interference",
+   "repeat": "rnai"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33",
+   "chapter": "13",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Why conserve biodiversity and causes of its loss",
+   "repeat": "biodiversity-conservation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33 OR",
+   "chapter": "13",
+   "marks": 5,
+   "type": "LA",
+   "topic": "In-situ and ex-situ conservation",
+   "repeat": "biodiversity-conservation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Seeds with a persistent nucellus (perisperm)"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Wall layer that nourishes pollen (tapetum)",
+   "repeat": "microsporangium"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Counting bases in a short DNA piece",
+   "repeat": "chargaff"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "XO type of sex determination in insects",
+   "repeat": "sex-determination"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Genotype frequency from allele frequency",
+   "repeat": "hardy-weinberg"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Nature of variation caused by mutation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Smallest part of DNA changed by a point mutation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Genotype of a member in a pedigree",
+   "repeat": "pedigree"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Drug to stop transplant rejection (cyclosporin A)",
+   "repeat": "microbes-products"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Action of endonucleases and exonucleases",
+   "repeat": "restriction-enzymes"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Main aim of pest-resistant GM crops",
+   "repeat": "gm-crops"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Decomposition in soils from a graph",
+   "repeat": "decomposition"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: ploidy of the primary endosperm nucleus",
+   "repeat": "double-fertilisation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "5",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: where ribosomal RNA is made"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "7",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: smoking and blood pressure",
+   "repeat": "drugs-addiction"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "10",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: PCR to detect genetic disorders",
+   "repeat": "molecular-diagnosis"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Hormonal control of spermatogenesis",
+   "repeat": "gametogenesis"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "4",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Base change in the haemoglobin gene (sickle-cell)",
+   "repeat": "mendelian-disorders"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Antibody response to first and booster vaccine doses",
+   "repeat": "immunity-types"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "9",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Selecting recombinants on a chromogenic medium",
+   "repeat": "insertional-inactivation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "12",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Inverted pyramid of biomass in water",
+   "repeat": "ecological-pyramids"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Which sperm enters the ovum",
+   "repeat": "fertilisation-implantation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "From morula to implantation",
+   "repeat": "blastocyst"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "MTP after a test shows a defect in the foetus",
+   "repeat": "mtp"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "25",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Three types of natural selection from graphs",
+   "repeat": "natural-selection"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "A failed aeration tank in sewage treatment",
+   "repeat": "sewage-treatment"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "27",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Normal vs Bt corn",
+   "repeat": "gm-crops"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "13",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Why prokaryote diversity is not counted",
+   "repeat": "biodiversity-patterns"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "29",
+   "chapter": "9",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: features of a cloning vector (pUC18)",
+   "repeat": "cloning-vector"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Case study: competition between two Paramecium species",
+   "repeat": "competition"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "31",
+   "chapter": "3",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Couples unable to have children: assisted reproduction",
+   "repeat": "art"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "32",
+   "chapter": "5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Transcription from a coding strand",
+   "repeat": "transcription-unit"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "33",
+   "chapter": "7",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Primary and secondary lymphoid organs",
+   "repeat": "lymphoid-organs"
+  }
+ ]
+}
