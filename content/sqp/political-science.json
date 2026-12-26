@@ -1,0 +1,1056 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Political Science/2026-27 PolSci-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Political Science/2025-26 PolSci-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Political Science/2024-25 PolSci-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "Political Science/2023-24 PolSci-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "w3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on the Maldives' politics",
+   "repeat": "maldives"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "i5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Year of the fifth Lok Sabha election",
+   "repeat": "elections-1971"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "w3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Wrongly matched South Asian developments"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "w4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Body formed in 1995 after GATT (WTO)",
+   "repeat": "wto"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "w7",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: globalisation and Western culture",
+   "repeat": "cultural-globalisation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "i3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What was not in India's early development policy",
+   "repeat": "development-models"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "w4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Body not related to the UN",
+   "repeat": "un-agencies"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "i5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Politics after the 1967 elections",
+   "repeat": "elections-1967"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "i8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching consensus, new economic policy and coalitions",
+   "repeat": "coalition-politics"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "i3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Planning milestones in order",
+   "repeat": "planning-commission"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "w7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Aim of the World Social Forum",
+   "repeat": "resistance-globalisation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "i8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on the 1991 New Economic Policy"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "w7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Arguments for economic globalisation",
+   "repeat": "economic-globalisation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "w1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Effect of the 1991 coup in the USSR",
+   "repeat": "ussr-disintegration"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "w6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Why common property resources declined",
+   "repeat": "commons"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "i1",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Why states were redrawn on linguistic lines",
+   "repeat": "linguistic-states"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "i7",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Early aims of the Dravidian movement",
+   "repeat": "dravidian-movement"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "i5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Economic problems before the 1967 elections",
+   "repeat": "elections-1967"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "w1",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Why Gorbachev started reforms",
+   "repeat": "ussr-disintegration"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "w3",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Democracy in South Asia",
+   "repeat": "south-asia-democracy"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "w6",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Oil and geopolitics, or indigenous peoples",
+   "repeat": "resource-geopolitics"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "i2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "The 1952 election, or the Election Commission's difficulties",
+   "repeat": "first-elections"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "i6",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Judiciary vs executive in the early 1970s",
+   "repeat": "judiciary-conflict"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "w4",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Cartoon: the UN and the Lebanon crisis"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "i7",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Passage: the merger of Sikkim",
+   "repeat": "sikkim"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "i1",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Map: states formed by reorganisation",
+   "repeat": "linguistic-states"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "i4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Domestic and international factors in foreign policy, or its aims",
+   "repeat": "foreign-policy-aims"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "w2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "EU and ASEAN, or China's economic policies",
+   "repeat": "eu-asean"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "w5",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Human security, or balance of power and alliances",
+   "repeat": "security-concepts"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "i8",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Coalition politics since 1989",
+   "repeat": "coalition-politics"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "w1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What followed the end of bipolarity"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Agenda 21 and the Rio Summit",
+   "repeat": "earth-summit"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "w5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on traditional security",
+   "repeat": "security-concepts"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "w1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Former Soviet republics",
+   "repeat": "ussr-disintegration"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "w5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "When global security became an idea"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: India at the G-8 on emissions",
+   "repeat": "india-environment"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Main aim of India's foreign policy",
+   "repeat": "foreign-policy-aims"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Foreign minister who visited China in 1979",
+   "repeat": "india-china"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "i2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Leader behind integral humanism",
+   "repeat": "opposition-parties"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "i2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching leaders and parties",
+   "repeat": "opposition-parties"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "First Congress chief minister of Jammu and Kashmir",
+   "repeat": "jammu-kashmir"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order in which states were created"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "i3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Early work of the Planning Commission",
+   "repeat": "planning-commission"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "w3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Democracy in the Maldives",
+   "repeat": "maldives"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "w5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Forms of cooperative security",
+   "repeat": "security-concepts"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "i8",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Why the Mandal Commission was set up",
+   "repeat": "mandal"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "i2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "One-party dominance vs a one-party system",
+   "repeat": "one-party-dominance"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "w5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Global poverty"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "i4",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Nehru and Afro-Asian unity",
+   "repeat": "afro-asian-unity"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "i7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Regional demands and unity in diversity",
+   "repeat": "regional-demands"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "w1",
+   "marks": 4,
+   "type": "SA",
+   "topic": "India and Russia, or the Soviet system",
+   "repeat": "india-russia"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "w7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Causes of globalisation, or the welfare state and the market",
+   "repeat": "economic-globalisation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "i6",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Results of the 1977 Lok Sabha elections",
+   "repeat": "elections-1977"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "w6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Cartoon: the Earth Summit",
+   "repeat": "earth-summit"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "w3",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Passage: outside powers in South Asia",
+   "repeat": "outside-powers"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "w4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Strengthening the UN, or how it developed",
+   "repeat": "un-reform"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "i8",
+   "marks": 6,
+   "type": "LA",
+   "topic": "The new consensus, or a multi-party system",
+   "repeat": "consensus"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "i1",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Linguistic states, or princely states and Manipur",
+   "repeat": "princely-states"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "w2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "ASEAN, or Japan as a centre of power",
+   "repeat": "eu-asean"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "w1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Shock therapy",
+   "repeat": "shock-therapy"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "w1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: the end of the USSR",
+   "repeat": "ussr-disintegration"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "w5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching confidence building, arms control and others",
+   "repeat": "security-concepts"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "w5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Where most armed conflicts take place"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on resource geopolitics",
+   "repeat": "resource-geopolitics"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Environmental agreements in order",
+   "repeat": "india-environment"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "i2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Period of one-party dominance",
+   "repeat": "one-party-dominance"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Bandung conference",
+   "repeat": "afro-asian-unity"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Why Egypt was attacked in 1956"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "State of the Bodo community",
+   "repeat": "bodo"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Schedule giving tribes autonomy",
+   "repeat": "sixth-schedule"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "w5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Limits of nuclear deterrence"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "w3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "US involvement in South Asia",
+   "repeat": "outside-powers"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "w5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Going to war for the right reasons"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "i2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Did one-party dominance hurt democracy",
+   "repeat": "one-party-dominance"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "i8",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Why coalitions arose after 1989",
+   "repeat": "coalition-politics"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "i3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Models of development",
+   "repeat": "development-models"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "i4",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Directive principles on world peace"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "i7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "How Sikkim merged with India",
+   "repeat": "sikkim"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "w1",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Causes of the Soviet collapse, or conflicts after it",
+   "repeat": "ussr-disintegration"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "w7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Political effects of globalisation, or resistance in India",
+   "repeat": "resistance-globalisation"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "i6",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Judiciary vs Parliament in 1973",
+   "repeat": "judiciary-conflict"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "w6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Cartoon: global warming"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "w3",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Passage: SAARC and SAFTA",
+   "repeat": "saarc"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "i8",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Developments of 1989–99",
+   "repeat": "coalition-politics"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "i1",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Effects of Partition, or language and unity",
+   "repeat": "partition"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "w2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "The EU, or South Korea as a centre of power",
+   "repeat": "eu-asean"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "w4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "The UN after the Cold War",
+   "repeat": "un-reform"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "w1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Events after the Soviet collapse in order"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "w1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Central Asian president who extended his rule"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "w5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Why arms control matters",
+   "repeat": "security-concepts"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "w5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Avoiding war by misunderstanding: confidence building",
+   "repeat": "security-concepts"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching indigenous peoples and regions",
+   "repeat": "indigenous-peoples"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: resource flows in the Cold War",
+   "repeat": "resource-geopolitics"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "i2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Founder of the Congress Socialist Party",
+   "repeat": "opposition-parties"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "i2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "When the first Lok Sabha election was held",
+   "repeat": "first-elections"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Leader who came with the Dalai Lama in 1956",
+   "repeat": "india-china"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: the Sixth Schedule",
+   "repeat": "sixth-schedule"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "India's conference for Indonesian freedom",
+   "repeat": "afro-asian-unity"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "State of the Bodo community",
+   "repeat": "bodo"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "w3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "India and Bhutan"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "w5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Parts of India's security strategy"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "i3",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "First vs Second Five Year Plan",
+   "repeat": "planning-commission"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "i2",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Problems of the first general election",
+   "repeat": "first-elections"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "w5",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Security challenges of new Asian and African states"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "i6",
+   "marks": 2,
+   "type": "VSA",
+   "topic": "Lessons of the Emergency",
+   "repeat": "emergency-lessons"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "i4",
+   "marks": 4,
+   "type": "SA",
+   "topic": "India's nuclear policy"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "w1",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Crisis inside the USSR before its end",
+   "repeat": "ussr-disintegration"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "w3",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Sri Lanka's growth, or democracy in Pakistan",
+   "repeat": "south-asia-democracy"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "w7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Cultural effects, or economic effects of globalisation",
+   "repeat": "cultural-globalisation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "i7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Regional demands and unity in diversity",
+   "repeat": "regional-demands"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "w6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Passage: the global commons",
+   "repeat": "commons"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "i6",
+   "marks": 4,
+   "type": "CASE",
+   "topic": "Cartoon: the 1977 elections",
+   "repeat": "elections-1977"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "27",
+   "chapter": "w2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "The EU, or the ASEAN way",
+   "repeat": "eu-asean"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "w4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Reforming the UN Security Council",
+   "repeat": "un-reform"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "29",
+   "chapter": "i1",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Challenges at independence, or effects of Partition",
+   "repeat": "partition"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "30",
+   "chapter": "i8",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Developments since 1989, or the new consensus",
+   "repeat": "consensus"
+  }
+ ]
+}
