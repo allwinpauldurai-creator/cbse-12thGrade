@@ -1,0 +1,1022 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Geography/2026-27 Geography-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Geography/2025-26 Geography-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Geography/2024-25 Geography-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "Geography/2023-24 Geography-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching places with factors of population distribution",
+   "repeat": "population-distribution-factors"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "i1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Beti Bachao Beti Padhao and the child sex ratio",
+   "repeat": "sex-ratio-india"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Working out population density",
+   "repeat": "population-density"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "w3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reading an HDI table",
+   "repeat": "hdi-ranking"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Rural marketing centres",
+   "repeat": "rural-marketing"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "w8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "How industrial nations raise trade of developing nations",
+   "repeat": "trade-concerns"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "w8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "A concern of fast-growing international trade",
+   "repeat": "trade-concerns"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Malthus on population and food",
+   "repeat": "population-theories"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "i1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Highest natural growth from birth and death rates",
+   "repeat": "india-growth-phases"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "i3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Government scheme for organic farming",
+   "repeat": "agri-schemes"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "i3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Land-use category with the largest increase",
+   "repeat": "land-use-change"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "River basin covering UP, Bihar and West Bengal"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "i5",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: minerals of the peninsular plateau",
+   "repeat": "mineral-belts"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Measures to conserve water",
+   "repeat": "water-conservation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching National Waterways",
+   "repeat": "waterways-india"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Satellite for cyclone tracking",
+   "repeat": "satellites-india"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reasons for migrating to a city (push and pull)",
+   "repeat": "push-pull"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "w7",
+   "marks": 3,
+   "type": "CASE",
+   "topic": "Map case: the Panama Canal",
+   "repeat": "ship-canals"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "i1",
+   "marks": 3,
+   "type": "CASE",
+   "topic": "Source: population distribution in India",
+   "repeat": "population-distribution-india"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "w3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Human development as defined by Mahbub-ul-Haq",
+   "repeat": "human-development-concept"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "i2",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Evolution of towns in India",
+   "repeat": "town-evolution"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "w1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Neo-determinism",
+   "repeat": "neo-determinism"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "w6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "BPO or KPO, or the digital divide",
+   "repeat": "outsourcing"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "w5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Classifying industries, or location factors",
+   "repeat": "industry-location"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "i8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Seaports as gateways and Kandla, or trade composition",
+   "repeat": "trade-composition-india"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "i9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Urban waste as a resource, or noise pollution",
+   "repeat": "urban-waste"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "w4",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Intensive subsistence vs extensive grain farming",
+   "repeat": "farming-types"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "i6",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Indira Gandhi Canal, or the Bharmour region",
+   "repeat": "ignp"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Reading a graph of populous countries",
+   "repeat": "populous-countries"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Stage of the demographic transition",
+   "repeat": "demographic-transition"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "w3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Policies for a country with very high HDI",
+   "repeat": "hdi-ranking"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: population change",
+   "repeat": "population-change"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Example of a quaternary activity",
+   "repeat": "quaternary"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "w3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching policies with pillars of human development",
+   "repeat": "hd-pillars"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "w8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Purpose of regional trade blocs",
+   "repeat": "trade-blocs"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "i8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Graph of India's exports and imports",
+   "repeat": "trade-composition-india"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "i1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Falling decadal growth rate",
+   "repeat": "india-growth-phases"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "i1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Dependency from young and old populations",
+   "repeat": "age-structure-india"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "i3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Liberalisation measures in agriculture",
+   "repeat": "agri-schemes"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "i3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Agricultural land-use table",
+   "repeat": "land-use-change"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Aims of PMKSY",
+   "repeat": "irrigation-schemes"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Programme for water conservation behaviour",
+   "repeat": "water-conservation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "i5",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: bio-energy",
+   "repeat": "non-conventional-energy"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching modes of transport"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Central idea of UDAN"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "w1",
+   "marks": 3,
+   "type": "CASE",
+   "topic": "Source: neo-determinism",
+   "repeat": "neo-determinism"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "w3",
+   "marks": 3,
+   "type": "CASE",
+   "topic": "Source: human development and HDI",
+   "repeat": "human-development-concept"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "w6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Effects of outsourcing",
+   "repeat": "outsourcing"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "i9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Measures for sustainable cities",
+   "repeat": "urban-problems"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "i7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Measures for urban transport problems"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "i1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Population growth 1951–81, or adolescents",
+   "repeat": "india-growth-phases"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "w4",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Nomadic herding as adaptation, or mining",
+   "repeat": "nomadic-herding"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "w5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Small-scale industries and technopolies, or location factors",
+   "repeat": "industry-location"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "i9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Problems of slum dwellers, or noise pollution",
+   "repeat": "urban-problems"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "i8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Changes in India's exports",
+   "repeat": "trade-composition-india"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "i6",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Development plan for Bharmaur",
+   "repeat": "bharmaur"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "w3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Human Poverty Index"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "w3",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: small countries and human development",
+   "repeat": "hdi-ranking"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Rural marketing centres",
+   "repeat": "rural-marketing"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "w8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "History of international trade in order"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "w8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Trade liberalisation",
+   "repeat": "trade-blocs"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "i1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "States in order of population"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "i1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Phase of population explosion",
+   "repeat": "india-growth-phases"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Aim of protective irrigation",
+   "repeat": "irrigation-schemes"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "i3",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: agricultural output and yield"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Watershed management",
+   "repeat": "watershed"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Agency for water quality data"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "i5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching states and coal mines",
+   "repeat": "coal-mines"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Satellite systems of India",
+   "repeat": "satellites-india"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Aim of Setu Bharatam"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Most populous country from a graph",
+   "repeat": "populous-countries"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "African country with a large population",
+   "repeat": "populous-countries"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Continent with most of the populous countries",
+   "repeat": "populous-countries"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "w6",
+   "marks": 3,
+   "type": "CASE",
+   "topic": "Source: tourism",
+   "repeat": "tourism"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "w3",
+   "marks": 3,
+   "type": "CASE",
+   "topic": "Table of human development groups",
+   "repeat": "hdi-ranking"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "w1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Humanisation of nature, or neo-determinism",
+   "repeat": "neo-determinism"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "w7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Map case: the Suez Canal",
+   "repeat": "ship-canals"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "i9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Proposal for a smart city",
+   "repeat": "urban-problems"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "i1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Challenges of the adolescent population",
+   "repeat": "adolescents"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "w4",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Food gathering then and now",
+   "repeat": "gathering"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "w5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Factors behind large-scale industries",
+   "repeat": "industry-location"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "i6",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Benefits of the ITDP in Bharmaur",
+   "repeat": "bharmaur"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "i8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Changing composition of India's trade",
+   "repeat": "trade-composition-india"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "i9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Solid-waste pollution",
+   "repeat": "urban-waste"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "w3",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: high human development group",
+   "repeat": "hdi-ranking"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "i1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Phases of population growth in India",
+   "repeat": "india-growth-phases"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "w8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Ports such as Maracaibo and Tripoli (oil ports)",
+   "repeat": "port-types"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "i3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Problems of resource-intensive agriculture"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "w3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching pillars of human development",
+   "repeat": "hd-pillars"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "i1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Largest linguistic group of India"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "w8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What the WTO does not do",
+   "repeat": "wto"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "w6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "A low-order service"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "w4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Where high-yield wheat and rice were developed"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "w7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Ropeways, cableways and pipelines",
+   "repeat": "pipelines"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "i5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Steps to produce geothermal energy",
+   "repeat": "non-conventional-energy"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Benefits of rainwater harvesting",
+   "repeat": "water-conservation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "i7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Plan to improve roads after independence"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "i4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Priority in a national water policy",
+   "repeat": "water-conservation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Natural increase from a graph",
+   "repeat": "demographic-transition"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Moving from high to low fluctuating stage",
+   "repeat": "demographic-transition"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "w2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Least developed countries in the transition graph",
+   "repeat": "demographic-transition"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "i2",
+   "marks": 3,
+   "type": "CASE",
+   "topic": "Source: types of settlements",
+   "repeat": "settlement-types"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "w7",
+   "marks": 3,
+   "type": "CASE",
+   "topic": "Map case: the Trans-Siberian Railway",
+   "repeat": "transcontinental-railways"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "w3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "What a meaningful life means",
+   "repeat": "human-development-concept"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "i1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "National Youth Policy",
+   "repeat": "adolescents"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "w1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Naturalisation of humans vs humanisation of nature",
+   "repeat": "neo-determinism"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "w6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Quaternary activities and research",
+   "repeat": "quaternary"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "w4",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Extensive commercial grain farming",
+   "repeat": "farming-types"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "25",
+   "chapter": "i6",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Sustainability in the Indira Gandhi Canal area",
+   "repeat": "ignp"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "i9",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Human-made land degradation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "27",
+   "chapter": "w5",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Technology in modern manufacturing"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "i8",
+   "marks": 5,
+   "type": "LA",
+   "topic": "Advantages of seaports for India",
+   "repeat": "seaports-india"
+  }
+ ]
+}
