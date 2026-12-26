@@ -1,0 +1,1253 @@
+{
+ "note": "Topics of questions in CBSE sample question papers, in our own words. No CBSE text is copied. Not board exam questions.",
+ "papers": [
+  {
+   "id": "sqp-2026-27",
+   "year": 2026,
+   "label": "CBSE Sample Paper 2026-27",
+   "file": "Business Studies/2026-27 BusinessStudies-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26",
+   "file": "Business Studies/2025-26 BusinessStudies-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25",
+   "file": "Business Studies/2024-25 BusinessStudies-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24",
+   "file": "Business Studies/2023-24 BusinessStudies-SQP.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "sqp-2026-27",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Functions done at the supervisory level of management",
+   "repeat": "levels-of-management"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "2",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Taylor's technique that links pay to efficiency (differential piece wage)",
+   "repeat": "scientific-techniques"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "3",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Structure that helps develop managers (divisional)",
+   "repeat": "functional-divisional"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "4",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Trade tests and the purpose of training",
+   "repeat": "selection-steps"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "5",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Why understanding the business environment matters: spotting threats",
+   "repeat": "environment-importance"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "6",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about the controlling function",
+   "repeat": "controlling-importance"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "7",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching terms of financial markets",
+   "repeat": "financial-market-functions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "8",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Who is a consumer under the 2019 Act",
+   "repeat": "consumer-act"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "9",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Principle shown in a picture (unity of command)",
+   "repeat": "fayol-principles"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "10",
+   "chapter": "9",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: long-term impact of capital budgeting",
+   "repeat": "investment-decision"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "11",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Dark patterns in e-commerce and consumer protection",
+   "repeat": "consumer-act"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "12",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What working capital is not",
+   "repeat": "working-capital"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "13",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Penalty for auto-renewing a subscription without consent",
+   "repeat": "consumer-rights"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "14",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Choosing distribution channels for a small business",
+   "repeat": "physical-distribution"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "15",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Planning how much money is needed and when (financial planning)",
+   "repeat": "financial-planning"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "16",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Salary plus commission as an incentive",
+   "repeat": "financial-incentives"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "17",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Competition as a factor of working capital",
+   "repeat": "working-capital"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "18",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Misleading health claim on a cereal",
+   "repeat": "consumer-rights"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "19",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Equity or debentures: trading on equity",
+   "repeat": "trading-on-equity"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "20",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Employees disengaged despite good pay: non-financial motivation",
+   "repeat": "non-financial-incentives"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "21",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "First steps of selection, or benefits of training",
+   "repeat": "selection-steps"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "22",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Barriers to communication of a new employee abroad",
+   "repeat": "communication-barriers"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "23",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Factors affecting the financing decision",
+   "repeat": "financing-decision"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "24",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Internal and external sources of recruitment",
+   "repeat": "recruitment-sources"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "25",
+   "chapter": "2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Nature of principles of management",
+   "repeat": "nature-of-principles"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "26",
+   "chapter": "11",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Decisions on channels and support to intermediaries (place)",
+   "repeat": "physical-distribution"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "27",
+   "chapter": "8",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Steps of the controlling process in a factory",
+   "repeat": "controlling-steps"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "28",
+   "chapter": "7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Leadership and its styles",
+   "repeat": "leadership-styles"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "29",
+   "chapter": "3",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Dimensions of the business environment in a case",
+   "repeat": "environment-dimensions"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "30",
+   "chapter": "1",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Absence of coordination and its features",
+   "repeat": "coordination"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "31",
+   "chapter": "11",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Factors that decide the price; or branding, packaging and labelling",
+   "repeat": "pricing-factors"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "32",
+   "chapter": "10",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Raising funds in the primary market and the role of SEBI",
+   "repeat": "primary-market"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "33",
+   "chapter": "5",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Splitting a company into divisions: decentralisation and its benefits",
+   "repeat": "decentralisation"
+  },
+  {
+   "paper": "sqp-2026-27",
+   "qno": "34",
+   "chapter": "4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Procedure, strategy and rule as types of plans",
+   "repeat": "types-of-plans"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Features of management from a case",
+   "repeat": "nature-of-management"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "2",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Nature of the principle of discipline",
+   "repeat": "nature-of-principles"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "3",
+   "chapter": "7",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: Maslow's theory and its criticism",
+   "repeat": "maslow"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "4",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about values and principles",
+   "repeat": "nature-of-principles"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "5",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Type of pay given to an HR manager"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "6",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Parts of the social environment",
+   "repeat": "environment-dimensions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "7",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Element of the marketing mix that covers features and quality (product)",
+   "repeat": "marketing-mix"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "8",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements about controlling",
+   "repeat": "controlling-importance"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "9",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Picture: wider choice in selection from external recruitment",
+   "repeat": "recruitment-sources"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "10",
+   "chapter": "7",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Order of the elements of communication",
+   "repeat": "communication-process"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "11",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "What a depository does",
+   "repeat": "demat"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "12",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Customer value as a feature of marketing",
+   "repeat": "marketing-features"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "13",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching management concepts with meanings",
+   "repeat": "coordination"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "14",
+   "chapter": "4",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "A limitation of planning in a changing environment",
+   "repeat": "planning-limitations"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "15",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Step of staffing that offers growth: training and development",
+   "repeat": "training-methods"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "16",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Financial decision behind an advertising campaign",
+   "repeat": "investment-decision"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "17",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Risk as a factor of capital structure",
+   "repeat": "capital-structure"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "18",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Market for raising long-term funds",
+   "repeat": "capital-market"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "19",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Contractual constraints on dividend",
+   "repeat": "dividend-decision"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "20",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on the objective of financial management",
+   "repeat": "financial-management-objective"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "21",
+   "chapter": "5",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Significance of decentralisation, or limits of formal organisation",
+   "repeat": "decentralisation"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "22",
+   "chapter": "11",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Marketing philosophy in a case",
+   "repeat": "marketing-philosophies"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "23",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Money market vs capital market, or SEBI's protective functions",
+   "repeat": "sebi"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "24",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Level of management that implements plans",
+   "repeat": "levels-of-management"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "25",
+   "chapter": "11",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Customer support and packaging, or personal selling and advertising",
+   "repeat": "promotion-tools"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "26",
+   "chapter": "4",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Planning as pervasive and futuristic, or types of plans",
+   "repeat": "types-of-plans"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "27",
+   "chapter": "3",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Social and technological trends found by market research",
+   "repeat": "environment-dimensions"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "28",
+   "chapter": "8",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Benefits of a good control system",
+   "repeat": "controlling-importance"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "29",
+   "chapter": "2",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Functional foremanship",
+   "repeat": "scientific-techniques"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "30",
+   "chapter": "6",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Remaining steps of selection",
+   "repeat": "selection-steps"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "31",
+   "chapter": "9",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Working capital needs of a wholesale business",
+   "repeat": "working-capital"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "32",
+   "chapter": "7",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Features of an element of directing in a case",
+   "repeat": "directing-elements"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "33",
+   "chapter": "5",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Functional structure in a growing company",
+   "repeat": "functional-divisional"
+  },
+  {
+   "paper": "sqp-2025-26",
+   "qno": "34",
+   "chapter": "12",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Reliefs or rights under the Consumer Protection Act, 2019",
+   "repeat": "consumer-rights"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "1",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Management as a science, an art or a profession",
+   "repeat": "nature-of-management"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "2",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Problems from lack of coordination in a team",
+   "repeat": "coordination"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "3",
+   "chapter": "9",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: financial planning and capital structure",
+   "repeat": "financial-planning"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "4",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on the secondary market",
+   "repeat": "capital-market"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "5",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Benefit of external sources of recruitment",
+   "repeat": "recruitment-sources"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "6",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Dimensions of the business environment in a case",
+   "repeat": "environment-dimensions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "7",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "A consumer's responsibility",
+   "repeat": "consumer-responsibilities"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "8",
+   "chapter": "8",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: can controlling prevent deviations",
+   "repeat": "controlling-importance"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "9",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Steps after joining: orientation, training and later steps",
+   "repeat": "selection-steps"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "10",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Importance of controlling",
+   "repeat": "controlling-importance"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "11",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on the investment decision",
+   "repeat": "investment-decision"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "12",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Jurisdiction of the State Commission",
+   "repeat": "consumer-act"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "13",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Features of the business environment matched to cases",
+   "repeat": "environment-features"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "14",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Grading of products",
+   "repeat": "marketing-functions"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "15",
+   "chapter": "6",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Induction training",
+   "repeat": "training-methods"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "16",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on consumer protection in India",
+   "repeat": "consumer-act"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "17",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Which decision is not part of financial management",
+   "repeat": "financial-management-objective"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "18",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Factors that affect the financing decision",
+   "repeat": "financing-decision"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "19",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Right to be informed",
+   "repeat": "consumer-rights"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "20",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on cost of debt and equity",
+   "repeat": "capital-structure"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "21",
+   "chapter": "4",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Single-use and standing plans, or limits of planning",
+   "repeat": "types-of-plans"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "22",
+   "chapter": "7",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Leadership styles, or formal and informal communication",
+   "repeat": "leadership-styles"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "23",
+   "chapter": "9",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Earnings per share with debt and equity (trading on equity)",
+   "repeat": "trading-on-equity"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "24",
+   "chapter": "3",
+   "marks": 3,
+   "type": "SA",
+   "topic": "How understanding the environment helped a food start-up",
+   "repeat": "environment-importance"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "25",
+   "chapter": "1",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Features of management in an announcement",
+   "repeat": "nature-of-management"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "26",
+   "chapter": "6",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Steps of selection, or benefits of training",
+   "repeat": "selection-steps"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "27",
+   "chapter": "7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Maslow's need hierarchy in a case",
+   "repeat": "maslow"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "28",
+   "chapter": "8",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Planning and controlling, or steps of controlling",
+   "repeat": "controlling-steps"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "29",
+   "chapter": "4",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Annual plans and budgets in a case",
+   "repeat": "types-of-plans"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "30",
+   "chapter": "11",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Advertising vs personal selling",
+   "repeat": "promotion-tools"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "31",
+   "chapter": "10",
+   "marks": 6,
+   "type": "LA",
+   "topic": "SEBI: why it was set up and its functions",
+   "repeat": "sebi"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "32",
+   "chapter": "5",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Functional vs divisional structure, or delegation",
+   "repeat": "functional-divisional"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "33",
+   "chapter": "2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Scientific management techniques in an online order unit",
+   "repeat": "scientific-techniques"
+  },
+  {
+   "paper": "sqp-2024-25",
+   "qno": "34",
+   "chapter": "11",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Elements of the marketing mix, or factors in pricing",
+   "repeat": "marketing-mix"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "1",
+   "chapter": "9",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Funding a research project: financing decision",
+   "repeat": "financing-decision"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "2",
+   "chapter": "12",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Misleading claim on a shampoo bottle",
+   "repeat": "consumer-rights"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "3",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "More women at work: social environment",
+   "repeat": "environment-dimensions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "4",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Building brand loyalty (branding)",
+   "repeat": "branding"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "5",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "SEBI's regulatory and protective functions",
+   "repeat": "sebi"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "6",
+   "chapter": "1",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Importance of management shown in a picture",
+   "repeat": "importance-of-management"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "7",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Allocative function of financial markets",
+   "repeat": "financial-market-functions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "8",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Putting a faulty system right: controlling",
+   "repeat": "controlling-importance"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "9",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Pricing objectives",
+   "repeat": "pricing-factors"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "10",
+   "chapter": "1",
+   "marks": 1,
+   "type": "AR",
+   "topic": "Assertion-reason: efficiency and effectiveness",
+   "repeat": "efficiency-effectiveness"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "11",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Centralisation",
+   "repeat": "decentralisation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "12",
+   "chapter": "8",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Measuring actual performance",
+   "repeat": "controlling-steps"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "13",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Warehousing and inventory statements",
+   "repeat": "physical-distribution"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "14",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Importance of business environment in a hotel case",
+   "repeat": "environment-importance"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "15",
+   "chapter": "5",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Function that turns plans into action (organising)"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "16",
+   "chapter": "10",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Statements on dematerialisation",
+   "repeat": "demat"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "17",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Dimensions of environment for a CA firm",
+   "repeat": "environment-dimensions"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "18",
+   "chapter": "11",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Matching tools of promotion",
+   "repeat": "promotion-tools"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "19",
+   "chapter": "2",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Nature of principles of management",
+   "repeat": "nature-of-principles"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "20",
+   "chapter": "3",
+   "marks": 1,
+   "type": "MCQ",
+   "topic": "Aims of demonetisation",
+   "repeat": "demonetisation"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "21",
+   "chapter": "1",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Importance of management in a case",
+   "repeat": "importance-of-management"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "22",
+   "chapter": "8",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Why controlling is needed, or management by exception",
+   "repeat": "controlling-importance"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "23",
+   "chapter": "6",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Step of staffing not done properly and the next step",
+   "repeat": "selection-steps"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "24",
+   "chapter": "10",
+   "marks": 3,
+   "type": "SA",
+   "topic": "Functions of a stock exchange, or screen-based trading",
+   "repeat": "stock-exchange"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "25",
+   "chapter": "7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Features of directing, or leadership styles",
+   "repeat": "leadership-styles"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "26",
+   "chapter": "6",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Limits of internal recruitment, or external sources",
+   "repeat": "recruitment-sources"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "27",
+   "chapter": "12",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Consumer rights when a book had no MRP",
+   "repeat": "consumer-rights"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "28",
+   "chapter": "9",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Factors affecting the dividend decision",
+   "repeat": "dividend-decision"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "29",
+   "chapter": "7",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Elements of communication in a case",
+   "repeat": "communication-process"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "30",
+   "chapter": "9",
+   "marks": 4,
+   "type": "SA",
+   "topic": "Large investment: capital budgeting decision",
+   "repeat": "investment-decision"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "31",
+   "chapter": "2",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Techniques of scientific management, or Fayol's principles",
+   "repeat": "scientific-techniques"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "32",
+   "chapter": "4",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Steps of planning, or benefits of planning",
+   "repeat": "planning-steps"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "33",
+   "chapter": "11",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Transport and warehousing as marketing functions",
+   "repeat": "physical-distribution"
+  },
+  {
+   "paper": "sqp-2023-24",
+   "qno": "34",
+   "chapter": "5",
+   "marks": 6,
+   "type": "LA",
+   "topic": "Organisation structure for a start-up",
+   "repeat": "functional-divisional"
+  }
+ ]
+}
